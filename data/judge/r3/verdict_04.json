@@ -1,0 +1,22 @@
+[
+ {"id": "17891", "better": 2, "confidence": 1, "reason": "Both muddled; 2 keeps dessert thread, though has host/roommate contradiction."},
+ {"id": "33634", "better": 2, "confidence": 1, "reason": "1 invents extra unicorns and nonsense gas; 2 slightly more coherent."},
+ {"id": "15543", "better": 1, "confidence": 2, "reason": "2 has ungrammatical fragments like 'ton of physical', 'his brain'."},
+ {"id": "23834", "better": 1, "confidence": 2, "reason": "2 collapses into garbled phrases near the end."},
+ {"id": "16716", "better": 2, "confidence": 2, "reason": "2's dialogue logic holds; 1 confuses speakers and glass-tapping."},
+ {"id": "94312", "better": 1, "confidence": 2, "reason": "1 addresses the redeeming-quality title readably; 2 is muddled."},
+ {"id": "41741", "better": 2, "confidence": 2, "reason": "1 has broken sentences and ungrammatical lines; 2 smoother."},
+ {"id": "07914", "better": 1, "confidence": 2, "reason": "2 advises executing delete commands first; contradictory, weaker flow."},
+ {"id": "58410", "better": 1, "confidence": 1, "reason": "Both garbled quotes; 1 slightly clearer rebuttals."},
+ {"id": "21767", "better": 1, "confidence": 2, "reason": "2 has run-on garbled sentences and drifts to workplace power."},
+ {"id": "44199", "better": 2, "confidence": 1, "reason": "1 has broken words ('rect.', 'hemorrh.') and repeated sentence."},
+ {"id": "95143", "better": 2, "confidence": 2, "reason": "2 better matches Swedroe's skepticism; 1 drifts into nonsense about cars."},
+ {"id": "93837", "better": 2, "confidence": 2, "reason": "1 drifts to Bush and unrelated diary; 2 stays on Geiers/IRB."},
+ {"id": "12249", "better": 1, "confidence": 2, "reason": "2 has garbled sentences in Ecuador and Hong Kong parts."},
+ {"id": "53303", "better": 2, "confidence": 1, "reason": "1 introduces stray name Nathaniel and garbled ending."},
+ {"id": "79318", "better": 1, "confidence": 1, "reason": "Both incoherent off-topic; 1's second half slightly clearer."},
+ {"id": "32483", "better": 1, "confidence": 1, "reason": "Both similar; 2 has more garbled lines near the end."},
+ {"id": "36534", "better": 2, "confidence": 1, "reason": "2's logistics paragraph more coherent; both repeat clothing line."},
+ {"id": "54790", "better": 2, "confidence": 2, "reason": "2 fits blog's Holocaust/perspective theme; 1 garbled and off-topic."},
+ {"id": "55523", "better": 2, "confidence": 1, "reason": "2's 'room for compromise' fits; 1 has odd glitches like 'Usted's'."}
+]

@@ -1,0 +1,22 @@
+[
+ {"id": "45544", "better": 2, "confidence": 1, "reason": "Both rambling; 2 keeps the author's comic-history voice with less garbling."},
+ {"id": "67524", "better": 1, "confidence": 2, "reason": "1 is a coherent civil comment; 2 rants incoherently with garbled references."},
+ {"id": "73391", "better": 2, "confidence": 2, "reason": "2 stays on Jealous and the bracelet; 1 introduces unrelated characters, garbled."},
+ {"id": "65537", "better": 2, "confidence": 1, "reason": "2 is fluent despite an absurd claim; 1 is word salad mid-sentence."},
+ {"id": "21962", "better": 1, "confidence": 2, "reason": "1 reads like a fluent product review; 2 is choppy with odd details."},
+ {"id": "91335", "better": 2, "confidence": 1, "reason": "Both factually confused; 2 has more fluent sentences and plausible quotes."},
+ {"id": "21253", "better": 2, "confidence": 2, "reason": "2 continues academic prose; 1 collapses into a garbled HTML list."},
+ {"id": "63048", "better": 2, "confidence": 2, "reason": "2 is fluent and mostly accurate history; 1 invents confused events."},
+ {"id": "11449", "better": 2, "confidence": 1, "reason": "2 keeps interview about releases; 1 drifts to an unrelated band story."},
+ {"id": "81454", "better": 2, "confidence": 1, "reason": "2 follows song structure returning to the hook; 1 has garbled lines."},
+ {"id": "91212", "better": 1, "confidence": 2, "reason": "1 continues the speaker review; 2 is a disjointed price list."},
+ {"id": "17703", "better": 1, "confidence": 2, "reason": "1 coherent and consistent; 2 contradicts itself about transmission."},
+ {"id": "12172", "better": 1, "confidence": 2, "reason": "1 keeps the show-notes topic; 2 drifts into absurd family numbers."},
+ {"id": "54742", "better": 2, "confidence": 2, "reason": "2 stays review-like; 1 is a disjointed price list and numbered fragments."},
+ {"id": "28919", "better": 1, "confidence": 1, "reason": "1 completes the sentence and stays on ergonomics; 2 has inconsistent dates."},
+ {"id": "58339", "better": 2, "confidence": 2, "reason": "2 develops the definitions theme; 1 is incoherent about pills and calls."},
+ {"id": "11924", "better": 2, "confidence": 1, "reason": "Both incoherent; 2 at least references Tanaka and the story."},
+ {"id": "34843", "better": 1, "confidence": 2, "reason": "2 repeats the same comment three times; 1 less repetitive."},
+ {"id": "28820", "better": 2, "confidence": 2, "reason": "2 continues footnotes fluently on topic; 1 lists dubious fabricated references."},
+ {"id": "13449", "better": 2, "confidence": 2, "reason": "2 completes the pendulum pattern naturally; 1 drifts into confusing tangents."}
+]

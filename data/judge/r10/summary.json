@@ -1,0 +1,69 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.45,
+ "pairs": {
+  "rcAe-T0.9-s2:C96e-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.65,
+   "ci95": [
+    0.5,
+    0.8
+   ],
+   "sign_p": 0.0806904677519924,
+   "conf_weighted_margin": 0.38461538461538464,
+   "high_conf_share": 0.15,
+   "reasons_when_a_lost": [
+    "Both muddled; 2's invented rep schemes are numerically absurd.",
+    "Continuation 1 jumps through dozens of chapter headers incoherently.",
+    "Continuation 2 has fake repetitive command output and nonsense pipelines.",
+    "Both plausible; second reads more naturally, first is repetitive.",
+    "Both drift; continuation 2 contradicts itself and ends in garbage dates.",
+    "Both poor; first has wrong arithmetic and garbled Q&A.",
+    "Continuation 2's story is fluent; 1 has nonsensical math claims.",
+    "Correctly brings in Lana Lang and hockey; option 1 is muddled."
+   ],
+   "reasons_when_a_won": [
+    "Natural news continuation; option 2 has false claims and junk.",
+    "Second's dialogue more coherent despite stray prompt at end; first is garbled.",
+    "Keeps the list style and closes naturally; option 2 wanders oddly.",
+    "First stays coherent; second becomes garbled and drifts to unrelated blog posts.",
+    "Continuation 1 reads as natural forum comments; 2 has confused quoting.",
+    "More fluent though factually odd; option 2 has broken sentences.",
+    "Continuation 1 completes the journal title more plausibly.",
+    "Continues the essay voice; option 2 switches to an article summary."
+   ]
+  },
+  "rcAe-T0.9-s2:bisect8-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.825,
+   "ci95": [
+    0.7,
+    0.95
+   ],
+   "sign_p": 4.2277022657799534e-05,
+   "conf_weighted_margin": 0.8108108108108109,
+   "high_conf_share": 0.25,
+   "reasons_when_a_lost": [
+    "Continuation 1 fragments into repeated chapter headers and POV switches.",
+    "Both invented; option 2 is repetitive garbled command output.",
+    "Readable new post; option 1 degenerates into a garbled date list.",
+    "First contradicts the beginning on default form method; second stays consistent.",
+    "Continuation 1 veers into false, absurd math statements.",
+    "Stays on drug-war topic; option 1 jumps to unrelated computer post.",
+    "Plausible comments; option 1 has contradictions and nonsense lines."
+   ],
+   "reasons_when_a_won": [
+    "Continuation 2 has absurd casualty figures and garbled headlines.",
+    "Both poor; 2 has tautological points and sentence fragments.",
+    "First is an incoherent monologue; second's dialogue is mostly sensible.",
+    "First continues the list; second veers into garbled calculus.",
+    "First is fluent; second contradicts incessant talking and has odd phrases.",
+    "Continuation 2 reads like natural forum comments; continuation 1 garbled.",
+    "Readable anecdote; option 1 rambles incoherently about radio services.",
+    "Continuation 1 is coherent and natural; 2 degrades into garbled grammar."
+   ]
+  }
+ }
+}

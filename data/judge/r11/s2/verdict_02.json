@@ -1,0 +1,22 @@
+[
+ {"id": "06894", "better": 2, "confidence": 2, "reason": "Continues the sentence naturally; the other contradicts itself about being introverted and outgoing."},
+ {"id": "96502", "better": 2, "confidence": 3, "reason": "Coherent political analysis; the other is garbled, with odd numbered points and invented quotes."},
+ {"id": "92261", "better": 2, "confidence": 1, "reason": "Stays in Cynthia's voice and fairly consistent; the other's comments are awkward and garbled."},
+ {"id": "17955", "better": 2, "confidence": 1, "reason": "Keeps the author's market commentary; the other abruptly jumps to garbled comments."},
+ {"id": "56248", "better": 2, "confidence": 1, "reason": "Both are garbled; the other repeats names confusingly, e.g. Katie seeing Katie."},
+ {"id": "49305", "better": 2, "confidence": 2, "reason": "Follows the quest chain logically and ties back to the neck reward."},
+ {"id": "57618", "better": 1, "confidence": 2, "reason": "Finishes the sentence naturally; the other drifts into confused talk of readers and spoilers."},
+ {"id": "98959", "better": 1, "confidence": 3, "reason": "Coherent discussion of webdoc and learning; the other contradicts itself and cites fake papers."},
+ {"id": "23515", "better": 1, "confidence": 2, "reason": "Plausible scenario; the other has absurd details like electrocuted tires."},
+ {"id": "77071", "better": 1, "confidence": 2, "reason": "More fluent, despite factual errors; the other is muddled and self-contradictory."},
+ {"id": "60771", "better": 2, "confidence": 1, "reason": "Fluent closing paragraph; the other is garbled, with invented quotes, though more on topic."},
+ {"id": "38132", "better": 2, "confidence": 1, "reason": "Reads more like real short comments; the other's stories are confused."},
+ {"id": "94225", "better": 1, "confidence": 3, "reason": "Fluent, coherent history of Jim Crow policing; the other is garbled."},
+ {"id": "26615", "better": 2, "confidence": 3, "reason": "Coherent battle resolution; the other is garbled and repeats the beginning."},
+ {"id": "40157", "better": 2, "confidence": 2, "reason": "Continues the list of lessons on topic; the other drifts to unrelated file problems."},
+ {"id": "72643", "better": 2, "confidence": 2, "reason": "Stays with abdominal diagnosis; the other is garbled and jumps to kidneys."},
+ {"id": "72896", "better": 2, "confidence": 2, "reason": "Stays on the technical side of the tools; the other cites fake papers and goes off topic."},
+ {"id": "63010", "better": 1, "confidence": 1, "reason": "The album puns continue the joke better; both comment threads are nonsensical."},
+ {"id": "38870", "better": 1, "confidence": 1, "reason": "Both garbled; the other calls Sun Yang 'her' and claims an absurd 30-second margin."},
+ {"id": "34309", "better": 2, "confidence": 1, "reason": "Fits the blog's photo-post format; the other is a long repetitive link list."}
+]

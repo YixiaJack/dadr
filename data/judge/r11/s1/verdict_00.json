@@ -1,0 +1,22 @@
+[
+ {"id": "95142", "better": 2, "confidence": 1, "reason": "Stays on the kid-reader point; option 1 drifts to unrelated personal comics."},
+ {"id": "50540", "better": 2, "confidence": 1, "reason": "Both ramble; option 1 has garbled citations and broken grammar."},
+ {"id": "86775", "better": 2, "confidence": 3, "reason": "Coherent and on topic; option 1 jumps to a museum and rating artifact."},
+ {"id": "55999", "better": 1, "confidence": 2, "reason": "Option 2 is full of invented Spanish words; option 1 more readable."},
+ {"id": "87633", "better": 2, "confidence": 1, "reason": "Keeps the compensation-expert voice; option 1 oddly disowns its own view."},
+ {"id": "66007", "better": 1, "confidence": 1, "reason": "Fresh rap verse; option 2 repeats the chorus excessively with garbled lines."},
+ {"id": "04049", "better": 1, "confidence": 1, "reason": "Both inaccurate; option 2 has absurd Chinese-Ming conflict and garbled sentences."},
+ {"id": "47595", "better": 1, "confidence": 1, "reason": "Both weak; option 2 degrades into garbled equation lists."},
+ {"id": "03572", "better": 1, "confidence": 1, "reason": "More fluent; option 2 has absurd temperatures, invented names, nonsense lines."},
+ {"id": "62424", "better": 1, "confidence": 2, "reason": "Dialogue more coherent; option 2 is confusing and introduces random events."},
+ {"id": "83981", "better": 2, "confidence": 2, "reason": "Consistent Nicaragua photo captions; option 1 jumps to Cuba, Jamaica, India."},
+ {"id": "44519", "better": 1, "confidence": 1, "reason": "Fits the thought smoothly; option 2 has awkward stutter 'So, so'."},
+ {"id": "73836", "better": 1, "confidence": 2, "reason": "Option 2 has a grammatical error 'the actually know'."},
+ {"id": "45112", "better": 2, "confidence": 2, "reason": "Stays on the ad critique; option 1 jumps to unrelated numerical analysis."},
+ {"id": "70114", "better": 2, "confidence": 1, "reason": "Fluent completion; option 1 is ungrammatical and self-contradictory."},
+ {"id": "80856", "better": 1, "confidence": 2, "reason": "Reads as a coherent guide; option 2 has a stray label and contradictions."},
+ {"id": "10957", "better": 1, "confidence": 1, "reason": "Fluent sarcastic reply; option 2's quotes and responses are garbled."},
+ {"id": "34429", "better": 2, "confidence": 1, "reason": "Completes sentence naturally and stays on the contract; option 1 wanders."},
+ {"id": "55549", "better": 2, "confidence": 1, "reason": "More fluent; option 1 has garbled dates and invented words."},
+ {"id": "86978", "better": 2, "confidence": 3, "reason": "Sensible, coherent guide; option 1 has stray label and contradictions."}
+]

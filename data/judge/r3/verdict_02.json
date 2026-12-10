@@ -1,0 +1,22 @@
+[
+ {"id": "69514", "better": 1, "confidence": 1, "reason": "Near tie; 2 adds odd 'plotting ahead' and rigid policies clash."},
+ {"id": "03127", "better": 2, "confidence": 2, "reason": "2's Plesk section more coherent; 1 has odd 'Mac Desktop is building'."},
+ {"id": "98773", "better": 1, "confidence": 1, "reason": "Both incoherent; 1 stays on tantrum, 2 contradicts cake and drifts."},
+ {"id": "50536", "better": 1, "confidence": 2, "reason": "2 has 'fearnism' typo, [quote] placeholder, garbled sentences."},
+ {"id": "73687", "better": 1, "confidence": 1, "reason": "Similar travelogue; 2 has more nonsensical sentences about distance, photos."},
+ {"id": "81810", "better": 2, "confidence": 1, "reason": "2 ties back to poetry, personal stores, Wookie; 1 repetitive ending."},
+ {"id": "13928", "better": 1, "confidence": 2, "reason": "2 has 'Echinacea fertilization', ungrammatical bits, self-contradiction."},
+ {"id": "85382", "better": 1, "confidence": 1, "reason": "Both drift into odd narrative; 2 has more broken fragments."},
+ {"id": "46389", "better": 2, "confidence": 1, "reason": "Both spammy; 2 slightly more coherent treatment section."},
+ {"id": "32090", "better": 1, "confidence": 2, "reason": "2 has merged heading, 'WiokEdu' glitch, odd degree claim."},
+ {"id": "89306", "better": 1, "confidence": 2, "reason": "1 gives clear options, fitting section header; 2 garbled with typos."},
+ {"id": "62883", "better": 2, "confidence": 1, "reason": "1 has nonsensical actions like 'indicate his cheek'; 2 smoother."},
+ {"id": "44755", "better": 1, "confidence": 2, "reason": "1 keeps the humorous voice; 2 has nonsense and offensive line."},
+ {"id": "37271", "better": 2, "confidence": 2, "reason": "1 drifts to girlfriend, landlord, nonsense; 2 continues garden tips."},
+ {"id": "88155", "better": 1, "confidence": 3, "reason": "1 continues devotional voice; 2 drifts into unrelated Talon story."},
+ {"id": "27788", "better": 1, "confidence": 2, "reason": "1 repetitive but on topic; 2 jumps to incoherent 1956 story."},
+ {"id": "94866", "better": 1, "confidence": 2, "reason": "2 has ungrammatical 'I'm a big contradictions' and odd logic."},
+ {"id": "37955", "better": 2, "confidence": 2, "reason": "1's guild-switching scenario confusing; 2's burnout section coherent."},
+ {"id": "92563", "better": 2, "confidence": 1, "reason": "1 has more nonsense (generator charging, New New York)."},
+ {"id": "48788", "better": 2, "confidence": 1, "reason": "2 stays on anagathics story; 1 drifts to unrelated relationship."}
+]

@@ -1,0 +1,5 @@
+{
+  "model": {"variant": "diffutran", "n_layers": 24, "d_model": 960, "n_heads": 24, "headdim": 32},
+  "data": {"dataset": "mlfoundations/dclm-baseline-1.0", "train_split": "train", "validation_split": "train", "sequence_length": 1024},
+  "train": {"output_dir": "runs/paper-240m-diffutran", "max_steps": 47684}
+}

@@ -1,0 +1,22 @@
+[
+ {"id": "36582", "better": 2, "confidence": 1, "reason": "Malaysian composer fits concert; pianist gender consistent; both have odd song titles."},
+ {"id": "83240", "better": 1, "confidence": 2, "reason": "Continues cabin description naturally; other has nonsensical advice and abrupt ending."},
+ {"id": "13764", "better": 1, "confidence": 2, "reason": "Keeps caravan/road narrative and photo-caption format; other drifts with geographic nonsense."},
+ {"id": "34595", "better": 1, "confidence": 1, "reason": "Both garbled; other has more incoherent fragments like '5 percents', '30 seconds'."},
+ {"id": "03233", "better": 1, "confidence": 2, "reason": "Coherent academic register; other has 'On theOf course' glitch and muddled logic."},
+ {"id": "73131", "better": 2, "confidence": 2, "reason": "'Safety in bonds' completes sentence naturally; oil discussion fits title."},
+ {"id": "87891", "better": 1, "confidence": 2, "reason": "Plausible comment thread with author reply; other rambles about fish nonsensically."},
+ {"id": "40596", "better": 1, "confidence": 1, "reason": "Both flawed; other's mother anecdote and media line more garbled."},
+ {"id": "81692", "better": 1, "confidence": 1, "reason": "Comments and author reply more coherent; other has garage non sequitur, glitch."},
+ {"id": "42554", "better": 2, "confidence": 2, "reason": "More logical sentences, Ecuador-Greece comparison fits; other has contradictory nonsense."},
+ {"id": "76197", "better": 2, "confidence": 1, "reason": "Market-timing point fits Swedroe; other has self-contradicting 'so easy' and Larry-Swedroe confusion."},
+ {"id": "89273", "better": 1, "confidence": 2, "reason": "Keeps devotional voice; other jumps into incoherent comment-section fragments."},
+ {"id": "44702", "better": 2, "confidence": 1, "reason": "Both shift abruptly to Talon story; other has 'worn and worn' glitch."},
+ {"id": "62888", "better": 1, "confidence": 1, "reason": "More coherent; other has contradictory 'twenty-somuch teenager sleep all day evening'."},
+ {"id": "94832", "better": 1, "confidence": 2, "reason": "Rebuttals mostly coherent; other's replies nonsensical (Jonah light, salaries)."},
+ {"id": "77789", "better": 2, "confidence": 1, "reason": "Both collapse into code TODOs; narrative portion smoother, no spacing glitch."},
+ {"id": "83531", "better": 2, "confidence": 1, "reason": "Fewer factual contradictions about death counts; closes the quoted block."},
+ {"id": "22225", "better": 2, "confidence": 2, "reason": "Closer to Ecclesiastes themes; other loops 'laughter of laughter' nonsense."},
+ {"id": "80420", "better": 1, "confidence": 2, "reason": "Coherent thread with reply; other has nonsensical salmon claim and bad arithmetic."},
+ {"id": "08842", "better": 2, "confidence": 1, "reason": "Near paraphrases; slightly cleaner grammar, fewer odd coinages."}
+]

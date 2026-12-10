@@ -1,0 +1,22 @@
+[
+ {"id": "31897", "better": 2, "confidence": 2, "reason": "Coherent move to mathematics; option 1 rambles into incoherent physics."},
+ {"id": "79040", "better": 1, "confidence": 1, "reason": "Both poor; option 2 has more absurd invented mythology and garbling."},
+ {"id": "55278", "better": 2, "confidence": 1, "reason": "Stays on topic; option 1 jumps abruptly to a forum answer."},
+ {"id": "88947", "better": 1, "confidence": 2, "reason": "Keeps the lesson format; option 2 rambles with nonsensical numbers."},
+ {"id": "53732", "better": 1, "confidence": 2, "reason": "Stays on IRB topic; option 2 veers into garbled fertility text."},
+ {"id": "20733", "better": 1, "confidence": 1, "reason": "More on bull running; option 2 drifts with absurd claims."},
+ {"id": "61244", "better": 1, "confidence": 1, "reason": "Keeps lesson structure; option 2's meter-stick passage is incoherent."},
+ {"id": "52135", "better": 2, "confidence": 2, "reason": "Fluent coin-example reasoning; option 1 has missing symbols and garble."},
+ {"id": "25719", "better": 1, "confidence": 1, "reason": "Option 2 more garbled with absurd characters and events."},
+ {"id": "25391", "better": 2, "confidence": 1, "reason": "More readable sentences, though it drifts to induction motors."},
+ {"id": "15674", "better": 1, "confidence": 3, "reason": "Readable and on topic; option 2 has invented words and garble."},
+ {"id": "65200", "better": 1, "confidence": 1, "reason": "Both nonsensical stats; option 1 slightly more fluent prose."},
+ {"id": "58354", "better": 2, "confidence": 3, "reason": "Coherent argument; option 1 is ungrammatical and garbled."},
+ {"id": "85905", "better": 2, "confidence": 2, "reason": "Continues the analogy fluently; option 1 is rambling and garbled."},
+ {"id": "81191", "better": 1, "confidence": 2, "reason": "Fluent and on topic; option 2 ends in junk ticker text."},
+ {"id": "84685", "better": 2, "confidence": 2, "reason": "Stays on interactive TV; option 1 invents patent case and references."},
+ {"id": "83220", "better": 1, "confidence": 3, "reason": "Natural forum voice and closure; option 2 is garbled."},
+ {"id": "03725", "better": 2, "confidence": 2, "reason": "Readable blog roundup; option 1 is garbled and offensive nonsense."},
+ {"id": "66019", "better": 2, "confidence": 1, "reason": "More fluent; option 1 has garbled words and broken grammar."},
+ {"id": "99033", "better": 2, "confidence": 2, "reason": "Coherent continuation of the essay; option 1 drifts into comments."}
+]

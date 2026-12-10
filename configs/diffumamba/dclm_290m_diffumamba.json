@@ -1,0 +1,67 @@
+{
+  "model": {
+    "variant": "diffumamba",
+    "n_layers": 12,
+    "d_model": 960,
+    "n_heads": 24,
+    "mlp_ratio_transformer": 4.0,
+    "mlp_ratio_mamba": 2.0,
+    "time_embed_dim": 128,
+    "position_encoding": "rope",
+    "mamba_impl": "mamba_ssm",
+    "d_state": 128,
+    "d_conv": 4,
+    "expand": 2,
+    "headdim": 32,
+    "tie_embeddings": false
+  },
+  "data": {
+    "dataset": "mlfoundations/dclm-baseline-1.0",
+    "tokenizer": "gpt2",
+    "sequence_length": 1024,
+    "local_train": "data/dclm/train.bin",
+    "local_validation": "data/dclm/val.bin",
+    "block_seed": 17
+  },
+  "train": {
+    "output_dir": "runs/dclm_290m_diffumamba",
+    "seed": 17,
+    "max_steps": 47684,
+    "micro_batch_size": 16,
+    "global_batch_size": 512,
+    "learning_rate": 0.0001,
+    "min_learning_rate": 1e-06,
+    "warmup_steps": 2000,
+    "weight_decay": 0.1,
+    "beta1": 0.9,
+    "beta2": 0.95,
+    "adam_eps": 1e-08,
+    "grad_clip": 1.0,
+    "ema_decay": 0.9999,
+    "ema_warmup": true,
+    "sampling_epsilon": 0.001,
+    "antithetic_sampling": true,
+    "precision": "bf16",
+    "log_every": 20,
+    "eval_every": 500,
+    "save_every": 500,
+    "keep_step_checkpoints": 1,
+    "validation_batches": 32,
+    "validation_seed": 1234,
+    "require_cuda": true,
+    "keep_steps": [
+      9500,
+      20000,
+      30000,
+      40000
+    ]
+  },
+  "eval": {
+    "batch_size": 1,
+    "mc_samples": 32,
+    "p": 8,
+    "block_length": 32,
+    "greedy": true,
+    "seed": 17
+  }
+}

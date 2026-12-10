@@ -1,0 +1,22 @@
+[
+ {"id": "14571", "better": 2, "confidence": 1, "reason": "Both garbled; 2 slightly more coherent rebuttals, names Genesis correctly."},
+ {"id": "68562", "better": 1, "confidence": 2, "reason": "2 says green/red energy, contradicting 'no colors'; odd bowel tangent."},
+ {"id": "85631", "better": 1, "confidence": 1, "reason": "2 moves Patterson to LA, 'RU 5086', too many deaths listed."},
+ {"id": "96808", "better": 2, "confidence": 2, "reason": "1 has 'stayht' glitch, wrong date, garbled mother anecdote."},
+ {"id": "99992", "better": 1, "confidence": 2, "reason": "2 collapses into ungrammatical fragments at the end."},
+ {"id": "40420", "better": 2, "confidence": 2, "reason": "1 says 'fat deficit' then more fat; '25:2' ratio nonsense."},
+ {"id": "91646", "better": 2, "confidence": 1, "reason": "1 has absurd fasting windows and loops; 2 drifts but reads naturally."},
+ {"id": "41458", "better": 1, "confidence": 1, "reason": "1 ties back to robot joke, warmer coherent ending."},
+ {"id": "10542", "better": 2, "confidence": 2, "reason": "1's 'joyfully signed I hate dad' contradicts resolution; confusing pronouns."},
+ {"id": "27295", "better": 2, "confidence": 2, "reason": "2 links to bonds and oil, matching title; 1 rambles, repeats word."},
+ {"id": "56053", "better": 1, "confidence": 1, "reason": "Both spammy; 2 copies a sentence verbatim and has broken fragments."},
+ {"id": "75464", "better": 1, "confidence": 1, "reason": "1 states Swedroe's view sensibly; 2 nonsense about Greenspan, GS."},
+ {"id": "22528", "better": 1, "confidence": 1, "reason": "Near-identical; 2 inserts non sequitur about Friedman."},
+ {"id": "04753", "better": 2, "confidence": 2, "reason": "1 has garbled phrases ('to what next', 'carefully during and')."},
+ {"id": "30359", "better": 1, "confidence": 2, "reason": "1 continues concert review naturally; 2 choppy, contradictory evening."},
+ {"id": "61652", "better": 1, "confidence": 1, "reason": "Both confused; 1 follows von Karma thread more readably."},
+ {"id": "04398", "better": 2, "confidence": 2, "reason": "1 drifts to landlord, girlfriend, offensive aside; 2 stays on yard."},
+ {"id": "51505", "better": 1, "confidence": 2, "reason": "2 has broken sentences in items 7 and 8, odd funeral turn."},
+ {"id": "98828", "better": 2, "confidence": 2, "reason": "1 has 'fearnism' glitch and nonsensical Labour paragraph."},
+ {"id": "14689", "better": 1, "confidence": 2, "reason": "1 returns to blogger's voice; 2 contradicts Livermore, broken list."}
+]

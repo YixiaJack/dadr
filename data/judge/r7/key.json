@@ -1,0 +1,610 @@
+{
+ "pairs": [
+  "rcAe-T0.9-s1:qwen7b",
+  "qwen7b:gold"
+ ],
+ "prompt_ids": [
+  19,
+  23,
+  24,
+  25,
+  29,
+  30,
+  31,
+  35,
+  37,
+  44,
+  46,
+  48,
+  63,
+  77,
+  109,
+  113,
+  114,
+  123,
+  165,
+  187,
+  202,
+  203,
+  214,
+  217,
+  222,
+  259,
+  274,
+  282,
+  289,
+  295,
+  298,
+  299,
+  321,
+  322,
+  333,
+  420,
+  423,
+  465,
+  485,
+  499
+ ],
+ "items": {
+  "17455": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 19,
+   "a_is": 2,
+   "chars": 1066
+  },
+  "18907": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 23,
+   "a_is": 1,
+   "chars": 1096
+  },
+  "74830": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 24,
+   "a_is": 2,
+   "chars": 1095
+  },
+  "89391": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 25,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "76231": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 29,
+   "a_is": 1,
+   "chars": 948
+  },
+  "24624": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 30,
+   "a_is": 2,
+   "chars": 1054
+  },
+  "71793": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 31,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "73972": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 35,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "26995": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 37,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "69693": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 44,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "41175": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 46,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "59399": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 48,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "32561": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 63,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "91618": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 77,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "10728": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 109,
+   "a_is": 2,
+   "chars": 976
+  },
+  "68838": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 113,
+   "a_is": 2,
+   "chars": 1147
+  },
+  "45020": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 114,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "37740": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 123,
+   "a_is": 2,
+   "chars": 199
+  },
+  "09594": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 165,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "54804": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 187,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "44833": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 202,
+   "a_is": 1,
+   "chars": 425
+  },
+  "64089": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 203,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "87584": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 214,
+   "a_is": 1,
+   "chars": 892
+  },
+  "73148": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 217,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "41123": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 222,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "45898": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 259,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "76008": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 274,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "09012": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 282,
+   "a_is": 2,
+   "chars": 531
+  },
+  "35381": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 289,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "87051": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 295,
+   "a_is": 1,
+   "chars": 987
+  },
+  "95834": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 298,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "84820": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 299,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "89291": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 321,
+   "a_is": 2,
+   "chars": 1354
+  },
+  "37302": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 322,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "87641": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 333,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "60515": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 420,
+   "a_is": 1,
+   "chars": 619
+  },
+  "80074": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 423,
+   "a_is": 1,
+   "chars": 1068
+  },
+  "07727": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 465,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "37674": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 485,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "32455": {
+   "a": "rcAe-T0.9-s1",
+   "b": "qwen7b",
+   "prompt_id": 499,
+   "a_is": 1,
+   "chars": 1084
+  },
+  "65078": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 19,
+   "a_is": 1,
+   "chars": 1066
+  },
+  "58875": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 23,
+   "a_is": 1,
+   "chars": 1106
+  },
+  "36416": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 24,
+   "a_is": 1,
+   "chars": 1095
+  },
+  "56429": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 25,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "36493": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 29,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "47024": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 30,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "49865": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 31,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "19781": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 35,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "19830": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 37,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "30583": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 44,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "77217": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 46,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "36953": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 48,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "54912": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 63,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "79929": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 77,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "16448": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 109,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "67566": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 113,
+   "a_is": 2,
+   "chars": 1147
+  },
+  "85847": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 114,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "07076": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 123,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "89204": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 165,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "51429": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 187,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "51658": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 202,
+   "a_is": 1,
+   "chars": 451
+  },
+  "83137": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 203,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "24983": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 214,
+   "a_is": 1,
+   "chars": 892
+  },
+  "27363": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 217,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "14408": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 222,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "06891": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 259,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "74289": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 274,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "13299": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 282,
+   "a_is": 1,
+   "chars": 531
+  },
+  "80443": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 289,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "27256": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 295,
+   "a_is": 1,
+   "chars": 987
+  },
+  "19470": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 298,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "45533": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 299,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "62147": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 321,
+   "a_is": 2,
+   "chars": 1354
+  },
+  "63972": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 322,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "61078": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 333,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "40875": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 420,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "13393": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 423,
+   "a_is": 1,
+   "chars": 1068
+  },
+  "97039": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 465,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "90709": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 485,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "03027": {
+   "a": "qwen7b",
+   "b": "gold",
+   "prompt_id": 499,
+   "a_is": 1,
+   "chars": 1084
+  }
+ }
+}

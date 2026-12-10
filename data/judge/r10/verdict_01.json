@@ -1,0 +1,22 @@
+[
+ {"id": "12583", "better": 1, "confidence": 3, "reason": "Stays on the summit; the other drifts into garbled invented math claims."},
+ {"id": "76617", "better": 2, "confidence": 1, "reason": "Both plausible; second reads more naturally, first is repetitive."},
+ {"id": "91471", "better": 2, "confidence": 1, "reason": "Second flows as reflection; first is convoluted and ends abruptly."},
+ {"id": "80389", "better": 2, "confidence": 1, "reason": "Second's dialogue more coherent despite stray prompt at end; first is garbled."},
+ {"id": "33963", "better": 2, "confidence": 1, "reason": "First contradicts the beginning on default form method; second stays consistent."},
+ {"id": "21731", "better": 1, "confidence": 2, "reason": "First is fluent; second contradicts incessant talking and has odd phrases."},
+ {"id": "65090", "better": 1, "confidence": 1, "reason": "First gives concrete short-term effect; second is vague and illogical."},
+ {"id": "12662", "better": 1, "confidence": 1, "reason": "Both poor; second adds fake quote and absurd, inconsistent statistics."},
+ {"id": "41867", "better": 2, "confidence": 1, "reason": "Second proceeds logically into concepts; first restarts with an odd Introduction."},
+ {"id": "25162", "better": 1, "confidence": 2, "reason": "Second misuses 'becoming available' and rambles incoherently; first is clear."},
+ {"id": "12156", "better": 1, "confidence": 2, "reason": "First keeps consistent citation format; second has invented words and off-topic refs."},
+ {"id": "76668", "better": 1, "confidence": 3, "reason": "First continues the list; second veers into garbled calculus."},
+ {"id": "68601", "better": 2, "confidence": 3, "reason": "Second reads like real news; first has absurd facts and a summary intrusion."},
+ {"id": "39696", "better": 1, "confidence": 2, "reason": "First stays coherent; second becomes garbled and drifts to unrelated blog posts."},
+ {"id": "76395", "better": 2, "confidence": 1, "reason": "First contradicts the commenter's stance and has errors; both are messy."},
+ {"id": "31641", "better": 1, "confidence": 1, "reason": "First stays in the story; second breaks into unrelated meta commentary."},
+ {"id": "17794", "better": 2, "confidence": 2, "reason": "First is an incoherent monologue; second's dialogue is mostly sensible."},
+ {"id": "42999", "better": 1, "confidence": 1, "reason": "First keeps the radio-notes style; second becomes absurd globe-trotting narrative."},
+ {"id": "74348", "better": 2, "confidence": 1, "reason": "Both poor; first has wrong arithmetic and garbled Q&A."},
+ {"id": "04312", "better": 1, "confidence": 1, "reason": "First's dialogue somewhat more coherent; second is disjointed with quote errors."}
+]

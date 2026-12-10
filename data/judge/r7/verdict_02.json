@@ -1,0 +1,22 @@
+[
+ {"id": "45020", "better": 2, "confidence": 2, "reason": "Coherent step-by-step tutorial; option 1 invents File Maker and inconsistent layer counts."},
+ {"id": "95834", "better": 2, "confidence": 2, "reason": "Stays on Hyderabadi language topic; option 1 contradicts itself about movie review."},
+ {"id": "37740", "better": 1, "confidence": 2, "reason": "Extends the location-momentum joke logically; option 2 is vague and self-undermining."},
+ {"id": "36493", "better": 1, "confidence": 3, "reason": "Detailed, consistent jacquemart history; option 2 drifts with contradictory church dates."},
+ {"id": "18907", "better": 1, "confidence": 3, "reason": "Option 2 collapses into an endless string of digits."},
+ {"id": "87584", "better": 1, "confidence": 2, "reason": "Follows the established procedure cleanly; option 2 lists implausible fields and iTunes cmdlet."},
+ {"id": "84820", "better": 2, "confidence": 2, "reason": "Plausible interview about writing; option 1 has absurd claims and misattributed book."},
+ {"id": "19470", "better": 1, "confidence": 3, "reason": "Delivers promised Hyderabadi phrases authentically; option 2 invents 'Haringaat' and contradicts itself."},
+ {"id": "67566", "better": 1, "confidence": 2, "reason": "Continues listing format naturally; option 2 repeats phrases and claims absurd generator."},
+ {"id": "83137", "better": 2, "confidence": 3, "reason": "Fits the comedic campaign tone; option 1 is incoherent with repeated lines."},
+ {"id": "19781", "better": 1, "confidence": 2, "reason": "Coherent narrative; option 2 has absurd 'Vice King' and contradictory powers."},
+ {"id": "45898", "better": 2, "confidence": 3, "reason": "Stays on Brad Pitt films; option 1 veers into unrelated forum chatter."},
+ {"id": "54912", "better": 1, "confidence": 1, "reason": "Stays on Safe Harbor argument; option 2 abruptly switches topics and documents."},
+ {"id": "68838", "better": 1, "confidence": 3, "reason": "Option 2 degenerates into repeated 'only Toyota' filler."},
+ {"id": "51429", "better": 1, "confidence": 2, "reason": "Natural forum banter; option 2 has invented word and muddled replies."},
+ {"id": "32561", "better": 2, "confidence": 2, "reason": "Coherent on-topic argument; option 1 has fabricated quotes and garbled sentences."},
+ {"id": "16448", "better": 1, "confidence": 2, "reason": "Sensible diversification explanation; option 2 describes an absurd fee structure."},
+ {"id": "19830", "better": 2, "confidence": 3, "reason": "Matches context of the quote; option 1 rambles with implausible Kilpatrick segment."},
+ {"id": "77217", "better": 2, "confidence": 2, "reason": "Plausible cleanup commands and natural blog flow; option 1 deletes unrelated system folders."},
+ {"id": "36953", "better": 2, "confidence": 2, "reason": "Specific, vivid continuation about ITEC tools; option 1 is generic cloud exposition."}
+]

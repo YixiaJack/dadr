@@ -1,0 +1,64 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.4375,
+ "pairs": {
+  "rcAe-T0.9-s1:qwen7b": {
+   "n": 40,
+   "a_win_rate": 0.225,
+   "ci95": [
+    0.1,
+    0.375
+   ],
+   "sign_p": 0.0006795482549932785,
+   "conf_weighted_margin": -0.5813953488372093,
+   "high_conf_share": 0.3,
+   "reasons_when_a_lost": [
+    "Completes list and closes post; other drifts into regex and WordPress.",
+    "Coherent satire with punchline; other spirals into confusing nuclear nonsense.",
+    "Coherent scene; option 1 dialogue is confused and contradictory.",
+    "Correctly describes jacquemart; other invents absurd twin towns and geography.",
+    "Coherent fan-culture argument; continuation 1 has nonsensical sentences.",
+    "Closer to history; other invents a prime minister and Kurdish deportation.",
+    "Completes the quote naturally; other confuses speakers and invents Charlottesville coup.",
+    "Both flawed; other drifts into garbled nonsense posts."
+   ],
+   "reasons_when_a_won": [
+    "Option 2 collapses into an endless string of digits.",
+    "Continuation 1 degenerates into endless repetition of 'really'.",
+    "Keeps interview format coherently; other garbles IBM history facts.",
+    "Stays on the student; continuation 2 confuses who the teacher is.",
+    "Follows the established procedure cleanly; option 2 lists implausible fields and iTunes cmdlet.",
+    "Both flawed; option 1's repetitive Pop! list is worse.",
+    "Plausible interview about writing; option 1 has absurd claims and misattributed book.",
+    "Fits 'Ex UNT' and blog feud voice; other has nonsensical point system."
+   ]
+  },
+  "qwen7b:gold": {
+   "n": 40,
+   "a_win_rate": 0.05,
+   "ci95": [
+    0.0,
+    0.125
+   ],
+   "sign_p": 1.4933903003111482e-09,
+   "conf_weighted_margin": -0.9583333333333334,
+   "high_conf_share": 0.475,
+   "reasons_when_a_lost": [
+    "Warm, fitting conclusion; option 1 has odd items and absurd comment.",
+    "Other degenerates into a massive digit string.",
+    "Satire stays coherent and ties back to mining media fame.",
+    "Picks up 'magical' smoothly with fluent flashback; other is disjointed.",
+    "Detailed, consistent jacquemart history; option 2 drifts with contradictory church dates.",
+    "Option 2 degenerates into endless repetition of 'really'.",
+    "Thoughtful, fluent essay; option 2 has absurd license and circular fanfiction.",
+    "Coherent narrative; option 2 has absurd 'Vice King' and contradictory powers."
+   ],
+   "reasons_when_a_won": [
+    "Stays on Safe Harbor argument; option 2 abruptly switches topics and documents.",
+    "Consistent with author's stance; other contradicts praise of Libyans."
+   ]
+  }
+ }
+}

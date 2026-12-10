@@ -1,0 +1,22 @@
+[
+{"id": "83632", "better": 1, "confidence": 2, "reason": "Messy but plausible scene; option 2 turns absurd (igloo, sack over head)."},
+{"id": "61835", "better": 1, "confidence": 1, "reason": "Opens with fluent comment-policy Spanish; option 2 garbled throughout."},
+{"id": "50407", "better": 1, "confidence": 2, "reason": "Fluent blog reasoning; option 2 has nonsensical company and tango claims."},
+{"id": "07967", "better": 2, "confidence": 2, "reason": "Completes footnote sentence naturally; option 1 rambles repetitively."},
+{"id": "69106", "better": 2, "confidence": 1, "reason": "Option 1 repeats headings and contradicts the author's stance."},
+{"id": "49927", "better": 1, "confidence": 2, "reason": "Coherent ski narrative; option 2 has absurd temperatures and geography."},
+{"id": "26082", "better": 2, "confidence": 2, "reason": "Elbowing the audience completes the joke-teller idiom correctly."},
+{"id": "24803", "better": 1, "confidence": 2, "reason": "Stays on reissue topic; option 2 drifts to unrelated band story."},
+{"id": "00874", "better": 2, "confidence": 2, "reason": "Fluent commentary; option 1 jumps to a museum review template."},
+{"id": "36477", "better": 2, "confidence": 2, "reason": "Fluent prose despite odd rules; option 1 degrades into garbled equations."},
+{"id": "09567", "better": 2, "confidence": 1, "reason": "First part reads naturally; option 1 has diapers, 911, contradictions."},
+{"id": "54898", "better": 1, "confidence": 2, "reason": "Coherent argument consistent with the essay's stance."},
+{"id": "01131", "better": 1, "confidence": 2, "reason": "Fluent critical prose; option 2 has garbled dates and invented words."},
+{"id": "58304", "better": 2, "confidence": 1, "reason": "Both absurd; option 1 jumps to Cuba, Jamaica, India."},
+{"id": "14920", "better": 2, "confidence": 2, "reason": "Stays on inventor-versus-entrepreneur theme; option 1 is incoherent."},
+{"id": "47310", "better": 1, "confidence": 2, "reason": "Clear fluent conclusion; option 2 has garbled reasoning."},
+{"id": "68285", "better": 2, "confidence": 1, "reason": "Fits the line better; option 1 is broken dialogue fragments."},
+{"id": "28058", "better": 2, "confidence": 1, "reason": "Mostly fluent museum description; option 1 ends in garbled sentences."},
+{"id": "31618", "better": 1, "confidence": 2, "reason": "Stays on artillery roles; option 2 drifts into nonsense statistics."},
+{"id": "67023", "better": 1, "confidence": 1, "reason": "Readable dialogue before markup junk; option 2 incoherent fragments throughout."}
+]

@@ -1,0 +1,22 @@
+[
+ {"id": "21686", "better": 2, "confidence": 1, "reason": "Both err; 1 claims hypothalamus lies in hypothalamus, a nerve cord."},
+ {"id": "84860", "better": 1, "confidence": 2, "reason": "1 is fluent history; 2 has garbled sentences and incoherent quoted passage."},
+ {"id": "40863", "better": 2, "confidence": 3, "reason": "2 is coherent blog prose; 1 has absurd figures and garbled sentences."},
+ {"id": "27271", "better": 1, "confidence": 2, "reason": "1 keeps the link-blog format; 2 rambles with absurd personal claims."},
+ {"id": "44937", "better": 1, "confidence": 2, "reason": "1 is coherent reflection; 2 says God sinned and repeats incoherently."},
+ {"id": "27252", "better": 1, "confidence": 3, "reason": "1 is coherent; 2 lists nonsensical numbers and garbled statistics."},
+ {"id": "59609", "better": 1, "confidence": 2, "reason": "1 is mostly fluent; 2 is garbled with typos and contradictory defences."},
+ {"id": "57137", "better": 1, "confidence": 2, "reason": "1 stays on topic; 2 jumps incoherently between unrelated historical claims."},
+ {"id": "38272", "better": 2, "confidence": 1, "reason": "2 replies naturally to the Dalmatian joke in forum style."},
+ {"id": "71595", "better": 2, "confidence": 3, "reason": "2 continues the Fiat argument naturally; 1 derails with absurd figures."},
+ {"id": "50021", "better": 2, "confidence": 1, "reason": "2 continues the poem with its refrain; both later derail."},
+ {"id": "18573", "better": 2, "confidence": 3, "reason": "2 is fluent and consistent; 1 contradicts death dates and repeats."},
+ {"id": "74672", "better": 2, "confidence": 1, "reason": "Near identical; period completes the sentence cleanly."},
+ {"id": "08153", "better": 1, "confidence": 2, "reason": "1 has plausible paths and prose; 2 lists absurd unrelated paths."},
+ {"id": "27162", "better": 1, "confidence": 1, "reason": "Both garbled math; 1 stays closer to anafunctor cocycle topic."},
+ {"id": "26248", "better": 2, "confidence": 2, "reason": "2 is coherent; 1 contradicts itself and ends with a Reddit karma joke."},
+ {"id": "42030", "better": 2, "confidence": 1, "reason": "2 is more fluent; 1 contradicts itself and ends incoherently."},
+ {"id": "54105", "better": 1, "confidence": 3, "reason": "1 reads as ethnography; 2 degenerates into repeated Jogi-Jogi nonsense."},
+ {"id": "01231", "better": 1, "confidence": 2, "reason": "1 is grammatical math prose; 2 has garbled words and number junk."},
+ {"id": "92820", "better": 2, "confidence": 2, "reason": "2 is fluent essay prose; 1 has broken structure and invented links."}
+]

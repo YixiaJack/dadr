@@ -1,0 +1,63 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.55,
+ "pairs": {
+  "rcAe-T0.9:remdmL-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.9,
+   "ci95": [
+    0.8,
+    0.975
+   ],
+   "sign_p": 1.8570244719740003e-07,
+   "conf_weighted_margin": 0.8837209302325582,
+   "high_conf_share": 0.375,
+   "reasons_when_a_lost": [
+    "Natural review voice matching 3/5 verdict; other has invented words.",
+    "Keeps describing the stepmother; the other confuses Joan as a real family member.",
+    "1 fits 'Getting around'; 2 has absurd 'Paros and Paros Island' flights.",
+    "2 continues the poem with its refrain; both later derail."
+   ],
+   "reasons_when_a_won": [
+    "Fluent legal explainer; the other has broken sentences like 'Sue damages... can occur'.",
+    "Mostly fluent history; the other has anachronisms like antibiotics and garbled grammar.",
+    "Both muddled; 2 at least discusses the writer's viewpoint, 1 has invented words.",
+    "1 is unreadable LaTeX garbage; 2 reads like structured math prose.",
+    "2 is coherent blog prose; 1 has absurd figures and garbled sentences.",
+    "Plausible commands and advice; the other deletes unrelated apps and rambles.",
+    "Fluent and consistent; other has pronoun chaos, random deaths, broken words.",
+    "Fluent recruitment narrative; the other is garbled and absurd."
+   ]
+  },
+  "rcAe-T0.9:dusf8": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.775,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.8421052631578947,
+   "high_conf_share": 0.225,
+   "reasons_when_a_lost": [
+    "1 fluent though drifting; 2 contradicts itself and repeats at end.",
+    "'Badtux the Sicko' is a plausible signature; '-the-Pan' is odd.",
+    "Natural My Lai link and relevant comments; other self-contradicts badly.",
+    "Both confuse Joan, but other has stronger contradictions.",
+    "2 has plausible acknowledgments; 1 lists absurd, repetitive unrelated funders."
+   ],
+   "reasons_when_a_won": [
+    "1 is mostly fluent; 2 is garbled with typos and contradictory defences.",
+    "Mostly fluent and on topic; other has absurd cow-husband detail.",
+    "Both garbled math; 1 stays closer to anafunctor cocycle topic.",
+    "1 is coherent; 2 lists nonsensical numbers and garbled statistics.",
+    "1 has plausible paths and prose; 2 lists absurd unrelated paths.",
+    "Coherent synopsis and review; other has absurd anatomy and garbled words.",
+    "Fluent journalistic prose; other garbled with wrong name and timeline.",
+    "2 continues the Fiat argument naturally; 1 derails with absurd figures."
+   ]
+  }
+ }
+}

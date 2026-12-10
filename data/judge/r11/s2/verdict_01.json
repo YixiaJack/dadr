@@ -1,0 +1,22 @@
+[
+ {"id": "74061", "better": 2, "confidence": 2, "reason": "Continues the rant sentence coherently; option 1 jumps erratically between fragments."},
+ {"id": "43876", "better": 1, "confidence": 2, "reason": "Later blog post is fluent; option 2 has garbled captions and run-on nonsense."},
+ {"id": "33857", "better": 2, "confidence": 2, "reason": "More fluent and stays on the credibility dispute; option 1 is muddled."},
+ {"id": "33647", "better": 2, "confidence": 2, "reason": "Continues the Ryan/Opal thread sensibly; option 1 is repetitive gibberish."},
+ {"id": "95544", "better": 2, "confidence": 1, "reason": "Both muddled; option 1 contradicts itself and ends in cast/reference junk."},
+ {"id": "30674", "better": 1, "confidence": 2, "reason": "Fluent soap-summary prose; option 2 has broken grammar and fragments."},
+ {"id": "00536", "better": 2, "confidence": 3, "reason": "Fluent battle narrative; option 1 is garbled and repeats earlier text."},
+ {"id": "04690", "better": 1, "confidence": 2, "reason": "Plausible legal fact pattern; option 2 has absurd physical details."},
+ {"id": "75655", "better": 2, "confidence": 2, "reason": "Keeps the 'ca' keyword pattern with less repetition than option 1."},
+ {"id": "10148", "better": 1, "confidence": 2, "reason": "More consistent plot; option 2 contradicts premise and has odd cast list."},
+ {"id": "20588", "better": 1, "confidence": 1, "reason": "Child's perjury answer fits well, though later rambles; option 2 invents absurdities."},
+ {"id": "74696", "better": 1, "confidence": 1, "reason": "Prose stays loosely on topic; option 2 becomes fabricated nonsense references."},
+ {"id": "68422", "better": 2, "confidence": 2, "reason": "More plausible varied citations; option 1 repeats one author implausibly."},
+ {"id": "34457", "better": 2, "confidence": 1, "reason": "Starts with sensible diversification point; option 1 is garbled throughout."},
+ {"id": "77945", "better": 2, "confidence": 1, "reason": "More fluent interview speech; option 1 has odd, disconnected remarks."},
+ {"id": "05977", "better": 2, "confidence": 2, "reason": "Readable dialogue; option 1 is incoherent and loops on 'in a way'."},
+ {"id": "80902", "better": 1, "confidence": 3, "reason": "Continues the market commentary naturally; option 2 jumps to a comment thread."},
+ {"id": "00389", "better": 1, "confidence": 3, "reason": "Completes the Romy sentence naturally and stays on the interview topic."},
+ {"id": "65277", "better": 1, "confidence": 3, "reason": "Stays on stream processing; option 2 jumps to unrelated posts and broken code."},
+ {"id": "91985", "better": 1, "confidence": 3, "reason": "Coherent, fitting conclusion; option 2 is garbled and fragmentary."}
+]

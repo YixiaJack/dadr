@@ -1,0 +1,22 @@
+[
+ {"id": "62776", "better": 2, "confidence": 2, "reason": "Continuation 1 has garbled names, fake references and incoherent forum fragments."},
+ {"id": "37419", "better": 2, "confidence": 2, "reason": "Both absurd, but 2 is fluent and stays on flights; 1 is jumbled."},
+ {"id": "57063", "better": 2, "confidence": 3, "reason": "Continuation 1 has broken HTML, typos and contradictions; 2 is clear."},
+ {"id": "31376", "better": 1, "confidence": 1, "reason": "Both muddled; 2's invented rep schemes are numerically absurd."},
+ {"id": "31481", "better": 1, "confidence": 2, "reason": "Continuation 2 has fake repetitive command output and nonsense pipelines."},
+ {"id": "71956", "better": 1, "confidence": 2, "reason": "Continuation 1 reads as natural forum comments; 2 has confused quoting."},
+ {"id": "25025", "better": 1, "confidence": 1, "reason": "Both incoherent, but 2 loops on 'what?' and slips into first person."},
+ {"id": "69924", "better": 2, "confidence": 1, "reason": "Continuation 1 garbles data flow and PUT; 2 is more fluent overall."},
+ {"id": "35611", "better": 2, "confidence": 2, "reason": "Continuation 2 actually describes the fight; 1 has contradictory dates."},
+ {"id": "84226", "better": 2, "confidence": 2, "reason": "Continuation 1 has nonsensical tips like winter boots and cooking windows."},
+ {"id": "08511", "better": 1, "confidence": 2, "reason": "Continuation 1 is coherent and natural; 2 degrades into garbled grammar."},
+ {"id": "78005", "better": 1, "confidence": 2, "reason": "Continuation 1 stays in the scene; 2 jumps to an unrelated story."},
+ {"id": "17560", "better": 2, "confidence": 2, "reason": "Continuation 1 jumps through dozens of chapter headers incoherently."},
+ {"id": "64980", "better": 2, "confidence": 1, "reason": "Both fine; 2 gives a fitting fact-check verdict."},
+ {"id": "60482", "better": 1, "confidence": 1, "reason": "Both poor; 2 has tautological points and sentence fragments."},
+ {"id": "15253", "better": 2, "confidence": 1, "reason": "Continuation 1 veers into false, absurd math statements."},
+ {"id": "23926", "better": 2, "confidence": 1, "reason": "Continuation 2 follows the sick child naturally, though timeline is muddled."},
+ {"id": "78919", "better": 2, "confidence": 3, "reason": "Continuation 2 completes the headline list; 1 is a garbled fragment."},
+ {"id": "65787", "better": 1, "confidence": 1, "reason": "Continuation 1 completes the journal title more plausibly."},
+ {"id": "68400", "better": 2, "confidence": 2, "reason": "Continuation 2's story is fluent; 1 has nonsensical math claims."}
+]

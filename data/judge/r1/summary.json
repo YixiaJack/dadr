@@ -1,0 +1,108 @@
+{
+ "n_items": 200,
+ "n_judged": 200,
+ "missing": [],
+ "position1_rate": 0.545,
+ "pairs": {
+  "dusAu:dusf8": {
+   "n": 50,
+   "a_win_rate": 0.26,
+   "ci95": [
+    0.14,
+    0.38
+   ],
+   "sign_p": 0.000936222910851825,
+   "conf_weighted_margin": -0.4888888888888889,
+   "high_conf_share": 0.12,
+   "reasons_when_a_lost": [
+    "Both ramble; other becomes more incoherent about burning and sanctuary.",
+    "Both flawed; option 2 later prose fits ITEC, option 1 invents acronyms.",
+    "Game blog flows reasonably; option 2 full of ungrammatical, senseless sentences.",
+    "More readable parenting narrative; option 2 has garbled sentences.",
+    "1 stays on the film review; 2 drifts to Iraq, Spain.",
+    "Both muddled; option 1 stays closer to election argument, less run-on.",
+    "Both rambling; second keeps names and 'negate his role' slightly better.",
+    "Readable plot ending and cast; other is a tangle of invented names."
+   ],
+   "reasons_when_a_won": [
+    "More plausible on-topic references; option 2 absurd topics, restarted numbering.",
+    "Keeps essay register; other invents nonsensical fictional scene.",
+    "Both muddled; 1 stays closer to confirmation-process topic.",
+    "Both have technical errors; first keeps tutorial voice with clear recap.",
+    "Readable comment-thread argument; other has broken number dump and nonsense.",
+    "Mostly on-topic despite awkwardness; other has blatant nonsense.",
+    "2 loops 'the worst' repeatedly; 1 stays on Hyderabadi Hindi.",
+    "Fluent and fits blog structure; other rambles with contradictions."
+   ]
+  },
+  "dusAu:dusA": {
+   "n": 50,
+   "a_win_rate": 0.04,
+   "ci95": [
+    0.0,
+    0.1
+   ],
+   "sign_p": 2.2666313270747196e-12,
+   "conf_weighted_margin": -0.9607843137254902,
+   "high_conf_share": 0.2,
+   "reasons_when_a_lost": [
+    "Cleaner reference formatting; other has garbled words and malformed citations.",
+    "Both incoherent transcripts; second slightly more readable.",
+    "Consistent ITEC references and fluent prose; option 1 has glitches.",
+    "2 clearer argument; 1 has nonsensical phrases like flesh tiger.",
+    "Mostly grammatical, consistent story; other is badly garbled.",
+    "2 coherent parenting account; 1 has garbled, nonsensical sentences.",
+    "Coherent film-criticism register; other invents Iraq, Spain and collapses into jargon.",
+    "More grammatical though drifts; other is ungrammatical run-ons."
+   ],
+   "reasons_when_a_won": [
+    "Both drift into pseudo-code; second's opening fits incentives topic better.",
+    "Supplier quotes fit topic; other contradicts JORM fact and wanders oddly."
+   ]
+  },
+  "dusAu:gold": {
+   "n": 50,
+   "a_win_rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sign_p": 1.7763568394002505e-15,
+   "conf_weighted_margin": -1.0,
+   "high_conf_share": 0.92,
+   "reasons_when_a_lost": [
+    "Plausible, well-formed references; option 2 has garbled names and journals.",
+    "1 reads as a real transcript; 2 is garbled throughout.",
+    "Specific, coherent ITEC tools and demo; other has invented garbled names.",
+    "1 eloquent, coherent essay; 2 nonsensical academic word salad.",
+    "Coherent game diary consistent with food and travel; other incoherent.",
+    "Coherent diet plan despite document break; other rambles incoherently.",
+    "Coherent review about Owen and Sassoon; other drifts to Iraq, Spain.",
+    "Continues the argument coherently in same voice; other is rambling word salad."
+   ],
+   "reasons_when_a_won": []
+  },
+  "dusf8:gold": {
+   "n": 50,
+   "a_win_rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sign_p": 1.7763568394002505e-15,
+   "conf_weighted_margin": -1.0,
+   "high_conf_share": 0.88,
+   "reasons_when_a_lost": [
+    "Realistic, topical reference list; other has absurd entries.",
+    "Continues quote and Cooper/Jones exchange coherently; other invents speaker, rambles.",
+    "Fits ITEC widgets and Haydn demo naturally; option 2 opens with garbled sentence.",
+    "Lucid essay continuing argument; other is confused invented scene.",
+    "2 natural, consistent game diary; 1 confused and contradictory.",
+    "Natural diet-plan blog fitting dye issue, despite stray end token.",
+    "Accurate, polished review continuation; option 1 incoherent and factually off.",
+    "Continues argument coherently; other starts with nonsense and garbled reasoning."
+   ],
+   "reasons_when_a_won": []
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.5125,
+ "pairs": {
+  "rcAe-T0.9-s1:bud0.062-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.75,
+   "ci95": [
+    0.625,
+    0.875
+   ],
+   "sign_p": 0.0022214337732293643,
+   "conf_weighted_margin": 0.48484848484848486,
+   "high_conf_share": 0.075,
+   "reasons_when_a_lost": [
+    "Completes footnote sentence naturally; option 1 rambles repetitively.",
+    "A period ends the sentence naturally; a stray 'i' does not.",
+    "1 coherent and consistent; 2 contradicts itself about transmission.",
+    "Continuation 1 defends Jennings consistently; 2 brings in an unexplained Regan.",
+    "Continuation 1 stays on topic; 2 degenerates into random number spam.",
+    "Continuation 2 completes the architecture sentence; 1 drifts to unrelated ruins talk.",
+    "Continuation 1 fits the dinosaur ride complaint; 2 is a hostile, nonsensical thread.",
+    "1 completes the sentence and stays on ergonomics; 2 has inconsistent dates."
+   ],
+   "reasons_when_a_won": [
+    "2 keeps interview about releases; 1 drifts to an unrelated band story.",
+    "Coherent and on topic; option 1 jumps to a museum and rating artifact.",
+    "Both incoherent; 2 at least references Tanaka and the story.",
+    "More fluent; option 1 has garbled dates and invented words.",
+    "2 follows song structure returning to the hook; 1 has garbled lines.",
+    "Both factually confused; 2 has more fluent sentences and plausible quotes.",
+    "Fluent sarcastic reply; option 2's quotes and responses are garbled.",
+    "Coherent argument consistent with the essay's stance."
+   ]
+  },
+  "C96e-T0.9-s1:bud0.062-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.775,
+   "ci95": [
+    0.65,
+    0.9
+   ],
+   "sign_p": 0.0006795482549932785,
+   "conf_weighted_margin": 0.625,
+   "high_conf_share": 0.025,
+   "reasons_when_a_lost": [
+    "Both continuations are an identical period; effectively a tie.",
+    "Clear fluent conclusion; option 2 has garbled reasoning.",
+    "Fresh rap verse; option 2 repeats the chorus excessively with garbled lines.",
+    "Option 1 repeats headings and contradicts the author's stance.",
+    "Continuation 1 keeps the interview structure; 2 has garbled text and repetition.",
+    "Continuation 1 finishes the thought; 2 drifts to remembering email passwords.",
+    "Messy but plausible scene; option 2 turns absurd (igloo, sack over head).",
+    "Option 2 has a grammatical error 'the actually know'."
+   ],
+   "reasons_when_a_won": [
+    "Stays on reissue topic; option 2 drifts to unrelated band story.",
+    "2 continues footnotes fluently on topic; 1 lists dubious fabricated references.",
+    "Fluent commentary; option 1 jumps to a museum review template.",
+    "Continuation 2's dialogue is more coherent; 1 has huge blank runs and non sequiturs.",
+    "Fluent critical prose; option 2 has garbled dates and invented words.",
+    "Continuation 1 reads like a plausible blog; 2's facts are confused.",
+    "Keeps the compensation-expert voice; option 1 oddly disowns its own view.",
+    "Continuation 2 argues coherently; 1's replies to quotes are nonsensical."
+   ]
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "task": "gsm8k",
+ "split": "dev",
+ "n": 500,
+ "slot": 192,
+ "longest_prompt": 185,
+ "suffix": "\nPlease reason step by step, and put your final answer within \\boxed{}.",
+ "pad_id": 126081,
+ "model": "GSAI-ML/LLaDA-8B-Instruct",
+ "seed": 0,
+ "shards": 1,
+ "example": "<|startoftext|><|start_header_id|>user<|end_header_id|>\n\nNatalia sold clips to 48 of her friends in April, and then she sold half as many clips in May. How many clips did Natalia sell altogether in April and May?\nPlease reason step by step, and put your final answer within \\boxed{}.<|eot_id|><|start_header_id|>assistant<|end_header_id|>\n\n"
+}

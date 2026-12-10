@@ -1,0 +1,69 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.6,
+ "pairs": {
+  "rcAe-T0.9:bud0.062-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.825,
+   "ci95": [
+    0.7,
+    0.925
+   ],
+   "sign_p": 4.2277022657799534e-05,
+   "conf_weighted_margin": 0.7662337662337663,
+   "high_conf_share": 0.175,
+   "reasons_when_a_lost": [
+    "2 stays on music-CD blog theme; 1 drifts into unrelated rambling.",
+    "2's numbers and claims are wildly absurd; 1 less so.",
+    "Ties back to the design dispute; the other has odd contradictory romance lines.",
+    "Plausible headline and post; other has contradictory, absurd statistics.",
+    "Continuation 2 follows the auction thread; 1 loops a repeated pattern.",
+    "Continuation 1 fits the veteran-player point; 2 contradicts itself.",
+    "Stays on Pieper and grace at first; the other drifts to encyclopedia notes."
+   ],
+   "reasons_when_a_won": [
+    "Coherent news style with quotes; the other has garbled names and fragments.",
+    "Plausible comment thread; the other has broken quoting and incoherent fragments.",
+    "2 gives plausible paths and coherent text; 1 drifts into nonsense.",
+    "Continuation 1 is well structured; 2 has fragments and drifts.",
+    "2 contradicts itself and has absurd chemistry claims.",
+    "More varied, realistic queries; the other repeats and has garbled 'uccat' entries.",
+    "Continuation 1 is a more coherent account; 2 is confused and shifts voice.",
+    "Stays interview-like; other degenerates into Mars video shoot nonsense."
+   ]
+  },
+  "C96e-T0.9:bud0.062-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.7,
+   "ci95": [
+    0.55,
+    0.825
+   ],
+   "sign_p": 0.01658900337497471,
+   "conf_weighted_margin": 0.5294117647058824,
+   "high_conf_share": 0.075,
+   "reasons_when_a_lost": [
+    "Both degenerate; 1 is more repetitive with crude odd entries.",
+    "Plausible talk summary; other invents bands and contradicts the beginning.",
+    "Stays on learning, despite muddled perspective; the other rambles repetitively and absurdly.",
+    "Natural podcast sign-off; other ends with odd meta narration line.",
+    "Continuation 2 follows the argument naturally; 1 contradicts the earlier point.",
+    "Both flawed; the other has repeated blatant arithmetic errors.",
+    "Both have errors; second reads more like a natural tip list.",
+    "2 has the crying baby Tate talking and kissing scenes; incoherent."
+   ],
+   "reasons_when_a_won": [
+    "1 reads like news despite flaws; 2 has incoherent fragments and names.",
+    "Continuation 2 has broken quoting and fragmented, garbled lines.",
+    "Both drift into nonsense; 1 finishes the command list more plausibly.",
+    "Follows the coordination topic fluently; the other has broken sentences.",
+    "Continuation 2 contradicts itself and repeats; 1 explains coherently.",
+    "Consistent interview Q&A; the other goes off topic with absurd claims.",
+    "Better fit to Raina Rose post; first review contradicts itself.",
+    "On-topic analysis; other invents absurd Reagan and Chief Justice facts."
+   ]
+  }
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "n_items": 440,
+ "n_judged": 440,
+ "missing": [],
+ "position1_rate": 0.47954545454545455,
+ "pairs": {
+  "rcAe-T0.9-s1:C96e-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.625,
+   "ci95": [
+    0.475,
+    0.775
+   ],
+   "sign_p": 0.1538599441628321,
+   "conf_weighted_margin": 0.3424657534246575,
+   "high_conf_share": 0.125,
+   "reasons_when_a_lost": [
+    "Readable folksy blog; other is repetitive rambling about what goes in comes out.",
+    "Stays on rocket know-how; 2 contradicts itself and invents names.",
+    "Both garbled; 2 flows as dream narration, 1 has timestamps and filler.",
+    "Completes 'Educating young campers' naturally; other drifts to camp counselors.",
+    "Smooth literature-review flow; other has odd methods and inconsistent numbers.",
+    "Plausible nutrition text; other claims phosphorus most abundant and psilocin benefits.",
+    "1 stays on Pitt's acting; 2 invents scenes and drifts off-topic.",
+    "1 completes the thought coherently; 2 is vaguer."
+   ],
+   "reasons_when_a_won": [
+    "2 stays on bird sexual selection; 1 drifts into muddled philosophy.",
+    "2's references are clean and plausible; 1 has garbled titles.",
+    "2 invents cases and professor with absurd legal facts.",
+    "Both flawed; 2 more fluent despite factual slips, 1 more garbled.",
+    "Natural comment continuation; option 2 has contradictions and absurd sizes.",
+    "Both drift; 1 has more duplicated and nonsensical entries.",
+    "Coherent interview format; option 2 confusing speakers and invented details.",
+    "Stays on faith reflection; other has confused boat story calling friend husband."
+   ]
+  },
+  "rcAe-T0.9:rand8": {
+   "n": 40,
+   "a_win_rate": 0.9,
+   "ci95": [
+    0.8,
+    0.975
+   ],
+   "sign_p": 1.8570244719740003e-07,
+   "conf_weighted_margin": 0.9012345679012346,
+   "high_conf_share": 0.275,
+   "reasons_when_a_lost": [
+    "2 starts on topic; 1 collapses into numeric data dump.",
+    "Both poor; 1 is a bizarre repetitive hair obsession.",
+    "Continuation 2 is scraped number junk; 1 is at least prose.",
+    "Completes sentence and stays near topic; other jumps to Chinese myths."
+   ],
+   "reasons_when_a_won": [
+    "Both flawed; option 2 has absurd claims about colour and mourning.",
+    "1 keeps numbering and format; 2 jumps to garbled unrelated references.",
+    "Readable blog posts; option 2 is garbled dialect and incoherent rambling.",
+    "Mostly fluent despite a glitch; continuation 2 is largely nonsensical.",
+    "Coherent history narrative; the other has nonsensical rocket figures.",
+    "Plausible comment thread; other degenerates into garbled number lists.",
+    "Reasonably coherent call; 2 repeats 'Jimmy' absurdly.",
+    "More plausible search terms; option 1 has garbled entries like 'cat cat cat'."
+   ]
+  },
+  "rcAe-T0.9-s1:rand8-s1": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.775,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.8117647058823529,
+   "high_conf_share": 0.3,
+   "reasons_when_a_lost": [
+    "Both incoherent; other has timestamp junk and endless 'Yeah. Okay.' filler.",
+    "Continuation 1 calls the charming town a ghost town, contradicting beginning.",
+    "Completes the sentence naturally and fits the debate context.",
+    "Answers the ashram question directly; option 1 is convoluted digression.",
+    "Stays on topic; other abruptly inserts unrelated GNU license boilerplate."
+   ],
+   "reasons_when_a_won": [
+    "2 stays on bird sexual selection fluently; 1 is garbled and drifts.",
+    "Consistent reference format; other degrades into garbage strings.",
+    "More coherent legal discussion; other invents confusing Texas tax law, garbled text.",
+    "2 keeps the friend's folksy voice; 1 is more garbled.",
+    "Reads more like a news article; other is more garbled with absurd facts.",
+    "Keeps journalistic style; option 2 shifts voice with inconsistent dates.",
+    "2's comments fit the thread; 1 has inconsistent figures and odd words.",
+    "Varied keyword list matching the pattern; 1 repeats 'cat dog' endlessly."
+   ]
+  },
+  "rcAe-T0.9-s2:rand8-s2": {
+   "n": 40,
+   "a_win_rate": 0.8,
+   "ci95": [
+    0.675,
+    0.925
+   ],
+   "sign_p": 0.0001821658297558315,
+   "conf_weighted_margin": 0.7066666666666667,
+   "high_conf_share": 0.15,
+   "reasons_when_a_lost": [
+    "Continuation 1 has absurd bird claims; 2 continues the argument plausibly.",
+    "Option 1's soviet union remark and speaker shift are odd.",
+    "Minor glitches; other claims Oscar hit and says Pitt died while active.",
+    "2 stays on benefit applications; 1 becomes a confused squabble.",
+    "Plausible history; continuation 1 has invented words and odd sentences.",
+    "Readable prose; option 1 collapses into garbled numeric listings.",
+    "Keeps discussing the book series; other drifts to RPGs and self-publishing.",
+    "Continuation 1 copies the beginning verbatim; 2 is original though odd."
+   ],
+   "reasons_when_a_won": [
+    "Keeps citation format mostly intact; other dissolves into gibberish.",
+    "Coherent legal argument; continuation 1 is garbled and disjointed.",
+    "Coherent follow-up on MBA friend; option 2 garbled quotes and drifts.",
+    "Both identical single periods; true tie.",
+    "Continuation 2 has many broken sentences; 1 is fluent though fanciful.",
+    "1's comments are more fluent; 2 has garbled, nonsensical comments.",
+    "Both messy transcripts; 1 keeps radio-call structure better.",
+    "Plausible search phrases; other has garbled repeated words like 'cat cat dogs'."
+   ]
+  },
+  "rcAe-T0.9:remdmLh-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.775,
+   "ci95": [
+    0.65,
+    0.9
+   ],
+   "sign_p": 0.0006795482549932785,
+   "conf_weighted_margin": 0.6341463414634146,
+   "high_conf_share": 0.35,
+   "reasons_when_a_lost": [
+    "Continues the friend's hospital quote; 1 jumps to absurd unrelated posts.",
+    "Stays on Maine ethanol politics; other drifts to hydrogen with word repetition.",
+    "Wraps up dream story naturally; other has word repetition.",
+    "Stays on the song; option 1 drifts into repetitive blog filler.",
+    "Keeps the advice tone; other obsessively repeats bizarre hair content.",
+    "1 is page junk and garbled numbers; 2 is readable prose.",
+    "Continuation 1 jumps abruptly to dragons and immortality; 2 stays on topic.",
+    "Keeps discussing the books; the other drifts into nonsensical exchanges."
+   ],
+   "reasons_when_a_won": [
+    "Continuation 2 is garbled with broken sentences; 1 is fluent and on topic.",
+    "Well-formed reference entries; other is corrupted citation garbage.",
+    "Completes the concession naturally; other uses invented word and contradicts itself.",
+    "Readable history narrative; option 1 is badly garbled with broken dates.",
+    "Stays on water bills; option 1 drifts to electricity and dinners.",
+    "Plausible keyword list; other degenerates into 'cat cat cat' repetition.",
+    "Continues camping tips; continuation 2 switches to chatbot Q&A format.",
+    "More fluent despite oddities; other is fragmented with invented members."
+   ]
+  },
+  "rcAe-T0.9-s1:remdmLh-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.75,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.8390804597701149,
+   "high_conf_share": 0.35,
+   "reasons_when_a_lost": [
+    "Fits blog format and topic; other rambles repetitively about in and out.",
+    "Both garbled; option 1 at least continues the caller's dream.",
+    "Consistent fluent interview; other cuts mid-word and contradicts itself.",
+    "2 absurdly calls Bisbee a ghost town, contradicting the beginning.",
+    "Stays on job-search topic; option 1 jumps to GNU license text."
+   ],
+   "reasons_when_a_won": [
+    "Stays on bird sexual selection; other digresses into confused horse signals.",
+    "Plausible reference list; option 1 degenerates into number garbage.",
+    "More fluent forum discussion; other invents statute sections and turns offensive.",
+    "News-style and on topic; continuation 1 is off-topic garbled comments.",
+    "Fluent narrative; other collapses into garbled fragments near the end.",
+    "Natural comment continuation; other has absurd prices and broken parentheses.",
+    "Plausible keyword list; continuation 1 is endless cat-dog repetition.",
+    "Stays on family camping; other switches to unrelated search question."
+   ]
+  },
+  "rcAe-T0.9-s2:remdmLh-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.85,
+   "ci95": [
+    0.725,
+    0.95
+   ],
+   "sign_p": 8.364584573428147e-06,
+   "conf_weighted_margin": 0.7894736842105263,
+   "high_conf_share": 0.175,
+   "reasons_when_a_lost": [
+    "Consistent reference format; option 2 inserts unrelated Chinese text and skips numbers.",
+    "Both have absurd facts; other's piano rocket and dying pilot sillier.",
+    "2 discusses lyrics fittingly; 1 rants off-topic about the 1990s.",
+    "Intro fits 'telling' better; other's answer is very repetitive.",
+    "Both degenerate; 2 starts with on-topic, readable page advice.",
+    "Stays on book discussion; option 1 drifts into unrelated RPG talk."
+   ],
+   "reasons_when_a_won": [
+    "More fluent throughout; other opens with garbled reasoning.",
+    "2 is self-contradictory and garbled; 1 is a coherent legal argument.",
+    "Coherent account of the expert's view; option 2 rambles incoherently.",
+    "1 is a fluent opinion paragraph; 2 is garbled nonsense.",
+    "More natural comments; continuation 2 contradicts itself about garden use.",
+    "2 is an incoherent loop of 'yeah'; 1 at least narrates sensibly.",
+    "Varied plausible keywords; option 2 repeats 'cats and dogs' endlessly.",
+    "Coherent parenting advice; 2 shifts to odd comments with errors."
+   ]
+  },
+  "rcAe-T0.9:remdmLc-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.825,
+   "ci95": [
+    0.7,
+    0.925
+   ],
+   "sign_p": 4.2277022657799534e-05,
+   "conf_weighted_margin": 0.675,
+   "high_conf_share": 0.225,
+   "reasons_when_a_lost": [
+    "2 stays on legal argument; 1 collapses into poll numbers and code.",
+    "Both messy transcripts; this one ends naturally with host closing the call.",
+    "Keeps tone and topic; option 1 becomes absurd and repetitive.",
+    "Flowing on-topic prose; option 2 choppy with invented dance names.",
+    "Readable blog wrap-up; other is scraped page junk and numbers.",
+    "Both shaky; 2 drifts into encyclopedia meta-discussion.",
+    "Fluent garden advice; other is nonsensical about keys and tools."
+   ],
+   "reasons_when_a_won": [
+    "More Darwin-like reasoning; other has absurd 'our sex superior to man' garble.",
+    "Well-formed reference list; the other is garbled fragments.",
+    "2 is incoherent dialect rambling; 1 is fluent blog posts.",
+    "1 degenerates into garbled repeated transcript fragments.",
+    "1 stays narrative despite errors; 2 degenerates into a quiz.",
+    "Plausible comment thread; the other has garbled, confusing comments.",
+    "1 degenerates into repeated cattlecattle tokens.",
+    "Continuation 2 has boilerplate tags and garbled words; 1 continues the tips."
+   ]
+  },
+  "rcAe-T0.9-s1:remdmLc-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.775,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.7831325301204819,
+   "high_conf_share": 0.3,
+   "reasons_when_a_lost": [
+    "Both garbled; 2 stays closer to the boss/school dream, no timestamp junk.",
+    "Coherent song analysis; 1 has odd details and random quotes.",
+    "2 contradicts the beginning calling Bisbee a ghost town.",
+    "Both nonsensical math; this stays on choosing R, other jumps to new problem.",
+    "Coherent advice; option 2 ends in irrelevant GNU license boilerplate."
+   ],
+   "reasons_when_a_won": [
+    "1 stays on bird sexual selection; 2 drifts into absurd fire signals.",
+    "1 keeps consistent reference format; 2 has garbled, off-topic entries.",
+    "2 is more coherent legal discussion; 1 is muddled forum chatter.",
+    "Folksy monologue fits; other degenerates into repetitive 'uh, uh' transcript.",
+    "Fluent news prose; other is garbled with heavy word repetition.",
+    "Fluent narrative; other has broken sentences and garbled dates.",
+    "Comment 1 has nonsensical arithmetic and broken formatting; comment 2 reads naturally.",
+    "Varied plausible queries; other loops on 'cat and dog' with nonsense."
+   ]
+  },
+  "rcAe-T0.9-s2:remdmLc-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.825,
+   "ci95": [
+    0.7,
+    0.925
+   ],
+   "sign_p": 4.2277022657799534e-05,
+   "conf_weighted_margin": 0.6623376623376623,
+   "high_conf_share": 0.125,
+   "reasons_when_a_lost": [
+    "Reflective and on topic; option 2 rambles about nineties cynicism.",
+    "1 stays on the gas contract; 2 has odd asides and wrong dates.",
+    "Other claims Pitt is fat and has died, absurd contradictions.",
+    "Keeps prose guide form; other collapses into numeric gibberish lists.",
+    "2 stays on the book series; 1 drifts to unrelated RPG talk.",
+    "Coherent list items; other has invented gadget and odd repetition.",
+    "2 better matches the humorous personal voice; 1 bland."
+   ],
+   "reasons_when_a_won": [
+    "1 is more fluent Victorian prose; 2 has broken phrasing.",
+    "Keeps citation format; continuation 1 is fragmented gibberish.",
+    "Coherent legal argument; other is broken quote fragments.",
+    "Coherent narrative; continuation 2 is a rambling run-on monologue.",
+    "1 is coherent argument; 2 is broken fragments.",
+    "Both absurd; first at least stays on rocket history narrative.",
+    "More natural comment thread; 1 has absurd geyser remarks.",
+    "Less repetitive and moves the call along; 2 loops on 'okay'."
+   ]
+  },
+  "rcAe-T0.9-s2:gold": {
+   "n": 40,
+   "a_win_rate": 0.05,
+   "ci95": [
+    0.0,
+    0.125
+   ],
+   "sign_p": 1.4933903003111482e-09,
+   "conf_weighted_margin": -0.9428571428571428,
+   "high_conf_share": 0.675,
+   "reasons_when_a_lost": [
+    "Coherent argument on sexual selection; option 2 has absurd bird claims.",
+    "Clean plausible references; other has garbage text and skipped numbers.",
+    "Sophisticated, accurate legal argument; other misstates Lawrence opinions and justices.",
+    "Natural blog flow presenting the email; other has muddled contradictions.",
+    "2 reads like a natural news article continuation.",
+    "Accurate, coherent ISRO history; option 1 invents absurd rocket stories.",
+    "1 has realistic water bill comments; 2 has absurd numbers.",
+    "2 interprets the middle-school dream; 1 drifts and confuses speakers."
+   ],
+   "reasons_when_a_won": [
+    "Fluent consistent continuation; other uses invented words like 'exsintric'.",
+    "1 completes the sentence grammatically; 2 leaves a fragment."
+   ]
+  }
+ }
+}

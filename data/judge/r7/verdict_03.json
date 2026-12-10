@@ -1,0 +1,22 @@
+[
+ {"id": "32455", "better": 2, "confidence": 2, "reason": "Natural reporting with new source; option 1 has muddled, contradictory analysis."},
+ {"id": "10728", "better": 1, "confidence": 2, "reason": "Option 2 contradicts deposit range and confuses lender costs."},
+ {"id": "65078", "better": 2, "confidence": 2, "reason": "Warm, fitting conclusion; option 1 has odd items and absurd comment."},
+ {"id": "36416", "better": 2, "confidence": 2, "reason": "Satire stays coherent and ties back to mining media fame."},
+ {"id": "14408", "better": 2, "confidence": 2, "reason": "Stays on horror topic; option 1 drifts into self-contradictory religion rant."},
+ {"id": "35381", "better": 1, "confidence": 2, "reason": "Clearer argument about McCain plan; option 2 rambles incoherently."},
+ {"id": "47024", "better": 1, "confidence": 3, "reason": "Option 2 degenerates into endless repetition of 'really'."},
+ {"id": "64089", "better": 2, "confidence": 1, "reason": "Dialogue flows somewhat better; option 1 has nonsensical exchanges."},
+ {"id": "97039", "better": 1, "confidence": 3, "reason": "Plausible comments; option 2 has absurd, contradictory details about body."},
+ {"id": "74289", "better": 2, "confidence": 2, "reason": "Plausible toy list; option 1 repeats Pop! lines and absurd voicing."},
+ {"id": "37302", "better": 1, "confidence": 3, "reason": "Coherent jobs analysis; option 2 has absurd 66% loss figures."},
+ {"id": "59399", "better": 2, "confidence": 2, "reason": "Coherent discussion of orchestration tools; option 1 references unexplained problems."},
+ {"id": "37674", "better": 2, "confidence": 3, "reason": "Fluent biblical verses; option 1 invents garbled verses with broken numbering."},
+ {"id": "90709", "better": 2, "confidence": 3, "reason": "Faithful continuation of chapter 2; option 1 jumbles verses from elsewhere."},
+ {"id": "89391", "better": 2, "confidence": 3, "reason": "Coherent scene; option 1 dialogue is confused and contradictory."},
+ {"id": "27256", "better": 2, "confidence": 2, "reason": "Fluent Spanish policy text; option 1 has invented words and repetition."},
+ {"id": "09594", "better": 1, "confidence": 2, "reason": "Walkthrough-like and fluent; option 2 has contradictions and garbled bits."},
+ {"id": "49865", "better": 1, "confidence": 3, "reason": "Thoughtful, fluent essay; option 2 has absurd license and circular fanfiction."},
+ {"id": "13299", "better": 2, "confidence": 2, "reason": "Natural review continuation; option 1 summary is awkward and contradictory."},
+ {"id": "76008", "better": 2, "confidence": 1, "reason": "Both flawed; option 1's repetitive Pop! list is worse."}
+]

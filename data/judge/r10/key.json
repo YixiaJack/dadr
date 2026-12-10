@@ -1,0 +1,610 @@
+{
+ "pairs": [
+  "rcAe-T0.9-s2:C96e-T0.9-s2",
+  "rcAe-T0.9-s2:bisect8-T0.9-s2"
+ ],
+ "prompt_ids": [
+  7,
+  16,
+  17,
+  22,
+  38,
+  71,
+  82,
+  89,
+  105,
+  127,
+  134,
+  142,
+  145,
+  155,
+  167,
+  181,
+  184,
+  195,
+  215,
+  219,
+  233,
+  236,
+  247,
+  250,
+  251,
+  266,
+  292,
+  295,
+  308,
+  334,
+  338,
+  345,
+  351,
+  381,
+  415,
+  416,
+  421,
+  423,
+  440,
+  487
+ ],
+ "items": {
+  "59890": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 7,
+   "a_is": 1,
+   "chars": 578
+  },
+  "31376": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 16,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "80389": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 17,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "76406": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 22,
+   "a_is": 1,
+   "chars": 872
+  },
+  "17560": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 38,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "39696": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 71,
+   "a_is": 1,
+   "chars": 1171
+  },
+  "31481": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 82,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "71956": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 89,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "61600": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 105,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "76617": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 127,
+   "a_is": 1,
+   "chars": 302
+  },
+  "65787": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 134,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "29399": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 142,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "31244": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 145,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "65090": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 155,
+   "a_is": 1,
+   "chars": 304
+  },
+  "79518": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 167,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "69924": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 181,
+   "a_is": 2,
+   "chars": 1128
+  },
+  "10610": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 184,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "74348": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 195,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "78814": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 215,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "12662": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 219,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "25025": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 233,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "56784": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 236,
+   "a_is": 2,
+   "chars": 1202
+  },
+  "58406": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 247,
+   "a_is": 2,
+   "chars": 621
+  },
+  "36005": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 250,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "68400": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 251,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "15660": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 266,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "39658": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 292,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "85029": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 295,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "22846": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 308,
+   "a_is": 2,
+   "chars": 852
+  },
+  "62932": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 334,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "42999": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 338,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "00656": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 345,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "05724": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 351,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "41867": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 381,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "34310": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 415,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "76395": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 416,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "64980": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 421,
+   "a_is": 1,
+   "chars": 143
+  },
+  "31641": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 423,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "35611": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 440,
+   "a_is": 2,
+   "chars": 1230
+  },
+  "78919": {
+   "a": "rcAe-T0.9-s2",
+   "b": "C96e-T0.9-s2",
+   "prompt_id": 487,
+   "a_is": 2,
+   "chars": 164
+  },
+  "21798": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 7,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "60482": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 16,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "17794": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 17,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "76668": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 22,
+   "a_is": 1,
+   "chars": 872
+  },
+  "50832": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 38,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "21731": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 71,
+   "a_is": 1,
+   "chars": 524
+  },
+  "12930": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 82,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "54417": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 89,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "00370": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 105,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "08511": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 127,
+   "a_is": 1,
+   "chars": 393
+  },
+  "12156": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 134,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "79720": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 142,
+   "a_is": 1,
+   "chars": 1334
+  },
+  "63577": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 145,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "57214": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 155,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "58600": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 167,
+   "a_is": 2,
+   "chars": 1205
+  },
+  "33963": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 181,
+   "a_is": 1,
+   "chars": 1128
+  },
+  "91471": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 184,
+   "a_is": 2,
+   "chars": 404
+  },
+  "43040": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 195,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "68601": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 215,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "31108": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 219,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "04312": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 233,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "84226": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 236,
+   "a_is": 2,
+   "chars": 1382
+  },
+  "75408": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 247,
+   "a_is": 2,
+   "chars": 171
+  },
+  "62776": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 250,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "15253": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 251,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "57063": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 266,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "32314": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 292,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "11671": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 295,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "72170": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 308,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "13841": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 334,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "37419": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 338,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "62564": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 345,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "78005": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 351,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "25162": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 381,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "23926": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 415,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "25513": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 416,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "12583": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 421,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "40436": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 423,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "60785": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 440,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "98489": {
+   "a": "rcAe-T0.9-s2",
+   "b": "bisect8-T0.9-s2",
+   "prompt_id": 487,
+   "a_is": 2,
+   "chars": 164
+  }
+ }
+}

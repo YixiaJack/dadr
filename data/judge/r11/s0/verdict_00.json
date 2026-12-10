@@ -1,0 +1,22 @@
+[
+ {"id": "15270", "better": 2, "confidence": 2, "reason": "Continuation 1 has repeated 'It was empty', typos, and nonsensical narc talk."},
+ {"id": "40738", "better": 2, "confidence": 2, "reason": "Continuation 1 has 'Killed mushrooms', absurd protein claims, and a meta summary break."},
+ {"id": "07850", "better": 2, "confidence": 1, "reason": "Continuation 2 follows the auction thread; 1 loops a repeated pattern."},
+ {"id": "15465", "better": 2, "confidence": 2, "reason": "Continuation 1 is garbled with stray citation numbers and contradictions."},
+ {"id": "73307", "better": 1, "confidence": 2, "reason": "Continuation 2 is incoherent word salad; 1 is fluent despite factual errors."},
+ {"id": "09573", "better": 1, "confidence": 2, "reason": "Continuation 1 reads like a coherent tutorial; 2 rambles with garbled prompts."},
+ {"id": "38555", "better": 1, "confidence": 2, "reason": "Continuation 1 is a more coherent account; 2 is confused and shifts voice."},
+ {"id": "41324", "better": 2, "confidence": 2, "reason": "Continuation 1 contains garbled sentences; 2 is a plausible podcast sign-off."},
+ {"id": "09736", "better": 1, "confidence": 2, "reason": "Continuation 2 contradicts itself and repeats; 1 explains coherently."},
+ {"id": "60808", "better": 1, "confidence": 2, "reason": "Continuation 1 is well structured; 2 has fragments and drifts."},
+ {"id": "38129", "better": 1, "confidence": 1, "reason": "Continuation 1 completes the sentence sensibly; 2 has absurd dates and claims."},
+ {"id": "54949", "better": 1, "confidence": 2, "reason": "Continuation 1 fits the veteran-player point; 2 contradicts itself."},
+ {"id": "24877", "better": 2, "confidence": 2, "reason": "Continuation 2 follows the argument naturally; 1 contradicts the earlier point."},
+ {"id": "73317", "better": 1, "confidence": 2, "reason": "Continuation 2 claims vertebrae in plants and fingers, absurd."},
+ {"id": "77691", "better": 1, "confidence": 1, "reason": "Continuation 1 drifts but is fluent; 2 is incoherent and self-contradictory."},
+ {"id": "33852", "better": 1, "confidence": 2, "reason": "Continuation 2 has broken quoting and fragmented, garbled lines."},
+ {"id": "92916", "better": 1, "confidence": 2, "reason": "Continuation 2 claims roosters are female and has odd advice."},
+ {"id": "79997", "better": 1, "confidence": 1, "reason": "Both drift into nonsense; 1 finishes the command list more plausibly."},
+ {"id": "25767", "better": 2, "confidence": 2, "reason": "Continuation 1 has '15 am' and absurdly calls a friend's death great."},
+ {"id": "55157", "better": 1, "confidence": 2, "reason": "Continuation 1 continues the list naturally; 2 has confused speakers."}
+]

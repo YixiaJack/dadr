@@ -1,0 +1,22 @@
+[
+ {"id": "22375", "better": 2, "confidence": 1, "reason": "Both poor; 1 repeats verse 2:2 verbatim and has '?13' glitch."},
+ {"id": "79439", "better": 2, "confidence": 1, "reason": "Both garbled timelines; 2 slightly more plausible times and clearer prose."},
+ {"id": "28488", "better": 2, "confidence": 1, "reason": "2 more fluent and grammatical; 1 has broken phrasing and odd imagery."},
+ {"id": "80785", "better": 2, "confidence": 1, "reason": "2 slightly cleaner structure and closer to 'great guy turns bad' theme."},
+ {"id": "76795", "better": 1, "confidence": 2, "reason": "2 has nonsense phrases and fabricated garbled scripture quotes."},
+ {"id": "48902", "better": 1, "confidence": 2, "reason": "2 degenerates into ungrammatical nonsense; 1 stays readable and in voice."},
+ {"id": "49140", "better": 1, "confidence": 2, "reason": "2 adds new names and drifts to Aquaman and pools."},
+ {"id": "86361", "better": 2, "confidence": 2, "reason": "1 has 'somesomesomesomething' glitch; 2 keeps the wry reviewer voice."},
+ {"id": "93973", "better": 2, "confidence": 1, "reason": "Both incoherent; 2 at least ties dialogue to stolen food/hunger."},
+ {"id": "43102", "better": 2, "confidence": 2, "reason": "1 has duplicated words, empty comment, CDOT mismatch, nonsense lines."},
+ {"id": "10033", "better": 2, "confidence": 2, "reason": "1's 'don't pick it with other tourists' makes little sense."},
+ {"id": "32343", "better": 2, "confidence": 2, "reason": "2 keeps the post's 'be open to newcomers' message; 1 contradicts it."},
+ {"id": "68911", "better": 1, "confidence": 1, "reason": "Both confused; 2 has contradictions like 'terrible roommate and great friend'."},
+ {"id": "99683", "better": 2, "confidence": 2, "reason": "2 stays on the concert program; 1 drifts to film and another musical."},
+ {"id": "71468", "better": 1, "confidence": 2, "reason": "1 closes the 'for guuurs' quote naturally; 2 leaves broken fragment."},
+ {"id": "03072", "better": 2, "confidence": 2, "reason": "1 has garbled clauses ('still we still not Dummy enough')."},
+ {"id": "89158", "better": 1, "confidence": 1, "reason": "2 has 'they stakeholders' glitch and incoherent vulnerability sentences."},
+ {"id": "80640", "better": 2, "confidence": 1, "reason": "1 has nonsense dynamics terms and 'Yuka' called 'this guy'."},
+ {"id": "59596", "better": 1, "confidence": 2, "reason": "2 has 'IF and IF' glitch and contradictory 'fat deficit' claim."},
+ {"id": "81777", "better": 1, "confidence": 2, "reason": "2's 'my accessories' / 'HyperLAN's accessories' passage makes no sense."}
+]

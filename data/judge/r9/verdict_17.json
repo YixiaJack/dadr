@@ -1,0 +1,17 @@
+[
+ {"id": "48768", "better": 1, "confidence": 2, "reason": "More fluent forum discussion; other invents statute sections and turns offensive."},
+ {"id": "62085", "better": 2, "confidence": 3, "reason": "Varied plausible queries; other loops on 'cat and dog' with nonsense."},
+ {"id": "52712", "better": 1, "confidence": 3, "reason": "Coherent job advice; other is a garbled list of broken quotes."},
+ {"id": "43755", "better": 2, "confidence": 3, "reason": "Stays on Mystcraft pages; other degenerates into garbled Python prints."},
+ {"id": "52238", "better": 2, "confidence": 1, "reason": "Fits blog format and topic; other rambles repetitively about in and out."},
+ {"id": "24921", "better": 1, "confidence": 3, "reason": "Sophisticated, accurate legal argument; other misstates Lawrence opinions and justices."},
+ {"id": "70198", "better": 2, "confidence": 2, "reason": "Stays on topic; other abruptly inserts unrelated GNU license boilerplate."},
+ {"id": "01578", "better": 2, "confidence": 3, "reason": "Fluent personal reflection; other is garbled with invented words and verses."},
+ {"id": "83502", "better": 2, "confidence": 2, "reason": "Both flawed, but other drifts into absurd Riemann-prime nonsense."},
+ {"id": "57582", "better": 2, "confidence": 1, "reason": "Minor glitches; other claims Oscar hit and says Pitt died while active."},
+ {"id": "92460", "better": 2, "confidence": 2, "reason": "Coherent travel blog; other has odd non sequiturs and fake quotes."},
+ {"id": "38566", "better": 2, "confidence": 2, "reason": "Fluent and on topic; other is garbled with wrong films and nonsense."},
+ {"id": "32930", "better": 1, "confidence": 3, "reason": "Coherent scientific prose; other invents yeast species and breaks off."},
+ {"id": "74014", "better": 1, "confidence": 3, "reason": "Accurate, precise geodesy continuation; other claims R=0 and invents formulas."},
+ {"id": "47722", "better": 2, "confidence": 2, "reason": "Readable commentary; other is a contradictory jumble of garbled numbers."}
+]

@@ -1,0 +1,22 @@
+[
+{"id": "26995", "better": 2, "confidence": 1, "reason": "Completes the quote naturally; other confuses speakers and invents Charlottesville coup."},
+{"id": "91618", "better": 2, "confidence": 2, "reason": "Keeps interview format coherently; other garbles IBM history facts."},
+{"id": "76231", "better": 2, "confidence": 3, "reason": "Correctly describes jacquemart; other invents absurd twin towns and geography."},
+{"id": "69693", "better": 2, "confidence": 1, "reason": "Both flawed; other drifts into garbled nonsense posts."},
+{"id": "60515", "better": 2, "confidence": 3, "reason": "Stays an article; other turns into a quiz question."},
+{"id": "87641", "better": 2, "confidence": 1, "reason": "Fits 'Ex UNT' and blog feud voice; other has nonsensical point system."},
+{"id": "27363", "better": 1, "confidence": 1, "reason": "Consistent with author's stance; other contradicts praise of Libyans."},
+{"id": "89291", "better": 1, "confidence": 3, "reason": "Largely accurate history; other invents absurd war events."},
+{"id": "24983", "better": 2, "confidence": 3, "reason": "Plausible JSON expansion and sign-off; other invents fields and cmdlets."},
+{"id": "56429", "better": 1, "confidence": 3, "reason": "Picks up 'magical' smoothly with fluent flashback; other is disjointed."},
+{"id": "89204", "better": 2, "confidence": 3, "reason": "Fits the game's walkthrough logic; other invents absurd parrot purchase."},
+{"id": "09012", "better": 1, "confidence": 2, "reason": "Stays on kid-friendliness topic; other is confused about ship names."},
+{"id": "63972", "better": 2, "confidence": 2, "reason": "Detailed consistent figures; other's job numbers contradict each other."},
+{"id": "13393", "better": 2, "confidence": 3, "reason": "Coherent battle using established characters; other introduces random serpent."},
+{"id": "58875", "better": 2, "confidence": 3, "reason": "Other degenerates into a massive digit string."},
+{"id": "03027", "better": 2, "confidence": 2, "reason": "Continues Hershberg's analysis with coherent facts; other has muddled logic."},
+{"id": "51658", "better": 2, "confidence": 3, "reason": "Keeps parent's narrative voice; other shifts confusingly to a teacher."},
+{"id": "61078", "better": 1, "confidence": 3, "reason": "Fits 'Ex UNT Sgt.' and blog style; other has bizarre point system."},
+{"id": "74830", "better": 1, "confidence": 2, "reason": "Coherent satire with punchline; other spirals into confusing nuclear nonsense."},
+{"id": "45533", "better": 1, "confidence": 2, "reason": "Natural interview flow; other has contradictory family claims, misattributed book."}
+]

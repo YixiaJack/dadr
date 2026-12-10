@@ -1,0 +1,46 @@
+{
+ "gpu": [
+  "NVIDIA L40S",
+  "job 25725510 node gl001.hpc.nyu.edu Sat Dec  5 03:07:21 EST 2026"
+ ],
+ "prompts": 100,
+ "seed": 0,
+ "arms": {
+  "DAD96": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 144.14,
+   "gen_tokens_per_s": 532.8
+  },
+  "DADR48": {
+   "nfe_mean": 48.0,
+   "forwards": 336,
+   "sample_seconds": 63.61,
+   "gen_tokens_per_s": 1207.3
+  },
+  "DADR96": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 123.95,
+   "gen_tokens_per_s": 619.6
+  },
+  "greedy8": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 134.75,
+   "gen_tokens_per_s": 569.9
+  },
+  "random8": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 116.34,
+   "gen_tokens_per_s": 660.1
+  },
+  "random8_again": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 116.63,
+   "gen_tokens_per_s": 658.5
+  }
+ }
+}

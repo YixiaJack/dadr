@@ -1,0 +1,22 @@
+[
+ {"id": "75013", "better": 1, "confidence": 3, "reason": "Coherent comment on trends; the other is garbled with nonsensical class figures."},
+ {"id": "23270", "better": 1, "confidence": 1, "reason": "Both just finish the phrase; a period closes the sentence naturally."},
+ {"id": "55048", "better": 1, "confidence": 3, "reason": "Fluent medical prose; the other contradicts itself about cesarean delivery."},
+ {"id": "53795", "better": 2, "confidence": 2, "reason": "Readable blog posts about the book; the other is rambling and garbled."},
+ {"id": "71780", "better": 1, "confidence": 3, "reason": "Mostly fluent history; the other has anachronisms like antibiotics and garbled grammar."},
+ {"id": "26045", "better": 2, "confidence": 2, "reason": "Continues the level explanation clearly; the other's dialogue is confused gibberish."},
+ {"id": "33211", "better": 1, "confidence": 1, "reason": "Stays on the cultivation levels; the other drifts into confusing unrelated scenes."},
+ {"id": "64787", "better": 2, "confidence": 2, "reason": "Reads more naturally; the other switches names GOP/GOS and has muddled logic."},
+ {"id": "36699", "better": 1, "confidence": 2, "reason": "Fluent legal explainer; the other has broken sentences like 'Sue damages... can occur'."},
+ {"id": "91395", "better": 2, "confidence": 1, "reason": "Keeps describing the stepmother; the other confuses Joan as a real family member."},
+ {"id": "32644", "better": 1, "confidence": 2, "reason": "Gives a concrete, readable example; the other is vague and fragmented."},
+ {"id": "69368", "better": 1, "confidence": 1, "reason": "Stays on estimating cases though math is absurd; other drifts to inflation."},
+ {"id": "04148", "better": 1, "confidence": 2, "reason": "Natural phrasing; the other is redundantly 'unconventional help from... unconventional help'."},
+ {"id": "13235", "better": 2, "confidence": 3, "reason": "Plausible blog roundup; the other is disjointed nonsense fragments."},
+ {"id": "56497", "better": 2, "confidence": 3, "reason": "Fluent recruitment narrative; the other is garbled and absurd."},
+ {"id": "10191", "better": 2, "confidence": 3, "reason": "Fluent encyclopedic prose; the other invents terms like 'oral acidatase screening'."},
+ {"id": "83233", "better": 2, "confidence": 3, "reason": "Clear, coherent personal account; the other has broken sentences and odd interjections."},
+ {"id": "04662", "better": 1, "confidence": 2, "reason": "More fluent and on topic; the other is incoherent with absurd historical claims."},
+ {"id": "66633", "better": 2, "confidence": 3, "reason": "Plausible commands and advice; the other deletes unrelated apps and rambles."},
+ {"id": "31118", "better": 2, "confidence": 2, "reason": "Fluent museum description; the other invents a cathedral and becomes garbled."}
+]

@@ -1,0 +1,22 @@
+[
+ {"id": "22107", "better": 1, "confidence": 3, "reason": "Coherent synopsis and review; other has absurd anatomy and garbled words."},
+ {"id": "55539", "better": 1, "confidence": 3, "reason": "Fluent and consistent; other has pronoun chaos, random deaths, broken words."},
+ {"id": "53650", "better": 1, "confidence": 2, "reason": "Clear, on-topic quotes; other has muddled budget claims and fragments."},
+ {"id": "64479", "better": 1, "confidence": 2, "reason": "Continues ethnographic prose; other collapses into list and blank lines."},
+ {"id": "36215", "better": 2, "confidence": 3, "reason": "Readable history; other degenerates into fragmented, broken sentences."},
+ {"id": "85585", "better": 1, "confidence": 2, "reason": "Stays a review; other devolves into garbled score listings."},
+ {"id": "85817", "better": 2, "confidence": 3, "reason": "Stays on environment theme; other drifts into nonsensical savings math."},
+ {"id": "42876", "better": 2, "confidence": 2, "reason": "Sensible conclusion and grants list; other has garbled numbers and words."},
+ {"id": "36756", "better": 2, "confidence": 2, "reason": "Both numerically absurd, but this one reads more coherently."},
+ {"id": "03365", "better": 2, "confidence": 2, "reason": "Natural review voice matching 3/5 verdict; other has invented words."},
+ {"id": "05667", "better": 1, "confidence": 2, "reason": "Concrete on-topic game example; other rambles incoherently about game night."},
+ {"id": "94024", "better": 1, "confidence": 1, "reason": "Both confuse Joan, but other has stronger contradictions."},
+ {"id": "28274", "better": 1, "confidence": 1, "reason": "Natural My Lai link and relevant comments; other self-contradicts badly."},
+ {"id": "76310", "better": 1, "confidence": 3, "reason": "Coherent tribute narrative; other has long word repetition and garble."},
+ {"id": "47542", "better": 1, "confidence": 2, "reason": "Mostly fluent and on topic; other has absurd cow-husband detail."},
+ {"id": "30569", "better": 1, "confidence": 3, "reason": "Coherent argument; other has planes from carmaker and exchange-rate nonsense."},
+ {"id": "35166", "better": 2, "confidence": 1, "reason": "Natural reply to Dalmatian joke; both threads ramble."},
+ {"id": "19613", "better": 2, "confidence": 3, "reason": "Fluent journalistic prose; other garbled with wrong name and timeline."},
+ {"id": "20042", "better": 1, "confidence": 2, "reason": "Clearer explanation despite repetition; other is vague and incoherent."},
+ {"id": "54674", "better": 2, "confidence": 2, "reason": "Fluent essay prose; other has vague claims and garbled references."}
+]

@@ -1,0 +1,151 @@
+{
+ "n_items": 200,
+ "n_judged": 200,
+ "missing": [],
+ "position1_rate": 0.455,
+ "pairs": {
+  "rcAe-T0.9-s1:remdmL-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.9,
+   "ci95": [
+    0.8,
+    0.975
+   ],
+   "sign_p": 1.8570244719740003e-07,
+   "conf_weighted_margin": 0.8202247191011236,
+   "high_conf_share": 0.325,
+   "reasons_when_a_lost": [
+    "Fluent blog continuation; option 1 repeats 'Oold spot' and nonsense arithmetic.",
+    "1 addresses environmental noise; 2 drifts to unrelated invented tools.",
+    "Both ramble; 2 renames Prickett professor and breaks first-person voice.",
+    "Option 1 contains self-contradictory age risk claims and absurd percentages."
+   ],
+   "reasons_when_a_won": [
+    "1 is incoherent about checks; 2 is a coherent forum reply.",
+    "2 keeps the empathetic theme; 1 contradicts it and rambles.",
+    "Continuation 2 is garbled legal nonsense; 1 stays readable and on topic.",
+    "2 is a coherent plot summary; 1 rambles off topic.",
+    "1 repeats 'cat and cat' garbage; 2 plausible keyword list.",
+    "Continuation 1's dialogue is incoherent with invented words; 2 more readable.",
+    "Fluent though odd; option 2 is garbled theology with nonsense claims.",
+    "2 continues question coherently; 1 has jumbled numbered replies."
+   ]
+  },
+  "rcAe-T0.9-s1:dusf8-s1": {
+   "n": 40,
+   "a_win_rate": 0.85,
+   "ci95": [
+    0.725,
+    0.95
+   ],
+   "sign_p": 8.364584573428147e-06,
+   "conf_weighted_margin": 0.75,
+   "high_conf_share": 0.125,
+   "reasons_when_a_lost": [
+    "Continuation 1 claims Protestants skip church, contradicting the beginning.",
+    "Continuation 2 stays on the inner-vision topic; 1 drifts to society.",
+    "Stays on noise reduction; first drifts into invented padding tools.",
+    "'Uncertain as to its value' is more natural phrasing.",
+    "2 has absurd statistics and reversed age-risk logic.",
+    "Continuation 2 finishes the comment naturally; 1 invents odd details."
+   ],
+   "reasons_when_a_won": [
+    "Continuation 1 is garbled economics with out-of-order timestamps.",
+    "Continuation 1 keeps the reflective thread; 2 ends in incoherent wishes.",
+    "Continuation 1 contradicts itself immediately; 2 stays plausible on topic.",
+    "2 more coherent summary; 1 has wrong title and contradictions.",
+    "1 plausible forum post; 2 has strange non sequiturs.",
+    "Keeps alphabetical keyword pattern better; option 1 repeats entries more.",
+    "Continuation 1 wanders into absurd unrelated tangents; 2 follows the scene.",
+    "Continuation 1 completes the question naturally; 2's comments are absurd."
+   ]
+  },
+  "rcAe-T0.9-s1:C96-s1": {
+   "n": 40,
+   "a_win_rate": 0.675,
+   "ci95": [
+    0.525,
+    0.825
+   ],
+   "sign_p": 0.03847730828420026,
+   "conf_weighted_margin": 0.5652173913043478,
+   "high_conf_share": 0.15,
+   "reasons_when_a_lost": [
+    "Both garbled; 1 degenerates into repeated filler and number soup.",
+    "Better completes the 'odd' belief point; option 1 has odd contradictions.",
+    "2 keeps gazetteer register; 1 has absurd details like maulvi baptism.",
+    "Fits charming-town framing; second calls Bisbee a ghost town, absurd naming.",
+    "Continuation 1 answers the job question; 2 has odd repetitive exchanges.",
+    "Both jumbled; 2 flows slightly more coherently as a blog post.",
+    "Continuation 2 repeats the beginning and has a garbled 4G note.",
+    "1 is fluent with a fitting callback; 2 slightly sloppier."
+   ],
+   "reasons_when_a_won": [
+    "More fluent forum replies on topic; first self-contradicts at the start.",
+    "Continuation 1 becomes a garbled comment thread with stray Chinese characters.",
+    "Option 1 has grammar errors, fake cases, and an absurd Bork claim.",
+    "Continuation 1's plot turns absurd with shower hands and abduction.",
+    "Continuation 1's queries are plausible; 2 has nonsense and repeats.",
+    "Both incoherent; 2 completes the sentence naturally and flows better.",
+    "Continuation 2 degenerates into garbled terms and unexplained numbers.",
+    "Both invent facts; 1 is more fluent and less self-contradictory."
+   ]
+  },
+  "dusf8-s1:remdmL-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.75,
+   "ci95": [
+    0.6,
+    0.875
+   ],
+   "sign_p": 0.0022214337732293643,
+   "conf_weighted_margin": 0.5151515151515151,
+   "high_conf_share": 0.075,
+   "reasons_when_a_lost": [
+    "1 fluent and on topic; 2 has odd non sequiturs.",
+    "Continuation 1's question fits well; both comment sections are messy.",
+    "1 has invented words and a prompt-like summary artifact.",
+    "Continuation 2 opens with an absurd, offensive non sequitur then forum noise.",
+    "Continuation 2 has Alexa nonsense and number garbage; 1 reads more coherently.",
+    "Offers on-topic discussion questions; option 1 is contradictory and rambling.",
+    "Readable blog rant; first opens with garbled, incoherent sentences.",
+    "Both poor; 1 is a nonsensical header line contradicting the theme."
+   ],
+   "reasons_when_a_won": [
+    "Both rambling; 1's check explanation is especially garbled.",
+    "Continuation 2's sentences are largely incoherent.",
+    "Stays on legal reasoning; option 1 collapses into gibberish about child law.",
+    "1 reads as a review despite errors; 2 fragmented, blank lines, off-topic.",
+    "Plausible keyword list; second is heavily repetitive cat cat garble.",
+    "Continuation 1 collapses into disjointed dialogue about pies and concerts.",
+    "1 is mostly coherent; 2 is confused with absurd theological claims.",
+    "More fluent history; second is a jumble of invented songs and names."
+   ]
+  },
+  "rcA-s1:rand8-s1": {
+   "n": 40,
+   "a_win_rate": 0.95,
+   "ci95": [
+    0.875,
+    1.0
+   ],
+   "sign_p": 1.4933903003111482e-09,
+   "conf_weighted_margin": 0.9024390243902439,
+   "high_conf_share": 0.2,
+   "reasons_when_a_lost": [
+    "Fits the review structure; option 1 has odd joke and abrupt rating.",
+    "Continuation 1 contradicts itself about rain and introduces a random horse."
+   ],
+   "reasons_when_a_won": [
+    "Readable forum replies; option 1 is incoherent economic word salad.",
+    "Coherent on-topic rant; option 2 degrades into broken comment fragments.",
+    "1 stays on Prop 8 law; 2 drifts into absurd Texas tax law.",
+    "1 ends in garbled rating section; 2 reads as review prose.",
+    "1 is natural blog phrasing; 2 has grammar errors and stray fragments.",
+    "Continuation 2 repeats 'cat dog' endlessly; 1 is varied and plausible.",
+    "Somewhat coherent scene; option 2 is badly garbled and disjointed.",
+    "Coherent reflection; first descends into nonsense about cookies and floats."
+   ]
+  }
+ }
+}

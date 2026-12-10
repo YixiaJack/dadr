@@ -1,0 +1,132 @@
+{
+ "n_items": 200,
+ "n_judged": 200,
+ "missing": [],
+ "position1_rate": 0.45,
+ "pairs": {
+  "dusA:dusf8": {
+   "n": 50,
+   "a_win_rate": 0.8,
+   "ci95": [
+    0.68,
+    0.9
+   ],
+   "sign_p": 2.3861331676755526e-05,
+   "conf_weighted_margin": 0.6781609195402298,
+   "high_conf_share": 0.12,
+   "reasons_when_a_lost": [
+    "Keeps Kean/Byrne Q&A format; other drifts to LA and new speaker.",
+    "Readable continuation; other has glitchy 'Yelp-yelp Yelp' nonsense.",
+    "Both glitchy; 2 drifts fully into an unrelated programming question.",
+    "Stays nearer Bisbee; other drifts to casinos and the Strip.",
+    "Keeps Tiffany/Darryl scene and Justin; other loops in monologue.",
+    "Ties to title, consistent no-nomination; 2 calls hero American.",
+    "2 completes sentence and fits comment thread; 1 invents pagan nonsense.",
+    "1 switches to meta summary; 2 stays in voice until list glitch."
+   ],
+   "reasons_when_a_won": [
+    "Clearer reporting description; other has garbled sentences and fragments.",
+    "Reads as opinion essay; other is garbled abstraction with absurd quotes.",
+    "1 coherent historical prose; 2 absurd cow-as-husband sentence.",
+    "Keeps Ryan/Gillian thread coherent; other introduces confusing unrelated characters.",
+    "Keeps the folksy quoted voice on hospital costs; other drifts incoherently.",
+    "Coherent, on topic; other has garbled calendar sentence.",
+    "1 has absurd plot errors ('Akko's balls'); 2 coherent review.",
+    "Slightly more readable; other has more garbled sentences."
+   ]
+  },
+  "rcA:C96": {
+   "n": 50,
+   "a_win_rate": 0.64,
+   "ci95": [
+    0.5,
+    0.76
+   ],
+   "sign_p": 0.06490864707227217,
+   "conf_weighted_margin": 0.3103448275862069,
+   "high_conf_share": 0.1,
+   "reasons_when_a_lost": [
+    "Stays on bin Laden longer; other drifts to Gore, Madonna.",
+    "Fewer loops; other has long 'no, no, no' repetition and random characters.",
+    "Continues hospital story; other drifts to futures trading.",
+    "Fits 'make-up, not sex'; other contradicts final volume.",
+    "2 gets grit numbers backwards and invents nonsense depth gauges.",
+    "Stays on VIOZ media critique; other drifts to ISIS, contradicts Mannheimer facts.",
+    "Relevant genome-copy discussion; 2 jumps to undefined HAE.",
+    "Reads like the news article; other has 'Lanka' error, contradicts Olowu."
+   ],
+   "reasons_when_a_won": [
+    "Blog-like structure; 1 repetitive 'The client' sentences, odd data contradictions.",
+    "Coherent interview despite drift; other ends with summary-prompt glitch.",
+    "2 correct lockjaw, on topic; 1 invents absurd facts, drifts to flags.",
+    "Completes phrase naturally; 2 contradicts itself about elitists.",
+    "More fluent, on-topic; other has glitches like 'overline learning'.",
+    "Continues historical timeline naturally; other has nonsensical door/bullet/GTA claims.",
+    "On-topic verdict discussion; other has nonsensical, contradictory claims.",
+    "Grammatical, well-formed question; other clumsy phrasing."
+   ]
+  },
+  "C96:dusf8": {
+   "n": 50,
+   "a_win_rate": 0.74,
+   "ci95": [
+    0.62,
+    0.86
+   ],
+   "sign_p": 0.000936222910851825,
+   "conf_weighted_margin": 0.48314606741573035,
+   "high_conf_share": 0.12,
+   "reasons_when_a_lost": [
+    "Keeps Q&A interview format; other breaks into an article-summary prompt.",
+    "Stays on Jamaica; other invents Nat Turner, drifts to flags.",
+    "Fits 'don't care what you think'; other contradicts itself on elitism.",
+    "Slightly more coherent tips; other has broken sentences, spammy repetition.",
+    "Fluent prose; other has broken fragment and nonsense equations.",
+    "Actually writes about the deceased person; other drifts to unrelated post.",
+    "Stays on Darryl/Justin plot despite glitches; other drifts into confused narration.",
+    "2 stays on Hotel Rwanda; 1 drifts into unrelated DVD reviews."
+   ],
+   "reasons_when_a_won": [
+    "More fluent; 1 has broken fragments and incoherent bullets.",
+    "'Since the Crusades' fits; other invents absurd quotes and facts.",
+    "Continues Opal-Ryan grief thread; other fragments into unrelated plot.",
+    "Completes the saying, keeps folksy voice; other rambles incoherently.",
+    "2 opens with garbled sentence; 1 more consistently fluent.",
+    "1 has absurd errors and glitches; 2 plausible plot summary.",
+    "More readable mocap explanation; 1 muddled, incoherent paragraphs.",
+    "Matches buying-guide structure; other's summary has factual oddities."
+   ]
+  },
+  "rcA:dusf8": {
+   "n": 50,
+   "a_win_rate": 0.84,
+   "ci95": [
+    0.74,
+    0.94
+   ],
+   "sign_p": 1.163555804595262e-06,
+   "conf_weighted_margin": 0.7523809523809524,
+   "high_conf_share": 0.26,
+   "reasons_when_a_lost": [
+    "Keeps NJ interview format; 1 drifts to California, new speaker.",
+    "Incoherent but no loops; other has long 'no, no' repetition.",
+    "Correct grit guidance; other reverses grit numbering, nonsense depth section.",
+    "Plausible list continuation; other has rating artifact glitch.",
+    "Stays on the passing; 2 drifts into donation pitch.",
+    "Stays a review; other breaks into a sentiment-classification prompt.",
+    "Both weak; this keeps blog format and police officer detail.",
+    "Consistent comment dates; other has broken timestamp and impossible years."
+   ],
+   "reasons_when_a_won": [
+    "Clear reporting/performance narrative; other has garbled cache sentences and fragments.",
+    "Natural opening and essay voice; other is garbled with absurd quotes.",
+    "Correct 'lock jaw', stays on mortality; other has nonsense like cow husband.",
+    "Fits the welcoming-newcomers point; other has odd harassment line.",
+    "Folksy blog voice kept; other rambles in incoherent sentences.",
+    "Fluent, on-topic reflection; 2 opens with a broken garbled sentence.",
+    "More fluent review; 1 has bizarre glitches and rambling.",
+    "Fluent history continuation; other has many ungrammatical fragments."
+   ]
+  }
+ }
+}

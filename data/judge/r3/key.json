@@ -1,0 +1,1172 @@
+{
+ "pairs": [
+  "rcAsp:rcA",
+  "rcAspg:rcA",
+  "rcAg1:rcA",
+  "C96st3:C96"
+ ],
+ "prompt_ids": [
+  14,
+  18,
+  28,
+  43,
+  46,
+  81,
+  86,
+  108,
+  128,
+  137,
+  157,
+  184,
+  186,
+  190,
+  201,
+  220,
+  227,
+  257,
+  260,
+  278,
+  297,
+  310,
+  326,
+  342,
+  348,
+  370,
+  376,
+  411,
+  414,
+  427,
+  434,
+  437,
+  440,
+  441,
+  445,
+  461,
+  479,
+  485,
+  486,
+  489
+ ],
+ "items": {
+  "41741": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 14,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "55523": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 18,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "68911": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 28,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "23256": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 43,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "03127": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 46,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "22752": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 81,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "66876": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 86,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "67336": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 108,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "23834": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 128,
+   "a_is": 2,
+   "chars": 943
+  },
+  "58410": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 137,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "96259": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 157,
+   "a_is": 2,
+   "chars": 955
+  },
+  "99992": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 184,
+   "a_is": 2,
+   "chars": 522
+  },
+  "77789": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 186,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "58427": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 190,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "98828": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 201,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "96808": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 220,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "69514": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 227,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "36582": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 257,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "65646": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 260,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "46389": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 278,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "59596": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 297,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "60425": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 310,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "95143": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 326,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "94866": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 342,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "86361": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 348,
+   "a_is": 1,
+   "chars": 628
+  },
+  "42554": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 370,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "21767": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 376,
+   "a_is": 2,
+   "chars": 1438
+  },
+  "80785": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 411,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "62883": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 414,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "92563": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 427,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "73687": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 434,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "85382": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 437,
+   "a_is": 2,
+   "chars": 904
+  },
+  "53303": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 440,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "27239": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 441,
+   "a_is": 1,
+   "chars": 1455
+  },
+  "48050": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 445,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "81692": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 461,
+   "a_is": 2,
+   "chars": 1130
+  },
+  "44755": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 479,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "25087": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 485,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "13914": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 486,
+   "a_is": 2,
+   "chars": 125
+  },
+  "85578": {
+   "a": "rcAsp",
+   "b": "rcA",
+   "prompt_id": 489,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "77555": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 14,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "13928": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 18,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "17891": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 28,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "32090": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 43,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "07914": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 46,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "93973": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 81,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "07444": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 86,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "22528": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 108,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "03072": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 128,
+   "a_is": 1,
+   "chars": 942
+  },
+  "08842": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 137,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "95606": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 157,
+   "a_is": 1,
+   "chars": 960
+  },
+  "48902": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 184,
+   "a_is": 2,
+   "chars": 522
+  },
+  "20593": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 186,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "68562": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 190,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "50536": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 201,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "32483": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 220,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "04753": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 227,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "80640": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 257,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "97999": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 260,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "44199": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 278,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "40420": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 297,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "79318": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 310,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "34595": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 326,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "81473": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 342,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "61968": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 348,
+   "a_is": 2,
+   "chars": 621
+  },
+  "12249": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 370,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "41458": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 376,
+   "a_is": 2,
+   "chars": 1438
+  },
+  "03172": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 411,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "16716": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 414,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "51505": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 427,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "42986": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 434,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "44702": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 437,
+   "a_is": 1,
+   "chars": 917
+  },
+  "79439": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 440,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "85631": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 441,
+   "a_is": 2,
+   "chars": 1461
+  },
+  "73131": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 445,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "87891": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 461,
+   "a_is": 2,
+   "chars": 1169
+  },
+  "04398": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 479,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "22375": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 485,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "83240": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 486,
+   "a_is": 1,
+   "chars": 125
+  },
+  "92811": {
+   "a": "rcAspg",
+   "b": "rcA",
+   "prompt_id": 489,
+   "a_is": 1,
+   "chars": 195
+  },
+  "32343": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 14,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "58287": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 18,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "10542": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 28,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "81810": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 43,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "81777": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 46,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "33634": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 81,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "36534": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 86,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "00632": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 108,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "50430": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 128,
+   "a_is": 1,
+   "chars": 887
+  },
+  "14571": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 137,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "11510": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 157,
+   "a_is": 2,
+   "chars": 943
+  },
+  "13077": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 184,
+   "a_is": 1,
+   "chars": 522
+  },
+  "98380": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 186,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "28488": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 190,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "87751": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 201,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "40596": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 220,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "49807": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 227,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "99683": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 257,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "95542": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 260,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "55784": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 278,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "76162": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 297,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "54790": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 310,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "76197": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 326,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "12292": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 342,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "62888": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 348,
+   "a_is": 2,
+   "chars": 608
+  },
+  "68053": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 370,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "15543": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 376,
+   "a_is": 2,
+   "chars": 1438
+  },
+  "37955": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 411,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "48788": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 414,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "89825": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 427,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "13764": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 434,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "88155": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 437,
+   "a_is": 1,
+   "chars": 932
+  },
+  "59168": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 440,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "83531": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 441,
+   "a_is": 1,
+   "chars": 1461
+  },
+  "27295": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 445,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "80420": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 461,
+   "a_is": 2,
+   "chars": 1169
+  },
+  "37271": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 479,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "40084": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 485,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "10033": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 486,
+   "a_is": 2,
+   "chars": 125
+  },
+  "64283": {
+   "a": "rcAg1",
+   "b": "rcA",
+   "prompt_id": 489,
+   "a_is": 1,
+   "chars": 174
+  },
+  "74914": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 14,
+   "a_is": 1,
+   "chars": 605
+  },
+  "93837": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 18,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "98773": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 28,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "15955": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 43,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "16116": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 46,
+   "a_is": 1,
+   "chars": 1290
+  },
+  "43841": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 81,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "27788": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 86,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "03233": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 108,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "61652": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 128,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "94832": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 137,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "38109": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 157,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "59904": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 184,
+   "a_is": 1,
+   "chars": 360
+  },
+  "49140": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 186,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "68983": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 190,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "94312": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 201,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "54914": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 220,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "89158": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 227,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "30359": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 257,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "78191": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 260,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "56053": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 278,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "91646": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 297,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "76795": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 310,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "75464": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 326,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "46669": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 342,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "71468": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 348,
+   "a_is": 1,
+   "chars": 4
+  },
+  "54626": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 370,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "11291": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 376,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "89306": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 411,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "84945": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 414,
+   "a_is": 2,
+   "chars": 525
+  },
+  "38847": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 427,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "92851": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 434,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "89273": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 437,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "22613": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 440,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "14689": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 441,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "99061": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 445,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "43102": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 461,
+   "a_is": 1,
+   "chars": 1500
+  },
+  "93764": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 479,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "22225": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 485,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "60416": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 486,
+   "a_is": 2,
+   "chars": 1500
+  },
+  "30729": {
+   "a": "C96st3",
+   "b": "C96",
+   "prompt_id": 489,
+   "a_is": 2,
+   "chars": 1500
+  }
+ }
+}

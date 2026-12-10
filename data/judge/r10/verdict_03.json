@@ -1,0 +1,22 @@
+[
+ {"id": "58406", "better": 2, "confidence": 2, "reason": "Stays on the steroids/Hall argument; option 1 invents players and words."},
+ {"id": "76406", "better": 1, "confidence": 2, "reason": "Keeps the list style and closes naturally; option 2 wanders oddly."},
+ {"id": "72170", "better": 1, "confidence": 3, "reason": "Fluent comment thread; option 2 has garbled numbers and typos."},
+ {"id": "29399", "better": 1, "confidence": 3, "reason": "Continues the essay voice; option 2 switches to an article summary."},
+ {"id": "13841", "better": 2, "confidence": 3, "reason": "Coherent session recap; option 1 is chaotic dialogue with a slur."},
+ {"id": "61600", "better": 1, "confidence": 1, "reason": "More fluent though factually odd; option 2 has broken sentences."},
+ {"id": "15660", "better": 1, "confidence": 2, "reason": "Clear tutorial prose; option 2 contains broken code and wrong claims."},
+ {"id": "00370", "better": 2, "confidence": 2, "reason": "Readable anecdote; option 1 rambles incoherently about radio services."},
+ {"id": "63577", "better": 2, "confidence": 1, "reason": "Readable new post; option 1 degenerates into a garbled date list."},
+ {"id": "60785", "better": 2, "confidence": 2, "reason": "Coherent round-by-round account; option 1 has nonsensical dialogue."},
+ {"id": "25513", "better": 2, "confidence": 1, "reason": "Plausible comments; option 1 has contradictions and nonsense lines."},
+ {"id": "59890", "better": 1, "confidence": 3, "reason": "Natural news continuation; option 2 has false claims and junk."},
+ {"id": "79518", "better": 1, "confidence": 3, "reason": "Coherent tongue-cleaning advice; option 2 drifts to gloves."},
+ {"id": "12930", "better": 1, "confidence": 1, "reason": "Both invented; option 2 is repetitive garbled command output."},
+ {"id": "34310", "better": 1, "confidence": 1, "reason": "Both inconsistent; option 1 is more fluent and on topic initially."},
+ {"id": "39658", "better": 2, "confidence": 2, "reason": "Correctly brings in Lana Lang and hockey; option 1 is muddled."},
+ {"id": "62564", "better": 2, "confidence": 1, "reason": "Stays on drug-war topic; option 1 jumps to unrelated computer post."},
+ {"id": "43040", "better": 1, "confidence": 1, "reason": "Both degrade; option 1's opening is more coherent."},
+ {"id": "58600", "better": 2, "confidence": 3, "reason": "Clear practical advice; option 1 has grammar errors and confusion."},
+ {"id": "32314", "better": 2, "confidence": 2, "reason": "Readable blog voice; option 1 is absurd lists and facts."}
+]

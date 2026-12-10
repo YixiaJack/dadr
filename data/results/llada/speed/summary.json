@@ -1,0 +1,77 @@
+{
+ "gpu": [
+  "NVIDIA H200",
+  "job 25722031 node gh116.hpc.nyu.edu Sat Dec  5 01:33:29 EST 2026"
+ ],
+ "prompts": "cont_speed (first 100 rows of cont_dev)",
+ "model": "LLaDA-8B-Base",
+ "note": "all arms one worker, one H200 (gh116), job 25722031; rand8-s1 is the drift check run last",
+ "arms": {
+  "C96e-T0.9": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 819.17,
+   "gen_tokens_per_s": 93.8
+  },
+  "bisect8-T0.9": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 801.15,
+   "gen_tokens_per_s": 95.9
+  },
+  "dusf8": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 809.35,
+   "gen_tokens_per_s": 94.9
+  },
+  "klass8-T0.9": {
+   "nfe_mean": 95.99,
+   "forwards": 672,
+   "sample_seconds": 814.47,
+   "gen_tokens_per_s": 94.3
+  },
+  "rand8-s1": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 801.22,
+   "gen_tokens_per_s": 95.9
+  },
+  "rand8": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 801.56,
+   "gen_tokens_per_s": 95.8
+  },
+  "rcAe-T0.9": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 807.07,
+   "gen_tokens_per_s": 95.2
+  },
+  "rcB": {
+   "nfe_mean": 48.0,
+   "forwards": 336,
+   "sample_seconds": 405.32,
+   "gen_tokens_per_s": 189.5
+  },
+  "remdmL-T0.9": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 797.16,
+   "gen_tokens_per_s": 96.3
+  },
+  "remdmLc-T0.9": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 797.25,
+   "gen_tokens_per_s": 96.3
+  },
+  "remdmLh-T0.9": {
+   "nfe_mean": 96.0,
+   "forwards": 672,
+   "sample_seconds": 797.05,
+   "gen_tokens_per_s": 96.4
+  }
+ }
+}

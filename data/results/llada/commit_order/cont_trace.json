@@ -1,0 +1,556 @@
+{
+ "rand8": {
+  "neighbours": {
+   "early": {
+    "after": 0.128,
+    "before": 0.126,
+    "gap": 0.035,
+    "island": 0.711
+   },
+   "middle": {
+    "after": 0.217,
+    "before": 0.25,
+    "gap": 0.265,
+    "island": 0.267
+   },
+   "late": {
+    "after": 0.133,
+    "before": 0.115,
+    "gap": 0.717,
+    "island": 0.035
+   },
+   "all": {
+    "after": 0.16,
+    "before": 0.164,
+    "gap": 0.339,
+    "island": 0.338
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.088,
+    "eos": 0.001,
+    "func": 0.351,
+    "punct": 0.134,
+    "space": 0.084,
+    "word": 0.342
+   },
+   "middle": {
+    "digit": 0.083,
+    "eos": 0.001,
+    "func": 0.333,
+    "punct": 0.113,
+    "space": 0.071,
+    "word": 0.399
+   },
+   "late": {
+    "digit": 0.081,
+    "eos": 0.001,
+    "func": 0.322,
+    "punct": 0.102,
+    "space": 0.062,
+    "word": 0.432
+   },
+   "all": {
+    "digit": 0.084,
+    "eos": 0.001,
+    "func": 0.335,
+    "punct": 0.116,
+    "space": 0.073,
+    "word": 0.391
+   }
+  },
+  "left_to_right_rho": 0.001,
+  "within_32_rho": 0.023,
+  "mean_run_len": 1.01,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    5
+   ],
+   [
+    "the",
+    3
+   ],
+   [
+    ",",
+    3
+   ],
+   [
+    "of",
+    3
+   ],
+   [
+    "1",
+    3
+   ],
+   [
+    "was",
+    2
+   ],
+   [
+    "be",
+    2
+   ],
+   [
+    "in",
+    2
+   ],
+   [
+    "2",
+    2
+   ],
+   [
+    "animals",
+    2
+   ],
+   [
+    "' '",
+    2
+   ],
+   [
+    "tell",
+    1
+   ]
+  ]
+ },
+ "dusf8": {
+  "neighbours": {
+   "early": {
+    "after": 0.138,
+    "before": 0.141,
+    "gap": 0.036,
+    "island": 0.686
+   },
+   "middle": {
+    "after": 0.231,
+    "before": 0.24,
+    "gap": 0.257,
+    "island": 0.272
+   },
+   "late": {
+    "after": 0.126,
+    "before": 0.135,
+    "gap": 0.702,
+    "island": 0.037
+   },
+   "all": {
+    "after": 0.165,
+    "before": 0.172,
+    "gap": 0.332,
+    "island": 0.332
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.055,
+    "eos": 0.0,
+    "func": 0.352,
+    "punct": 0.159,
+    "space": 0.1,
+    "word": 0.334
+   },
+   "middle": {
+    "digit": 0.067,
+    "eos": 0.002,
+    "func": 0.336,
+    "punct": 0.13,
+    "space": 0.088,
+    "word": 0.376
+   },
+   "late": {
+    "digit": 0.056,
+    "eos": 0.0,
+    "func": 0.309,
+    "punct": 0.132,
+    "space": 0.09,
+    "word": 0.413
+   },
+   "all": {
+    "digit": 0.059,
+    "eos": 0.001,
+    "func": 0.332,
+    "punct": 0.14,
+    "space": 0.093,
+    "word": 0.375
+   }
+  },
+  "left_to_right_rho": 0.002,
+  "within_32_rho": -0.018,
+  "mean_run_len": 1.0,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    7
+   ],
+   [
+    "the",
+    7
+   ],
+   [
+    "to",
+    5
+   ],
+   [
+    ".",
+    4
+   ],
+   [
+    ",",
+    3
+   ],
+   [
+    "and",
+    2
+   ],
+   [
+    "1",
+    2
+   ],
+   [
+    "0",
+    2
+   ],
+   [
+    "ge",
+    1
+   ],
+   [
+    "of",
+    1
+   ],
+   [
+    "in",
+    1
+   ],
+   [
+    "part",
+    1
+   ]
+  ]
+ },
+ "dist8": {
+  "neighbours": {
+   "early": {
+    "after": 0.128,
+    "before": 0.143,
+    "gap": 0.03,
+    "island": 0.699
+   },
+   "middle": {
+    "after": 0.238,
+    "before": 0.236,
+    "gap": 0.271,
+    "island": 0.254
+   },
+   "late": {
+    "after": 0.131,
+    "before": 0.128,
+    "gap": 0.697,
+    "island": 0.044
+   },
+   "all": {
+    "after": 0.166,
+    "before": 0.169,
+    "gap": 0.333,
+    "island": 0.333
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.063,
+    "eos": 0.001,
+    "func": 0.343,
+    "punct": 0.152,
+    "space": 0.099,
+    "word": 0.341
+   },
+   "middle": {
+    "digit": 0.062,
+    "eos": 0.0,
+    "func": 0.314,
+    "punct": 0.143,
+    "space": 0.094,
+    "word": 0.388
+   },
+   "late": {
+    "digit": 0.076,
+    "eos": 0.001,
+    "func": 0.309,
+    "punct": 0.127,
+    "space": 0.071,
+    "word": 0.416
+   },
+   "all": {
+    "digit": 0.067,
+    "eos": 0.001,
+    "func": 0.322,
+    "punct": 0.141,
+    "space": 0.088,
+    "word": 0.382
+   }
+  },
+  "left_to_right_rho": 0.007,
+  "within_32_rho": -0.022,
+  "mean_run_len": 1.0,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    6
+   ],
+   [
+    "to",
+    4
+   ],
+   [
+    "the",
+    4
+   ],
+   [
+    ".",
+    3
+   ],
+   [
+    "2",
+    3
+   ],
+   [
+    ",",
+    3
+   ],
+   [
+    "and",
+    3
+   ],
+   [
+    "0",
+    3
+   ],
+   [
+    "in",
+    2
+   ],
+   [
+    "ge",
+    1
+   ],
+   [
+    "part",
+    1
+   ],
+   [
+    "files",
+    1
+   ]
+  ]
+ },
+ "C96": {
+  "neighbours": {
+   "early": {
+    "after": 0.345,
+    "before": 0.256,
+    "gap": 0.083,
+    "island": 0.317
+   },
+   "middle": {
+    "after": 0.35,
+    "before": 0.27,
+    "gap": 0.149,
+    "island": 0.232
+   },
+   "late": {
+    "after": 0.306,
+    "before": 0.208,
+    "gap": 0.33,
+    "island": 0.156
+   },
+   "all": {
+    "after": 0.329,
+    "before": 0.239,
+    "gap": 0.218,
+    "island": 0.214
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.048,
+    "eos": 0.004,
+    "func": 0.349,
+    "punct": 0.159,
+    "space": 0.106,
+    "word": 0.334
+   },
+   "middle": {
+    "digit": 0.036,
+    "eos": 0.001,
+    "func": 0.366,
+    "punct": 0.116,
+    "space": 0.069,
+    "word": 0.413
+   },
+   "late": {
+    "digit": 0.019,
+    "func": 0.343,
+    "punct": 0.085,
+    "space": 0.03,
+    "word": 0.523
+   },
+   "all": {
+    "digit": 0.03,
+    "eos": 0.001,
+    "func": 0.352,
+    "punct": 0.11,
+    "space": 0.058,
+    "word": 0.448
+   }
+  },
+  "left_to_right_rho": 0.041,
+  "within_32_rho": 0.075,
+  "mean_run_len": 1.01,
+  "first_pass_top_tokens": [
+   [
+    "d",
+    1
+   ],
+   [
+    "'\\n'",
+    1
+   ],
+   [
+    "fly",
+    1
+   ],
+   [
+    "weak",
+    1
+   ],
+   [
+    "He",
+    1
+   ],
+   [
+    "0",
+    1
+   ],
+   [
+    "1",
+    1
+   ],
+   [
+    "from",
+    1
+   ]
+  ]
+ },
+ "conf8": {
+  "neighbours": {
+   "early": {
+    "after": 0.375,
+    "before": 0.208,
+    "gap": 0.146,
+    "island": 0.272
+   },
+   "middle": {
+    "after": 0.426,
+    "before": 0.165,
+    "gap": 0.193,
+    "island": 0.216
+   },
+   "late": {
+    "after": 0.273,
+    "before": 0.277,
+    "gap": 0.306,
+    "island": 0.144
+   },
+   "all": {
+    "after": 0.358,
+    "before": 0.217,
+    "gap": 0.215,
+    "island": 0.211
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.037,
+    "func": 0.146,
+    "punct": 0.179,
+    "space": 0.577,
+    "word": 0.062
+   },
+   "middle": {
+    "digit": 0.029,
+    "func": 0.141,
+    "punct": 0.159,
+    "space": 0.604,
+    "word": 0.067
+   },
+   "late": {
+    "digit": 0.02,
+    "func": 0.145,
+    "punct": 0.146,
+    "space": 0.617,
+    "word": 0.072
+   },
+   "all": {
+    "digit": 0.028,
+    "func": 0.144,
+    "punct": 0.161,
+    "space": 0.599,
+    "word": 0.067
+   }
+  },
+  "left_to_right_rho": 0.101,
+  "within_32_rho": 0.246,
+  "mean_run_len": 1.79,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    28
+   ],
+   [
+    ",",
+    12
+   ],
+   [
+    "the",
+    11
+   ],
+   [
+    ".",
+    5
+   ],
+   [
+    "ITCH",
+    1
+   ],
+   [
+    "was",
+    1
+   ],
+   [
+    "are",
+    1
+   ],
+   [
+    "suspect",
+    1
+   ],
+   [
+    "of",
+    1
+   ],
+   [
+    "analysis",
+    1
+   ],
+   [
+    "but",
+    1
+   ],
+   [
+    "I",
+    1
+   ]
+  ]
+ }
+}

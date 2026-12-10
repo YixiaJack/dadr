@@ -1,0 +1,3313 @@
+{
+ "n": 330,
+ "accuracy": 0.7242424242424242,
+ "se": 0.02460077204811415,
+ "mean_nfe": 256.0,
+ "mean_gen_tokens": 247.02121212121213,
+ "extract_kinds": {
+  "boxed": 325,
+  "last_number": 5
+ },
+ "items": [
+  {
+   "id": 2,
+   "source_index": 2,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 120000.0,
+   "gold": 70000.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 6,
+   "source_index": 6,
+   "nfe": 256,
+   "gen_tokens": 232,
+   "pred": 260.0,
+   "gold": 260.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 10,
+   "source_index": 10,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 366.0,
+   "gold": 366.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 14,
+   "source_index": 14,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 60.0,
+   "gold": 60.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 18,
+   "source_index": 18,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 7.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 22,
+   "source_index": 22,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 7.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 26,
+   "source_index": 26,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 242.0,
+   "gold": 243.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 30,
+   "source_index": 30,
+   "nfe": 256,
+   "gen_tokens": 251,
+   "pred": 109.0,
+   "gold": 109.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 34,
+   "source_index": 34,
+   "nfe": 256,
+   "gen_tokens": 216,
+   "pred": 23.0,
+   "gold": 23.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 38,
+   "source_index": 38,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 42,
+   "source_index": 42,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 26.0,
+   "gold": 26.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 46,
+   "source_index": 46,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 83.0,
+   "gold": 163.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 50,
+   "source_index": 50,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 294.0,
+   "gold": 294.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 54,
+   "source_index": 54,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 40.0,
+   "gold": 40.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 58,
+   "source_index": 58,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 57.0,
+   "gold": 57.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 62,
+   "source_index": 62,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 52500.0,
+   "gold": 25000.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 66,
+   "source_index": 66,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 48.0,
+   "gold": 48.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 70,
+   "source_index": 70,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 495.0,
+   "gold": 7425.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 74,
+   "source_index": 74,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 105.77,
+   "gold": 88.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 78,
+   "source_index": 78,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 6.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 82,
+   "source_index": 82,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 603.0,
+   "gold": 623.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 86,
+   "source_index": 86,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 22.0,
+   "gold": 22.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 90,
+   "source_index": 90,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 225.0,
+   "gold": 225.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 94,
+   "source_index": 94,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 348.0,
+   "gold": 348.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 98,
+   "source_index": 98,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 45.0,
+   "gold": 5.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 102,
+   "source_index": 102,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 20.0,
+   "gold": 26.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 106,
+   "source_index": 106,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 180.0,
+   "gold": 72.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 110,
+   "source_index": 110,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 45.0,
+   "gold": 45.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 114,
+   "source_index": 114,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 6.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 118,
+   "source_index": 118,
+   "nfe": 256,
+   "gen_tokens": 250,
+   "pred": 4.0,
+   "gold": 4.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 122,
+   "source_index": 122,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 23.0,
+   "gold": 48.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 126,
+   "source_index": 126,
+   "nfe": 256,
+   "gen_tokens": 231,
+   "pred": 82.0,
+   "gold": 82.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 130,
+   "source_index": 130,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 30.0,
+   "gold": 30.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 134,
+   "source_index": 134,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 720.0,
+   "gold": 720.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 138,
+   "source_index": 138,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 70.0,
+   "gold": 105.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 142,
+   "source_index": 142,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 140.0,
+   "gold": 140.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 146,
+   "source_index": 146,
+   "nfe": 256,
+   "gen_tokens": 224,
+   "pred": 2125.0,
+   "gold": 2125.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 150,
+   "source_index": 150,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 0.015,
+   "gold": 4.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 154,
+   "source_index": 154,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 112.0,
+   "gold": 272.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 158,
+   "source_index": 158,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 34.0,
+   "gold": 34.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 162,
+   "source_index": 162,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 28.8,
+   "gold": 92.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 166,
+   "source_index": 166,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 170,
+   "source_index": 170,
+   "nfe": 256,
+   "gen_tokens": 242,
+   "pred": 150.0,
+   "gold": 150.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 174,
+   "source_index": 174,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 390.0,
+   "gold": 95.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 178,
+   "source_index": 178,
+   "nfe": 256,
+   "gen_tokens": 251,
+   "pred": 122.0,
+   "gold": 122.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 182,
+   "source_index": 182,
+   "nfe": 256,
+   "gen_tokens": 209,
+   "pred": 24.0,
+   "gold": 23.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 186,
+   "source_index": 186,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 190,
+   "source_index": 190,
+   "nfe": 256,
+   "gen_tokens": 237,
+   "pred": 360.0,
+   "gold": 360.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 194,
+   "source_index": 194,
+   "nfe": 256,
+   "gen_tokens": 193,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 198,
+   "source_index": 198,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 320.0,
+   "gold": 320.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 202,
+   "source_index": 202,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 100.0,
+   "gold": 100.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 206,
+   "source_index": 206,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 860.0,
+   "gold": 860.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 210,
+   "source_index": 210,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 15.0,
+   "gold": 10.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 214,
+   "source_index": 214,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 48.0,
+   "gold": 8.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 218,
+   "source_index": 218,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 45.0,
+   "gold": 45.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 222,
+   "source_index": 222,
+   "nfe": 256,
+   "gen_tokens": 250,
+   "pred": 140.0,
+   "gold": 140.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 226,
+   "source_index": 226,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 33.0,
+   "gold": 33.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 230,
+   "source_index": 230,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 276000.0,
+   "gold": 276000.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 234,
+   "source_index": 234,
+   "nfe": 256,
+   "gen_tokens": 190,
+   "pred": 14.0,
+   "gold": 21.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 238,
+   "source_index": 238,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 68.0,
+   "gold": 68.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 242,
+   "source_index": 242,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 246,
+   "source_index": 246,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 27000.0,
+   "gold": 27000.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 250,
+   "source_index": 250,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 30.0,
+   "gold": 17.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 254,
+   "source_index": 254,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 84.0,
+   "gold": 84.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 258,
+   "source_index": 258,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 6.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 262,
+   "source_index": 262,
+   "nfe": 256,
+   "gen_tokens": 175,
+   "pred": 270.0,
+   "gold": 270.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 266,
+   "source_index": 266,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 150000.0,
+   "gold": 118000.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 270,
+   "source_index": 270,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 762.0,
+   "gold": 762.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 274,
+   "source_index": 274,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 3200.0,
+   "gold": 3200.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 278,
+   "source_index": 278,
+   "nfe": 256,
+   "gen_tokens": 212,
+   "pred": 40.0,
+   "gold": 40.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 282,
+   "source_index": 282,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 195.0,
+   "gold": 195.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 286,
+   "source_index": 286,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 90.0,
+   "gold": 90.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 290,
+   "source_index": 290,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 390.0,
+   "gold": 390.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 294,
+   "source_index": 294,
+   "nfe": 256,
+   "gen_tokens": 245,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 298,
+   "source_index": 298,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 450.0,
+   "gold": 500.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 302,
+   "source_index": 302,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 15.0,
+   "gold": 15.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 306,
+   "source_index": 306,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 310,
+   "source_index": 310,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2050.0,
+   "gold": 2050.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 314,
+   "source_index": 314,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 42.0,
+   "gold": 30.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 318,
+   "source_index": 318,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 123.0,
+   "gold": 123.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 322,
+   "source_index": 322,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 72.0,
+   "gold": 9.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 326,
+   "source_index": 326,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 14.0,
+   "gold": 14.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 330,
+   "source_index": 330,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 39.0,
+   "gold": 31.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 334,
+   "source_index": 334,
+   "nfe": 256,
+   "gen_tokens": 206,
+   "pred": 6.0,
+   "gold": 6.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 338,
+   "source_index": 338,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 60.0,
+   "gold": 60.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 342,
+   "source_index": 342,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 87.0,
+   "gold": 87.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 346,
+   "source_index": 346,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 9.0,
+   "gold": 9.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 350,
+   "source_index": 350,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 354,
+   "source_index": 354,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 45.0,
+   "gold": 45.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 358,
+   "source_index": 358,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 20.0,
+   "gold": 20.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 362,
+   "source_index": 362,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 23.0,
+   "gold": 23.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 366,
+   "source_index": 366,
+   "nfe": 256,
+   "gen_tokens": 198,
+   "pred": 9.0,
+   "gold": 9.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 370,
+   "source_index": 370,
+   "nfe": 256,
+   "gen_tokens": 248,
+   "pred": 320.0,
+   "gold": 320.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 374,
+   "source_index": 374,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 45.0,
+   "gold": 45.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 378,
+   "source_index": 378,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 15.0,
+   "gold": 15.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 382,
+   "source_index": 382,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 400.0,
+   "gold": 350.0,
+   "correct": false,
+   "extract": "last_number"
+  },
+  {
+   "id": 386,
+   "source_index": 386,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 80.0,
+   "gold": 80.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 390,
+   "source_index": 390,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 394,
+   "source_index": 394,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 92.0,
+   "gold": 92.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 398,
+   "source_index": 398,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 168.0,
+   "gold": 168.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 402,
+   "source_index": 402,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 4.0,
+   "gold": 4.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 406,
+   "source_index": 406,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 160.0,
+   "gold": 200.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 410,
+   "source_index": 410,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1.0,
+   "gold": 3.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 414,
+   "source_index": 414,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 56.0,
+   "gold": 56.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 418,
+   "source_index": 418,
+   "nfe": 256,
+   "gen_tokens": 247,
+   "pred": 40.0,
+   "gold": 40.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 422,
+   "source_index": 422,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 256.0,
+   "gold": 284.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 426,
+   "source_index": 426,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 11.0,
+   "gold": 11.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 430,
+   "source_index": 430,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 132.0,
+   "gold": 132.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 434,
+   "source_index": 434,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 4.0,
+   "gold": 5.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 438,
+   "source_index": 438,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 442,
+   "source_index": 442,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 49.0,
+   "gold": 49.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 446,
+   "source_index": 446,
+   "nfe": 256,
+   "gen_tokens": 239,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 450,
+   "source_index": 450,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 4.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 454,
+   "source_index": 454,
+   "nfe": 256,
+   "gen_tokens": 246,
+   "pred": 240.0,
+   "gold": 150.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 458,
+   "source_index": 458,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 35.0,
+   "gold": 35.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 462,
+   "source_index": 462,
+   "nfe": 256,
+   "gen_tokens": 211,
+   "pred": 71.0,
+   "gold": 71.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 466,
+   "source_index": 466,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 810.0,
+   "gold": 1.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 470,
+   "source_index": 470,
+   "nfe": 256,
+   "gen_tokens": 244,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 474,
+   "source_index": 474,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 80.0,
+   "gold": 80.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 478,
+   "source_index": 478,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 621.0,
+   "gold": 621.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 482,
+   "source_index": 482,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 26.0,
+   "gold": 26.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 486,
+   "source_index": 486,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 6.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 490,
+   "source_index": 490,
+   "nfe": 256,
+   "gen_tokens": 241,
+   "pred": 4.0,
+   "gold": 4.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 494,
+   "source_index": 494,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 53.0,
+   "gold": 21.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 498,
+   "source_index": 498,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 40.0,
+   "gold": 40.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 502,
+   "source_index": 502,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 26.0,
+   "gold": 26.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 506,
+   "source_index": 506,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 144.0,
+   "gold": 144.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 510,
+   "source_index": 510,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 575.0,
+   "gold": 525.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 514,
+   "source_index": 514,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 90000.0,
+   "gold": 90000.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 518,
+   "source_index": 518,
+   "nfe": 256,
+   "gen_tokens": 249,
+   "pred": 32.0,
+   "gold": 32.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 522,
+   "source_index": 522,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 29.0,
+   "gold": 29.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 526,
+   "source_index": 526,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 21.0,
+   "gold": 21.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 530,
+   "source_index": 530,
+   "nfe": 256,
+   "gen_tokens": 241,
+   "pred": 40.0,
+   "gold": 36.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 534,
+   "source_index": 534,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 300.0,
+   "gold": 300.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 538,
+   "source_index": 538,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 18.0,
+   "gold": 18.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 542,
+   "source_index": 542,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 7.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 546,
+   "source_index": 546,
+   "nfe": 256,
+   "gen_tokens": 242,
+   "pred": 195.0,
+   "gold": 130.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 550,
+   "source_index": 550,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 27.0,
+   "gold": 27.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 554,
+   "source_index": 554,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 34.0,
+   "gold": 54.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 558,
+   "source_index": 558,
+   "nfe": 256,
+   "gen_tokens": 202,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 562,
+   "source_index": 562,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 82.0,
+   "gold": 82.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 566,
+   "source_index": 566,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 17.0,
+   "gold": 10.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 570,
+   "source_index": 570,
+   "nfe": 256,
+   "gen_tokens": 241,
+   "pred": 49.0,
+   "gold": 23.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 574,
+   "source_index": 574,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 37.0,
+   "gold": 37.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 578,
+   "source_index": 578,
+   "nfe": 256,
+   "gen_tokens": 246,
+   "pred": 108.0,
+   "gold": 48.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 582,
+   "source_index": 582,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 129200.0,
+   "gold": 129200.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 586,
+   "source_index": 586,
+   "nfe": 256,
+   "gen_tokens": 252,
+   "pred": 800.0,
+   "gold": 800.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 590,
+   "source_index": 590,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 318.0,
+   "gold": 319.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 594,
+   "source_index": 594,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 42.0,
+   "gold": 42.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 598,
+   "source_index": 598,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 69.0,
+   "gold": 69.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 602,
+   "source_index": 602,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 606,
+   "source_index": 606,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 72.0,
+   "gold": 6.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 610,
+   "source_index": 610,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6650.0,
+   "gold": 65960.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 614,
+   "source_index": 614,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 312.0,
+   "gold": 312.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 618,
+   "source_index": 618,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 36.0,
+   "gold": 36.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 622,
+   "source_index": 622,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 14.0,
+   "gold": 7.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 626,
+   "source_index": 626,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 72.0,
+   "gold": 72.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 630,
+   "source_index": 630,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 634,
+   "source_index": 634,
+   "nfe": 256,
+   "gen_tokens": 140,
+   "pred": 14.0,
+   "gold": 14.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 638,
+   "source_index": 638,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 642,
+   "source_index": 642,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 9800.0,
+   "gold": 10800.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 646,
+   "source_index": 646,
+   "nfe": 256,
+   "gen_tokens": 232,
+   "pred": 79.0,
+   "gold": 79.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 650,
+   "source_index": 650,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 42.0,
+   "gold": 142.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 654,
+   "source_index": 654,
+   "nfe": 256,
+   "gen_tokens": 211,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 658,
+   "source_index": 658,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 120.0,
+   "gold": 120.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 662,
+   "source_index": 662,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 7.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 666,
+   "source_index": 666,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 120.0,
+   "gold": 120.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 670,
+   "source_index": 670,
+   "nfe": 256,
+   "gen_tokens": 185,
+   "pred": 4.0,
+   "gold": 4.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 674,
+   "source_index": 674,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 678,
+   "source_index": 678,
+   "nfe": 256,
+   "gen_tokens": 203,
+   "pred": 120.0,
+   "gold": 120.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 682,
+   "source_index": 682,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 80.0,
+   "gold": 80.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 686,
+   "source_index": 686,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 80.0,
+   "gold": 80.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 690,
+   "source_index": 690,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 3360.0,
+   "gold": 5760.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 694,
+   "source_index": 694,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 9.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 698,
+   "source_index": 698,
+   "nfe": 256,
+   "gen_tokens": 252,
+   "pred": 720.0,
+   "gold": 720.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 702,
+   "source_index": 702,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 2800.0,
+   "gold": 2800.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 706,
+   "source_index": 706,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 9.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 710,
+   "source_index": 710,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 45.0,
+   "gold": 45.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 714,
+   "source_index": 714,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 10.0,
+   "correct": false,
+   "extract": "last_number"
+  },
+  {
+   "id": 718,
+   "source_index": 718,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 722,
+   "source_index": 722,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 255.0,
+   "gold": 255.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 726,
+   "source_index": 726,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 730,
+   "source_index": 730,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 734,
+   "source_index": 734,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 17.0,
+   "gold": 17.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 738,
+   "source_index": 738,
+   "nfe": 256,
+   "gen_tokens": 245,
+   "pred": 4.0,
+   "gold": 4.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 742,
+   "source_index": 742,
+   "nfe": 256,
+   "gen_tokens": 240,
+   "pred": 24.0,
+   "gold": 24.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 746,
+   "source_index": 746,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 28.0,
+   "gold": 28.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 750,
+   "source_index": 750,
+   "nfe": 256,
+   "gen_tokens": 252,
+   "pred": 4000.0,
+   "gold": 4000.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 754,
+   "source_index": 754,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 141.0,
+   "gold": 89.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 758,
+   "source_index": 758,
+   "nfe": 256,
+   "gen_tokens": 228,
+   "pred": 133.0,
+   "gold": 133.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 762,
+   "source_index": 762,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 85.0,
+   "gold": 85.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 766,
+   "source_index": 766,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 770,
+   "source_index": 770,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 4.0,
+   "gold": 4.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 774,
+   "source_index": 774,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 778,
+   "source_index": 778,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 38.0,
+   "gold": 38.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 782,
+   "source_index": 782,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 27.0,
+   "gold": 54.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 786,
+   "source_index": 786,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 142.0,
+   "gold": 142.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 790,
+   "source_index": 790,
+   "nfe": 256,
+   "gen_tokens": 216,
+   "pred": 12.0,
+   "gold": 108.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 794,
+   "source_index": 794,
+   "nfe": 256,
+   "gen_tokens": 231,
+   "pred": 32.0,
+   "gold": 32.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 798,
+   "source_index": 798,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 200.0,
+   "gold": 20.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 802,
+   "source_index": 802,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 6.0,
+   "gold": 6.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 806,
+   "source_index": 806,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 64.0,
+   "gold": 70.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 810,
+   "source_index": 810,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 150.0,
+   "gold": 310.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 814,
+   "source_index": 814,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1.0,
+   "gold": 11.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 818,
+   "source_index": 818,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 16.0,
+   "gold": 16.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 822,
+   "source_index": 822,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1260.0,
+   "gold": 1260.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 826,
+   "source_index": 826,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 0.3333333333333333,
+   "gold": 27.0,
+   "correct": false,
+   "extract": "last_number"
+  },
+  {
+   "id": 830,
+   "source_index": 830,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1128.0,
+   "gold": 1128.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 834,
+   "source_index": 834,
+   "nfe": 256,
+   "gen_tokens": 194,
+   "pred": 80.0,
+   "gold": 80.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 838,
+   "source_index": 838,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 15.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 842,
+   "source_index": 842,
+   "nfe": 256,
+   "gen_tokens": 157,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 846,
+   "source_index": 846,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 11.0,
+   "gold": 11.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 850,
+   "source_index": 850,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 70.0,
+   "gold": 70.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 854,
+   "source_index": 854,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 144.0,
+   "gold": 144.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 858,
+   "source_index": 858,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 490.0,
+   "gold": 3430.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 862,
+   "source_index": 862,
+   "nfe": 256,
+   "gen_tokens": 219,
+   "pred": 40.0,
+   "gold": 40.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 866,
+   "source_index": 866,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 24.0,
+   "gold": 28.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 870,
+   "source_index": 870,
+   "nfe": 256,
+   "gen_tokens": 233,
+   "pred": 40.0,
+   "gold": 40.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 874,
+   "source_index": 874,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 132.0,
+   "gold": 132.0,
+   "correct": true,
+   "extract": "last_number"
+  },
+  {
+   "id": 878,
+   "source_index": 878,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 882,
+   "source_index": 882,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 5.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 886,
+   "source_index": 886,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 20.0,
+   "gold": 20.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 890,
+   "source_index": 890,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 8.33,
+   "gold": 25.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 894,
+   "source_index": 894,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 26.0,
+   "gold": 26.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 898,
+   "source_index": 898,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 110.0,
+   "gold": 110.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 902,
+   "source_index": 902,
+   "nfe": 256,
+   "gen_tokens": 248,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 906,
+   "source_index": 906,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 10.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 910,
+   "source_index": 910,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 700.0,
+   "gold": 700.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 914,
+   "source_index": 914,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 918,
+   "source_index": 918,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 56.0,
+   "gold": 56.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 922,
+   "source_index": 922,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 60.0,
+   "gold": 60.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 926,
+   "source_index": 926,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 14.0,
+   "gold": 1.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 930,
+   "source_index": 930,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 4.0,
+   "gold": 14.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 934,
+   "source_index": 934,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 410.0,
+   "gold": 410.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 938,
+   "source_index": 938,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.0,
+   "gold": 4.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 942,
+   "source_index": 942,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 178.75,
+   "gold": 205.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 946,
+   "source_index": 946,
+   "nfe": 256,
+   "gen_tokens": 198,
+   "pred": 450.0,
+   "gold": 450.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 950,
+   "source_index": 950,
+   "nfe": 256,
+   "gen_tokens": 252,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 954,
+   "source_index": 954,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 34.0,
+   "gold": 34.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 958,
+   "source_index": 958,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 38.4,
+   "gold": 40.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 962,
+   "source_index": 962,
+   "nfe": 256,
+   "gen_tokens": 248,
+   "pred": 1000.0,
+   "gold": 1000.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 966,
+   "source_index": 966,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 48.0,
+   "gold": 48.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 970,
+   "source_index": 970,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 33.0,
+   "gold": 33.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 974,
+   "source_index": 974,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 978,
+   "source_index": 978,
+   "nfe": 256,
+   "gen_tokens": 248,
+   "pred": 160.0,
+   "gold": 160.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 982,
+   "source_index": 982,
+   "nfe": 256,
+   "gen_tokens": 251,
+   "pred": 18.0,
+   "gold": 12.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 986,
+   "source_index": 986,
+   "nfe": 256,
+   "gen_tokens": 232,
+   "pred": 70.0,
+   "gold": 70.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 990,
+   "source_index": 990,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 14.0,
+   "gold": 14.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 994,
+   "source_index": 994,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 998,
+   "source_index": 998,
+   "nfe": 256,
+   "gen_tokens": 248,
+   "pred": 50.0,
+   "gold": 50.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1002,
+   "source_index": 1002,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1006,
+   "source_index": 1006,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 826.6,
+   "gold": 826.0,
+   "correct": false,
+   "extract": "last_number"
+  },
+  {
+   "id": 1010,
+   "source_index": 1010,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1014,
+   "source_index": 1014,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1018,
+   "source_index": 1018,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 60.0,
+   "gold": 60.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1022,
+   "source_index": 1022,
+   "nfe": 256,
+   "gen_tokens": 248,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1026,
+   "source_index": 1026,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 21600.0,
+   "gold": 43200.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1030,
+   "source_index": 1030,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 24.0,
+   "gold": 24.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1034,
+   "source_index": 1034,
+   "nfe": 256,
+   "gen_tokens": 197,
+   "pred": 66.0,
+   "gold": 66.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1038,
+   "source_index": 1038,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 3.0,
+   "gold": 4.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1042,
+   "source_index": 1042,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 10.83,
+   "gold": 3.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1046,
+   "source_index": 1046,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1.76,
+   "gold": 189.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1050,
+   "source_index": 1050,
+   "nfe": 256,
+   "gen_tokens": 207,
+   "pred": 655.0,
+   "gold": 655.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1054,
+   "source_index": 1054,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2400.0,
+   "gold": 2400.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1058,
+   "source_index": 1058,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 250.0,
+   "gold": 250.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1062,
+   "source_index": 1062,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 482.0,
+   "gold": 482.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1066,
+   "source_index": 1066,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 14.0,
+   "gold": 14.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1070,
+   "source_index": 1070,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 18.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1074,
+   "source_index": 1074,
+   "nfe": 256,
+   "gen_tokens": 216,
+   "pred": 750.0,
+   "gold": 750.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1078,
+   "source_index": 1078,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1082,
+   "source_index": 1082,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1.0,
+   "gold": 2.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1086,
+   "source_index": 1086,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 93750.0,
+   "gold": 131250.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1090,
+   "source_index": 1090,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 72.0,
+   "gold": 72.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1094,
+   "source_index": 1094,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 40.0,
+   "gold": 25.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1098,
+   "source_index": 1098,
+   "nfe": 256,
+   "gen_tokens": 141,
+   "pred": 30.0,
+   "gold": 30.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1102,
+   "source_index": 1102,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 77.0,
+   "gold": 113.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1106,
+   "source_index": 1106,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1110,
+   "source_index": 1110,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 60.0,
+   "gold": 60.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1114,
+   "source_index": 1114,
+   "nfe": 256,
+   "gen_tokens": 233,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1118,
+   "source_index": 1118,
+   "nfe": 256,
+   "gen_tokens": 214,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1122,
+   "source_index": 1122,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2.0,
+   "gold": 18.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1126,
+   "source_index": 1126,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 50.0,
+   "gold": 50.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1130,
+   "source_index": 1130,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 25.0,
+   "gold": 25.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1134,
+   "source_index": 1134,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 7.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1138,
+   "source_index": 1138,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 630.0,
+   "gold": 700.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1142,
+   "source_index": 1142,
+   "nfe": 256,
+   "gen_tokens": 250,
+   "pred": 9.0,
+   "gold": 9.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1146,
+   "source_index": 1146,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 16.0,
+   "gold": 16.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1150,
+   "source_index": 1150,
+   "nfe": 256,
+   "gen_tokens": 160,
+   "pred": 21.0,
+   "gold": 21.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1154,
+   "source_index": 1154,
+   "nfe": 256,
+   "gen_tokens": 220,
+   "pred": 30.0,
+   "gold": 30.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1158,
+   "source_index": 1158,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 400.0,
+   "gold": 7300.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1162,
+   "source_index": 1162,
+   "nfe": 256,
+   "gen_tokens": 173,
+   "pred": 3.0,
+   "gold": 3.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1166,
+   "source_index": 1166,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 1850.0,
+   "gold": 2350.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1170,
+   "source_index": 1170,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1174,
+   "source_index": 1174,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 24.0,
+   "gold": 240.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1178,
+   "source_index": 1178,
+   "nfe": 256,
+   "gen_tokens": 152,
+   "pred": 17.0,
+   "gold": 17.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1182,
+   "source_index": 1182,
+   "nfe": 256,
+   "gen_tokens": 241,
+   "pred": 1800.0,
+   "gold": 1800.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1186,
+   "source_index": 1186,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 19.0,
+   "gold": 19.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1190,
+   "source_index": 1190,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 38.0,
+   "gold": 19.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1194,
+   "source_index": 1194,
+   "nfe": 256,
+   "gen_tokens": 242,
+   "pred": 1200.0,
+   "gold": 1200.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1198,
+   "source_index": 1198,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 100.0,
+   "gold": 140.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1202,
+   "source_index": 1202,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 7.0,
+   "gold": 19.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1206,
+   "source_index": 1206,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 40000.0,
+   "gold": 40000.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1210,
+   "source_index": 1210,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 288.0,
+   "gold": 288.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1214,
+   "source_index": 1214,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 5.0,
+   "gold": 5.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1218,
+   "source_index": 1218,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 225.0,
+   "gold": 225.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1222,
+   "source_index": 1222,
+   "nfe": 256,
+   "gen_tokens": 216,
+   "pred": 350.0,
+   "gold": 350.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1226,
+   "source_index": 1226,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 90.0,
+   "gold": 90.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1230,
+   "source_index": 1230,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 440.0,
+   "gold": 440.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1234,
+   "source_index": 1234,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1238,
+   "source_index": 1238,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 520.0,
+   "gold": 520.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1242,
+   "source_index": 1242,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 20.0,
+   "gold": 20.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1246,
+   "source_index": 1246,
+   "nfe": 256,
+   "gen_tokens": 253,
+   "pred": 3360.0,
+   "gold": 3360.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1250,
+   "source_index": 1250,
+   "nfe": 256,
+   "gen_tokens": 182,
+   "pred": 22.0,
+   "gold": 22.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1254,
+   "source_index": 1254,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 30.0,
+   "gold": 30.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1258,
+   "source_index": 1258,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 60.0,
+   "gold": 60.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1262,
+   "source_index": 1262,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1266,
+   "source_index": 1266,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 147.0,
+   "gold": 147.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1270,
+   "source_index": 1270,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 3528.0,
+   "gold": 3528.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1274,
+   "source_index": 1274,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 38.0,
+   "gold": 38.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1278,
+   "source_index": 1278,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 665.0,
+   "gold": 665.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1282,
+   "source_index": 1282,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 12.0,
+   "gold": 12.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1286,
+   "source_index": 1286,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 105.0,
+   "gold": 105.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1290,
+   "source_index": 1290,
+   "nfe": 256,
+   "gen_tokens": 245,
+   "pred": 90.0,
+   "gold": 90.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1294,
+   "source_index": 1294,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 32.0,
+   "gold": 36.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1298,
+   "source_index": 1298,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 31.0,
+   "gold": 31.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1302,
+   "source_index": 1302,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 72.0,
+   "gold": 72.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1306,
+   "source_index": 1306,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 2.0,
+   "gold": 2.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1310,
+   "source_index": 1310,
+   "nfe": 256,
+   "gen_tokens": 244,
+   "pred": 32.0,
+   "gold": 64.0,
+   "correct": false,
+   "extract": "boxed"
+  },
+  {
+   "id": 1314,
+   "source_index": 1314,
+   "nfe": 256,
+   "gen_tokens": 254,
+   "pred": 8.0,
+   "gold": 8.0,
+   "correct": true,
+   "extract": "boxed"
+  },
+  {
+   "id": 1318,
+   "source_index": 1318,
+   "nfe": 256,
+   "gen_tokens": 250,
+   "pred": 14.0,
+   "gold": 14.0,
+   "correct": true,
+   "extract": "boxed"
+  }
+ ]
+}

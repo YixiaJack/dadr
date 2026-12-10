@@ -1,0 +1,68 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.4625,
+ "pairs": {
+  "rcAe-T0.9-s2:bud0.062-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.85,
+   "ci95": [
+    0.725,
+    0.95
+   ],
+   "sign_p": 8.364584573428147e-06,
+   "conf_weighted_margin": 0.7922077922077922,
+   "high_conf_share": 0.2,
+   "reasons_when_a_lost": [
+    "Correctly sent to hospital, stays on review; other garbled and introduces unrelated names.",
+    "More fluent interview speech; option 1 has odd, disconnected remarks.",
+    "Matches rant style; 2 repeats 'sneaking' and becomes absurd.",
+    "Both muddled; option 1 contradicts itself and ends in cast/reference junk.",
+    "Fits the blog's photo-post format; the other is a long repetitive link list.",
+    "Prose stays loosely on topic; option 2 becomes fabricated nonsense references."
+   ],
+   "reasons_when_a_won": [
+    "Plausible Duterte quotes; continuation 1 invents absurd links and facts.",
+    "Continues the Ryan/Opal thread sensibly; option 1 is repetitive gibberish.",
+    "Fluent soap-summary prose; option 2 has broken grammar and fragments.",
+    "Coherent discussion of webdoc and learning; the other contradicts itself and cites fake papers.",
+    "Fluent, natural blog voice; continuation 1 is garbled with nonsensical phrases.",
+    "Stays on series-writing workflow; continuation 1 wanders into confused metaphors.",
+    "Starts with sensible diversification point; option 1 is garbled throughout.",
+    "Stays with abdominal diagnosis; the other is garbled and jumps to kidneys."
+   ]
+  },
+  "C96e-T0.9-s2:bud0.062-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.7,
+   "ci95": [
+    0.55,
+    0.825
+   ],
+   "sign_p": 0.01658900337497471,
+   "conf_weighted_margin": 0.5,
+   "high_conf_share": 0.075,
+   "reasons_when_a_lost": [
+    "Both are garbled; the other repeats names confusingly, e.g. Katie seeing Katie.",
+    "Stays on the review; continuation 2 invents suicide and contradictory film credits.",
+    "More consistent plot; option 2 contradicts premise and has odd cast list.",
+    "Naturally lists requested goods; continuation 2 rambles with inflated claims.",
+    "Both garbled; the other calls Sun Yang 'her' and claims an absurd 30-second margin.",
+    "Child's perjury answer fits well, though later rambles; option 2 invents absurdities.",
+    "Both absurd; 1 has Jurassic Egypt civilisation and Welch contradicting himself.",
+    "\"Over-protecting\" fits and argument stays on topic, despite some garbling."
+   ],
+   "reasons_when_a_won": [
+    "Plausible news prose; 2 lists absurd links to Qatar, Putin, newspapers.",
+    "More coherent dialogue; continuation 1 is repetitive 'Oh, no' with garbled names.",
+    "Stays on the technical side of the tools; the other cites fake papers and goes off topic.",
+    "Somewhat more fluent narrative; continuation 1 has nonsense like 'got telepathy'.",
+    "Finishes the sentence naturally; the other drifts into confused talk of readers and spoilers.",
+    "Completes the Romy sentence naturally and stays on the interview topic.",
+    "More fluent explanation; 2 has garbled sentences and broken math markup.",
+    "Fluent diagnostic prose; 2 garbled and jumps to kidney chapter."
+   ]
+  }
+ }
+}

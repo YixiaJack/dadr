@@ -1,0 +1,22 @@
+[
+ {"id": "84485", "better": 2, "confidence": 1, "reason": "More specific, fluent plot continuation; the other is vague and awkward."},
+ {"id": "48615", "better": 2, "confidence": 2, "reason": "Develops the Red Alert argument coherently; the other drifts into muddled claims."},
+ {"id": "53616", "better": 2, "confidence": 3, "reason": "Stays on reservoirs coherently; the other jumps topics with garbled speakers."},
+ {"id": "02235", "better": 2, "confidence": 1, "reason": "Both garbled Italian; second stays closer to Iran and religion topic."},
+ {"id": "12207", "better": 1, "confidence": 2, "reason": "Coherent reservoir dialogue; the other drifts to health care, odd phrasing."},
+ {"id": "57835", "better": 1, "confidence": 3, "reason": "Coherent advice with fitting next section; the other rambles incoherently."},
+ {"id": "49809", "better": 1, "confidence": 2, "reason": "Fluent philosophical prose; the other has broken grammar and garbled words."},
+ {"id": "77145", "better": 2, "confidence": 2, "reason": "Coherently describes the options and debate; the other is confused jargon."},
+ {"id": "14698", "better": 2, "confidence": 1, "reason": "Actually explains the coined name; the other rambles repetitively."},
+ {"id": "35112", "better": 2, "confidence": 1, "reason": "More readable though tone shifts; the other piles nonsensical invented numbers."},
+ {"id": "73104", "better": 2, "confidence": 2, "reason": "Fluent and on topic initially; the other is incoherent with random names."},
+ {"id": "39888", "better": 2, "confidence": 1, "reason": "Both invent facts; second is more fluent and better structured."},
+ {"id": "25184", "better": 1, "confidence": 2, "reason": "Stays on the Geier IRB issue; the other confuses people and institutions."},
+ {"id": "34841", "better": 2, "confidence": 3, "reason": "Coherent opinion piece; the other contains absurd invented details."},
+ {"id": "94716", "better": 1, "confidence": 2, "reason": "Natural reflective blog voice; the other is jargon-heavy and self-contradictory."},
+ {"id": "86020", "better": 2, "confidence": 1, "reason": "Both garbled Latin; first breaks into a header and English words."},
+ {"id": "81299", "better": 2, "confidence": 1, "reason": "More fluent argument; the other has garbled words and invented sources."},
+ {"id": "53814", "better": 1, "confidence": 2, "reason": "Mostly coherent plot summary; the other is chaotic with absurd events."},
+ {"id": "67723", "better": 2, "confidence": 2, "reason": "Continues the numbered question format; the other starts garbled and drifts."},
+ {"id": "39775", "better": 1, "confidence": 2, "reason": "Plausible interview about reissues; the other has garbled tokens and confusion."}
+]

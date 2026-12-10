@@ -1,0 +1,11 @@
+{
+ "task": "continuation",
+ "n": 128,
+ "slot": 368,
+ "longest_prompt": 360,
+ "gen_len": 768,
+ "model": "GSAI-ML/LLaDA-8B-Base",
+ "src": "eval/prompts/dclm_eval1000_p256.jsonl",
+ "offset": 500,
+ "pad_id": 126081
+}

@@ -1,0 +1,461 @@
+{
+ "rand16": {
+  "neighbours": {
+   "early": {
+    "after": 0.125,
+    "before": 0.123,
+    "gap": 0.035,
+    "island": 0.717
+   },
+   "middle": {
+    "after": 0.242,
+    "before": 0.241,
+    "gap": 0.259,
+    "island": 0.258
+   },
+   "late": {
+    "after": 0.125,
+    "before": 0.124,
+    "gap": 0.716,
+    "island": 0.035
+   },
+   "all": {
+    "after": 0.164,
+    "before": 0.163,
+    "gap": 0.337,
+    "island": 0.337
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.053,
+    "eos": 0.001,
+    "func": 0.367,
+    "punct": 0.136,
+    "space": 0.08,
+    "word": 0.362
+   },
+   "middle": {
+    "digit": 0.051,
+    "eos": 0.001,
+    "func": 0.345,
+    "punct": 0.119,
+    "space": 0.075,
+    "word": 0.41
+   },
+   "late": {
+    "digit": 0.053,
+    "eos": 0.001,
+    "func": 0.33,
+    "punct": 0.111,
+    "space": 0.071,
+    "word": 0.435
+   },
+   "all": {
+    "digit": 0.052,
+    "eos": 0.001,
+    "func": 0.347,
+    "punct": 0.122,
+    "space": 0.075,
+    "word": 0.402
+   }
+  },
+  "left_to_right_rho": 0.021,
+  "within_32_rho": 0.019,
+  "mean_run_len": 1.02,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    435
+   ],
+   [
+    "the",
+    425
+   ],
+   [
+    ",",
+    375
+   ],
+   [
+    ".",
+    373
+   ],
+   [
+    "of",
+    220
+   ],
+   [
+    "and",
+    206
+   ],
+   [
+    "to",
+    200
+   ],
+   [
+    "a",
+    168
+   ],
+   [
+    "' '",
+    151
+   ],
+   [
+    "in",
+    135
+   ],
+   [
+    "is",
+    115
+   ],
+   [
+    "I",
+    113
+   ]
+  ]
+ },
+ "C96": {
+  "neighbours": {
+   "early": {
+    "after": 0.366,
+    "before": 0.252,
+    "gap": 0.079,
+    "island": 0.303
+   },
+   "middle": {
+    "after": 0.388,
+    "before": 0.242,
+    "gap": 0.152,
+    "island": 0.217
+   },
+   "late": {
+    "after": 0.337,
+    "before": 0.201,
+    "gap": 0.308,
+    "island": 0.154
+   },
+   "all": {
+    "after": 0.361,
+    "before": 0.225,
+    "gap": 0.209,
+    "island": 0.205
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.066,
+    "eos": 0.001,
+    "func": 0.344,
+    "punct": 0.157,
+    "space": 0.103,
+    "word": 0.329
+   },
+   "middle": {
+    "digit": 0.049,
+    "eos": 0.001,
+    "func": 0.356,
+    "punct": 0.135,
+    "space": 0.071,
+    "word": 0.389
+   },
+   "late": {
+    "digit": 0.025,
+    "eos": 0.0,
+    "func": 0.342,
+    "punct": 0.09,
+    "space": 0.035,
+    "word": 0.508
+   },
+   "all": {
+    "digit": 0.041,
+    "eos": 0.001,
+    "func": 0.347,
+    "punct": 0.119,
+    "space": 0.061,
+    "word": 0.431
+   }
+  },
+  "left_to_right_rho": 0.055,
+  "within_32_rho": 0.073,
+  "mean_run_len": 1.01,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    24
+   ],
+   [
+    ",",
+    24
+   ],
+   [
+    "the",
+    20
+   ],
+   [
+    ".",
+    20
+   ],
+   [
+    "a",
+    14
+   ],
+   [
+    "of",
+    13
+   ],
+   [
+    "to",
+    10
+   ],
+   [
+    "in",
+    9
+   ],
+   [
+    "1",
+    7
+   ],
+   [
+    "' '",
+    7
+   ],
+   [
+    "that",
+    7
+   ],
+   [
+    "and",
+    7
+   ]
+  ]
+ },
+ "conf8": {
+  "neighbours": {
+   "early": {
+    "after": 0.297,
+    "before": 0.192,
+    "gap": 0.151,
+    "island": 0.36
+   },
+   "middle": {
+    "after": 0.299,
+    "before": 0.232,
+    "gap": 0.21,
+    "island": 0.259
+   },
+   "late": {
+    "after": 0.239,
+    "before": 0.241,
+    "gap": 0.369,
+    "island": 0.151
+   },
+   "all": {
+    "after": 0.279,
+    "before": 0.222,
+    "gap": 0.243,
+    "island": 0.256
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.014,
+    "eos": 0.0,
+    "func": 0.199,
+    "punct": 0.208,
+    "space": 0.486,
+    "word": 0.094
+   },
+   "middle": {
+    "digit": 0.018,
+    "func": 0.205,
+    "punct": 0.177,
+    "space": 0.502,
+    "word": 0.098
+   },
+   "late": {
+    "digit": 0.023,
+    "eos": 0.0,
+    "func": 0.193,
+    "punct": 0.156,
+    "space": 0.482,
+    "word": 0.146
+   },
+   "all": {
+    "digit": 0.018,
+    "eos": 0.0,
+    "func": 0.199,
+    "punct": 0.18,
+    "space": 0.49,
+    "word": 0.113
+   }
+  },
+  "left_to_right_rho": 0.135,
+  "within_32_rho": 0.198,
+  "mean_run_len": 1.65,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    1317
+   ],
+   [
+    "the",
+    727
+   ],
+   [
+    ",",
+    513
+   ],
+   [
+    ".",
+    422
+   ],
+   [
+    "I",
+    56
+   ],
+   [
+    "of",
+    43
+   ],
+   [
+    "and",
+    43
+   ],
+   [
+    "' '",
+    37
+   ],
+   [
+    "to",
+    32
+   ],
+   [
+    "is",
+    32
+   ],
+   [
+    "'\\xa0'",
+    31
+   ],
+   [
+    "0",
+    27
+   ]
+  ]
+ },
+ "thr0.9": {
+  "neighbours": {
+   "early": {
+    "after": 0.329,
+    "before": 0.206,
+    "gap": 0.215,
+    "island": 0.249
+   },
+   "middle": {
+    "after": 0.315,
+    "before": 0.158,
+    "gap": 0.221,
+    "island": 0.306
+   },
+   "late": {
+    "after": 0.321,
+    "before": 0.104,
+    "gap": 0.299,
+    "island": 0.276
+   },
+   "all": {
+    "after": 0.32,
+    "before": 0.13,
+    "gap": 0.27,
+    "island": 0.28
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.035,
+    "eos": 0.0,
+    "func": 0.281,
+    "punct": 0.131,
+    "space": 0.237,
+    "word": 0.316
+   },
+   "middle": {
+    "digit": 0.036,
+    "eos": 0.0,
+    "func": 0.286,
+    "punct": 0.151,
+    "space": 0.204,
+    "word": 0.323
+   },
+   "late": {
+    "digit": 0.028,
+    "eos": 0.0,
+    "func": 0.327,
+    "punct": 0.124,
+    "space": 0.122,
+    "word": 0.399
+   },
+   "all": {
+    "digit": 0.031,
+    "eos": 0.0,
+    "func": 0.311,
+    "punct": 0.132,
+    "space": 0.156,
+    "word": 0.37
+   }
+  },
+  "left_to_right_rho": 0.549,
+  "within_32_rho": 0.499,
+  "mean_run_len": 1.99,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    64
+   ],
+   [
+    "the",
+    41
+   ],
+   [
+    ".",
+    37
+   ],
+   [
+    ",",
+    26
+   ],
+   [
+    "of",
+    19
+   ],
+   [
+    "and",
+    14
+   ],
+   [
+    "to",
+    12
+   ],
+   [
+    "is",
+    12
+   ],
+   [
+    "are",
+    7
+   ],
+   [
+    "be",
+    7
+   ],
+   [
+    "'\\xa0'",
+    7
+   ],
+   [
+    "1",
+    6
+   ]
+  ]
+ }
+}

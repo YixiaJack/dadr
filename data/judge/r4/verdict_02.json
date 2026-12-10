@@ -1,0 +1,22 @@
+[
+ {"id": "86102", "better": 1, "confidence": 2, "reason": "Stays on the book and blog; the other rambles incoherently about submissions."},
+ {"id": "00945", "better": 2, "confidence": 1, "reason": "Both muddled; 2 at least discusses the writer's viewpoint, 1 has invented words."},
+ {"id": "09749", "better": 2, "confidence": 1, "reason": "Both fine; 2 is more natural, 1 misuses 'extricate'."},
+ {"id": "41224", "better": 1, "confidence": 3, "reason": "1 stays on the museum visit; 2 drifts into dingoes, Florida, fake URL."},
+ {"id": "37445", "better": 1, "confidence": 2, "reason": "Coherent academic continuation; 2 introduces undefined ToCO and vague rambling."},
+ {"id": "81331", "better": 1, "confidence": 1, "reason": "1 fits 'Getting around'; 2 has absurd 'Paros and Paros Island' flights."},
+ {"id": "37879", "better": 1, "confidence": 2, "reason": "1 reads as plausible comments; 2 garbled sentences and broken links."},
+ {"id": "31701", "better": 2, "confidence": 1, "reason": "'Badtux the Sicko' is a plausible signature; '-the-Pan' is odd."},
+ {"id": "84212", "better": 1, "confidence": 2, "reason": "2 degenerates into garbled phone numbers and repeated addresses."},
+ {"id": "20827", "better": 2, "confidence": 1, "reason": "2 stays on sleep tips; 1 collapses into an unrelated garbled puzzle."},
+ {"id": "74901", "better": 1, "confidence": 1, "reason": "1 fluent though drifting; 2 contradicts itself and repeats at end."},
+ {"id": "60643", "better": 1, "confidence": 3, "reason": "1 is fluent prose; 2 breaks down into garbled fragments."},
+ {"id": "84934", "better": 2, "confidence": 2, "reason": "2 is clear, natural reporting; 1 has muddled claims and typos."},
+ {"id": "75021", "better": 2, "confidence": 3, "reason": "1 is unreadable LaTeX garbage; 2 reads like structured math prose."},
+ {"id": "25089", "better": 1, "confidence": 3, "reason": "2 contains garbled tokens like 'learningb.7dair'; 1 is mostly fluent."},
+ {"id": "88313", "better": 1, "confidence": 1, "reason": "Both odd signatures; 'Rock Pus' is stranger than '-the-Pan'."},
+ {"id": "55210", "better": 1, "confidence": 1, "reason": "1 more fluent; 2 opens with a garbled, redundant sentence."},
+ {"id": "36710", "better": 2, "confidence": 2, "reason": "1 is garbled notation; 2 reads as coherent, if dubious, math prose."},
+ {"id": "51404", "better": 1, "confidence": 1, "reason": "2 turns absurd with knife fights and election nonsense."},
+ {"id": "56375", "better": 2, "confidence": 2, "reason": "2 has plausible acknowledgments; 1 lists absurd, repetitive unrelated funders."}
+]

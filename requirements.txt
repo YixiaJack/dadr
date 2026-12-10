@@ -1,0 +1,15 @@
+# Versions used for the paper's runs (Python 3.11, CUDA 12.1).
+torch==2.5.1
+transformers>=4.40,<5        # LLaDA-8B is loaded with trust_remote_code
+numpy
+mauve-text==0.4.0
+faiss-cpu                    # used by mauve-text
+scikit-learn
+matplotlib                   # figures
+# DiffuMamba-290M only (App. F): CUDA extensions, built against the torch above
+causal-conv1d==1.5.0.post8
+mamba-ssm==2.2.4
+# DiffuMamba training data preparation only
+datasets>=2.19
+huggingface_hub>=0.21
+zstandard

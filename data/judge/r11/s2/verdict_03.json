@@ -1,0 +1,22 @@
+[
+ {"id": "37936", "better": 2, "confidence": 1, "reason": "Both incoherent; continuation 1 has more contradictions about weather and sunrise."},
+ {"id": "18285", "better": 2, "confidence": 2, "reason": "Plausible Duterte quotes; continuation 1 invents absurd links and facts."},
+ {"id": "29235", "better": 2, "confidence": 2, "reason": "Keeps the alphabetical 'ca' keyword pattern; continuation 1 drifts into nonsense."},
+ {"id": "41541", "better": 1, "confidence": 2, "reason": "Coherent p-value versus alpha argument despite wrong math; other is garbled."},
+ {"id": "85358", "better": 1, "confidence": 2, "reason": "Keeps Hugh's first-person voice; continuation 2 refers to Hugh in third person."},
+ {"id": "29564", "better": 2, "confidence": 2, "reason": "More coherent dialogue; continuation 1 is repetitive 'Oh, no' with garbled names."},
+ {"id": "85885", "better": 1, "confidence": 2, "reason": "Correctly sent to hospital, stays on review; other garbled and introduces unrelated names."},
+ {"id": "20481", "better": 1, "confidence": 2, "reason": "Continues the poem's refrain; continuation 2 collapses into a bogus list of names."},
+ {"id": "47100", "better": 2, "confidence": 2, "reason": "Stays a poem in style; continuation 1 turns into random names and dates."},
+ {"id": "11371", "better": 1, "confidence": 2, "reason": "Completes the sentence naturally and keeps numbered structure; other is incoherent."},
+ {"id": "39761", "better": 1, "confidence": 1, "reason": "Plausible completion; continuation 2 invents 'Michel de Sartre' and anachronistic framing."},
+ {"id": "56337", "better": 2, "confidence": 2, "reason": "Stays on series-writing workflow; continuation 1 wanders into confused metaphors."},
+ {"id": "73368", "better": 1, "confidence": 2, "reason": "Consistent Sifnos photo blog; continuation 2 jumps to unrelated South Africa politics."},
+ {"id": "67723", "better": 1, "confidence": 2, "reason": "Naturally lists requested goods; continuation 2 rambles with inflated claims."},
+ {"id": "28202", "better": 1, "confidence": 2, "reason": "Readable though voice shifts; continuation 2 is largely garbled and incoherent."},
+ {"id": "84553", "better": 1, "confidence": 2, "reason": "Stays on the review; continuation 2 invents suicide and contradictory film credits."},
+ {"id": "23151", "better": 1, "confidence": 2, "reason": "Consistent copper corrosion references; other drifts to rice paddies and invented words."},
+ {"id": "51872", "better": 2, "confidence": 1, "reason": "Single consistent reporter voice; continuation 1 has confused speakers and numbers."},
+ {"id": "91115", "better": 2, "confidence": 1, "reason": "Somewhat more fluent narrative; continuation 1 has nonsense like 'got telepathy'."},
+ {"id": "56305", "better": 2, "confidence": 2, "reason": "Fluent, natural blog voice; continuation 1 is garbled with nonsensical phrases."}
+]

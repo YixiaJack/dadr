@@ -1,0 +1,22 @@
+[
+ {"id": "63808", "better": 1, "confidence": 2, "reason": "Continuation 2 claims vertebrae in plants and scapula; far more absurd."},
+ {"id": "92350", "better": 1, "confidence": 1, "reason": "Both odd; 2 has inconsistent names and clumsier phrasing."},
+ {"id": "36728", "better": 2, "confidence": 2, "reason": "1 degenerates into 'cat cat' repetition; 2 keeps dog-cause keyword style."},
+ {"id": "18141", "better": 1, "confidence": 2, "reason": "1 completes the sentence coherently; 2 is garbled and ungrammatical."},
+ {"id": "19183", "better": 1, "confidence": 2, "reason": "1 reads like news despite flaws; 2 has incoherent fragments and names."},
+ {"id": "26735", "better": 1, "confidence": 2, "reason": "2 opens with absurd 'over-kitchen' and garbled post headers."},
+ {"id": "85826", "better": 2, "confidence": 1, "reason": "2 stays on music-CD blog theme; 1 drifts into unrelated rambling."},
+ {"id": "33446", "better": 1, "confidence": 2, "reason": "2 has the crying baby Tate talking and kissing scenes; incoherent."},
+ {"id": "72255", "better": 1, "confidence": 2, "reason": "2 lists wildly false facts like Reagan appointing Sidney Powell."},
+ {"id": "43380", "better": 1, "confidence": 1, "reason": "1 keeps the joyful list; 2 veers into Christmas and odd dad letter."},
+ {"id": "17246", "better": 2, "confidence": 2, "reason": "2 is a coherent essay; 1 degrades into incoherent digressions."},
+ {"id": "13150", "better": 2, "confidence": 1, "reason": "1 is badly garbled; 2's comment-style text is more readable."},
+ {"id": "76380", "better": 2, "confidence": 1, "reason": "Both degenerate; 1 is more repetitive with crude odd entries."},
+ {"id": "05072", "better": 1, "confidence": 2, "reason": "1 gives plausible npm init output and coherent tutorial steps."},
+ {"id": "78593", "better": 2, "confidence": 3, "reason": "2 gives plausible paths and coherent text; 1 drifts into nonsense."},
+ {"id": "77458", "better": 1, "confidence": 2, "reason": "2 contradicts itself and has absurd chemistry claims."},
+ {"id": "48337", "better": 1, "confidence": 1, "reason": "Both flawed; 2 has garbled replies and confusing comments."},
+ {"id": "00071", "better": 1, "confidence": 1, "reason": "2's numbers and claims are wildly absurd; 1 less so."},
+ {"id": "06107", "better": 1, "confidence": 3, "reason": "1 concludes the devotional naturally; 2 jumps to garbled forum text."},
+ {"id": "94418", "better": 1, "confidence": 2, "reason": "1 is a coherent interpretation; 2 is fragmented and disjointed."}
+]

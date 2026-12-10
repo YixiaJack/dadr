@@ -1,0 +1,208 @@
+{
+ "seed_of_draw": 20261126,
+ "candidates": 3800,
+ "excluded_used": 306,
+ "used_blocks": 23692,
+ "excluded_from": [
+  {
+   "file": "eval/prompts/dclm_eval1000_p256.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/dclm_heldout_p256.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/dclm_heldout_p256_a.jsonl",
+   "rows_with_source_index": 500
+  },
+  {
+   "file": "eval/prompts/dclm_heldout_p256_all.jsonl",
+   "rows_with_source_index": 1200
+  },
+  {
+   "file": "eval/prompts/dclm_heldout_p256_all2200.jsonl",
+   "rows_with_source_index": 2200
+  },
+  {
+   "file": "eval/prompts/dclm_heldout_p256_b.jsonl",
+   "rows_with_source_index": 500
+  },
+  {
+   "file": "eval/prompts/dclm_heldout_p256_heldout.jsonl",
+   "rows_with_source_index": 200
+  },
+  {
+   "file": "eval/prompts/sealed3_20261120/candidates.jsonl",
+   "rows_with_source_index": 11308
+  },
+  {
+   "file": "eval/prompts/sealed3_20261120/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed3_20261120/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed3_20261120/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed4_20261122/candidates.jsonl",
+   "rows_with_source_index": 3000
+  },
+  {
+   "file": "eval/prompts/sealed4_20261122/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed4_20261122/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed4_20261122/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed5_20261123/candidates.jsonl",
+   "rows_with_source_index": 3000
+  },
+  {
+   "file": "eval/prompts/sealed5_20261123/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed5_20261123/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed5_20261123/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed6_20261124/candidates.jsonl",
+   "rows_with_source_index": 3300
+  },
+  {
+   "file": "eval/prompts/sealed6_20261124/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed6_20261124/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed6_20261124/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed7_20261125/candidates.jsonl",
+   "rows_with_source_index": 3300
+  },
+  {
+   "file": "eval/prompts/sealed7_20261125/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed7_20261125/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed7_20261125/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed_20261119/candidates.jsonl",
+   "rows_with_source_index": 4500
+  },
+  {
+   "file": "eval/prompts/sealed_20261119/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed_20261119/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed_20261119/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed_20261120/candidates.jsonl",
+   "rows_with_source_index": 7500
+  },
+  {
+   "file": "eval/prompts/sealed_20261120/sealed_s0.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed_20261120/sealed_s1.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/sealed_20261120/sealed_s2.jsonl",
+   "rows_with_source_index": 1000
+  },
+  {
+   "file": "eval/prompts/tasks/gsm8k_dev_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/gsm8k_dev_prompts.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/gsm8k_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/gsm8k_prompts.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/humaneval_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/humaneval_prompts.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/kodcode_dev_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/kodcode_dev_prompts.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/kodcode_test_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/kodcode_test_prompts.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/mbpp_dev_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/mbpp_dev_prompts.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/mbpp_meta.jsonl",
+   "rows_with_source_index": 0
+  },
+  {
+   "file": "eval/prompts/tasks/mbpp_prompts.jsonl",
+   "rows_with_source_index": 0
+  }
+ ],
+ "per_seed": 1000,
+ "fresh": 3494,
+ "skip_candidate_files": false,
+ "split": "sealed_s{0,1,2}.jsonl = fresh[0:1000], [1000:2000], [2000:3000]"
+}

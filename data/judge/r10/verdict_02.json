@@ -1,0 +1,22 @@
+[
+ {"id": "56784", "better": 2, "confidence": 1, "reason": "Both flawed; continuation 1 has more garbled phrases and contradictions."},
+ {"id": "57214", "better": 1, "confidence": 2, "reason": "Continuation 2 has absurd numbers and incoherent claims about terms."},
+ {"id": "22846", "better": 2, "confidence": 3, "reason": "Continuation 1 has garbled grammar like 'My also recognises', 'we's'."},
+ {"id": "98489", "better": 2, "confidence": 3, "reason": "Continuation 1 contains nonsensical facts about rockets headed to Gaza."},
+ {"id": "31108", "better": 1, "confidence": 1, "reason": "Both incoherent; continuation 1 stays closer to the author's argument."},
+ {"id": "75408", "better": 2, "confidence": 1, "reason": "Continuation 1 ends with nonsense about financial state of existence."},
+ {"id": "00656", "better": 2, "confidence": 3, "reason": "Continuation 1 abruptly switches to unrelated computer blog post."},
+ {"id": "05724", "better": 2, "confidence": 1, "reason": "Continuation 1's knife and handkerchief scene is largely incomprehensible."},
+ {"id": "79720", "better": 1, "confidence": 2, "reason": "Continuation 2 drifts into spammy question-answer text with absurd claims."},
+ {"id": "50832", "better": 2, "confidence": 1, "reason": "Continuation 1 fragments into repeated chapter headers and POV switches."},
+ {"id": "40436", "better": 2, "confidence": 1, "reason": "Continuation 1's battle is garbled; continuation 2 fluent before drifting."},
+ {"id": "78814", "better": 2, "confidence": 2, "reason": "Continuation 1 has self-contradicting, absurd quotes from victims and Giffords."},
+ {"id": "54417", "better": 2, "confidence": 3, "reason": "Continuation 2 reads like natural forum comments; continuation 1 garbled."},
+ {"id": "21798", "better": 1, "confidence": 1, "reason": "Continuation 2 has absurd casualty figures and garbled headlines."},
+ {"id": "31244", "better": 1, "confidence": 1, "reason": "Both drift; continuation 2 contradicts itself and ends in garbage dates."},
+ {"id": "11671", "better": 2, "confidence": 3, "reason": "Continuation 1 is full of invented Spanish words and nonsense."},
+ {"id": "85029", "better": 1, "confidence": 2, "reason": "Continuation 2 drifts into repetitive plugin spam with invented words."},
+ {"id": "62932", "better": 2, "confidence": 1, "reason": "Both chaotic; continuation 1 has more self-contradictory events."},
+ {"id": "36005", "better": 1, "confidence": 1, "reason": "Continuation 2 has invented taxa and wrong geological dates."},
+ {"id": "10610", "better": 2, "confidence": 2, "reason": "Continuation 1 repeats 'normal' and 'hiding' excessively, with broken sentences."}
+]

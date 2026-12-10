@@ -1,0 +1,130 @@
+{
+ "n_items": 160,
+ "n_judged": 160,
+ "missing": [],
+ "position1_rate": 0.475,
+ "pairs": {
+  "rcAsp:rcA": {
+   "n": 40,
+   "a_win_rate": 0.2,
+   "ci95": [
+    0.075,
+    0.325
+   ],
+   "sign_p": 0.0001821658297558315,
+   "conf_weighted_margin": -0.7288135593220338,
+   "high_conf_share": 0.0,
+   "reasons_when_a_lost": [
+    "1 has broken sentences and ungrammatical lines; 2 smoother.",
+    "Both confused; 2 has contradictions like 'terrible roommate and great friend'.",
+    "More fluent, introduces lab concept smoothly; other has glitches.",
+    "2's Plesk section more coherent; 1 has odd 'Mac Desktop is building'.",
+    "Both incoherent; 2 keeps hunger/food thread from the beginning.",
+    "Logical tent advice; other contradicts itself and has incoherent passage.",
+    "Nearly identical; 2 slightly more fluent, 1 has redundancy and spacing glitch.",
+    "2 collapses into garbled phrases near the end."
+   ],
+   "reasons_when_a_won": [
+    "2's 'room for compromise' fits; 1 has odd glitches like 'Usted's'.",
+    "Near tie; 2 adds odd 'plotting ahead' and rigid policies clash.",
+    "Both spammy; 2 slightly more coherent treatment section.",
+    "Parallel texts; 2 slightly more sensible details, fewer garbled sentences.",
+    "2 slightly cleaner structure and closer to 'great guy turns bad' theme.",
+    "1 introduces stray name Nathaniel and garbled ending.",
+    "Near tie; 1 has 'God abroad my Master' glitch.",
+    "Both drift to X-Files; 2 has token glitches like 'Mulder/ing)'."
+   ]
+  },
+  "rcAspg:rcA": {
+   "n": 40,
+   "a_win_rate": 0.15,
+   "ci95": [
+    0.05,
+    0.275
+   ],
+   "sign_p": 8.364584573428147e-06,
+   "conf_weighted_margin": -0.7241379310344828,
+   "high_conf_share": 0.0,
+   "reasons_when_a_lost": [
+    "Near-identical; 2 slightly more fluent, fewer garbled phrases.",
+    "2 has merged heading, 'WiokEdu' glitch, odd degree claim.",
+    "2 advises executing delete commands first; contradictory, weaker flow.",
+    "Both incoherent; 2 at least ties dialogue to stolen food/hunger.",
+    "2 has a logic reversal and garbled lines; both repeat earlier text.",
+    "1 has garbled clauses ('still we still not Dummy enough').",
+    "Near paraphrases; slightly cleaner grammar, fewer odd coinages.",
+    "2 degenerates into ungrammatical nonsense; 1 stays readable and in voice."
+   ],
+   "reasons_when_a_won": [
+    "2 has 'Echinacea fertilization', ungrammatical bits, self-contradiction.",
+    "Both muddled; 2 keeps dessert thread, though has host/roommate contradiction.",
+    "Near-identical; 2 inserts non sequitur about Friedman.",
+    "2 has 'nu-Viennam' glitch and voice clash; 1 ending fits better.",
+    "Both incoherent off-topic; 1's second half slightly clearer.",
+    "Continues cabin description naturally; other has nonsensical advice and abrupt ending."
+   ]
+  },
+  "rcAg1:rcA": {
+   "n": 40,
+   "a_win_rate": 0.425,
+   "ci95": [
+    0.275,
+    0.575
+   ],
+   "sign_p": 0.42959050784338615,
+   "conf_weighted_margin": -0.2,
+   "high_conf_share": 0.075,
+   "reasons_when_a_lost": [
+    "1's 'joyfully signed I hate dad' contradicts resolution; confusing pronouns.",
+    "2's 'my accessories' / 'HyperLAN's accessories' passage makes no sense.",
+    "Smoother recap consistent with DLE-as-mole; other's ending is confused.",
+    "Both garbled; 2 slightly more coherent rebuttals, names Genesis correctly.",
+    "More grammatical; other has nonsense lines and garbled ending.",
+    "Both odd; 2 slightly more fluent, 1 ends repeating itself.",
+    "Both collapse into code junk; 2's narrative part flows better first.",
+    "2 more fluent and grammatical; 1 has broken phrasing and odd imagery."
+   ],
+   "reasons_when_a_won": [
+    "2 keeps the post's 'be open to newcomers' message; 1 contradicts it.",
+    "'Room for science' fits; 2 says IRB lacking, contradicting the beginning.",
+    "2 ties back to poetry, personal stores, Wookie; 1 repetitive ending.",
+    "1 invents extra unicorns and nonsense gas; 2 slightly more coherent.",
+    "2's logistics paragraph more coherent; both repeat clothing line.",
+    "Keeps Bloom reference consistent; both have contradictory phrasing.",
+    "Fits 'redeeming quality' title direction; both somewhat garbled later.",
+    "Both flawed; other's mother anecdote and media line more garbled."
+   ]
+  },
+  "C96st3:C96": {
+   "n": 40,
+   "a_win_rate": 0.375,
+   "ci95": [
+    0.225,
+    0.525
+   ],
+   "sign_p": 0.1538599441628321,
+   "conf_weighted_margin": -0.2727272727272727,
+   "high_conf_share": 0.05,
+   "reasons_when_a_lost": [
+    "1 drifts to university and France with glitches; 2 stays on bloggers.",
+    "1 drifts to Bush and unrelated diary; 2 stays on Geiers/IRB.",
+    "2 addresses the technical side as promised; 1 repeats and muddles.",
+    "Coherent scene and dialogue; other is heavily garbled with broken words.",
+    "1 repetitive but on topic; 2 jumps to incoherent 1956 story.",
+    "Coherent academic register; other has 'On theOf course' glitch and muddled logic.",
+    "Both confused; 1 follows von Karma thread more readably.",
+    "Rebuttals mostly coherent; other's replies nonsensical (Jonah light, salaries)."
+   ],
+   "reasons_when_a_won": [
+    "Both incoherent; 1 stays on tantrum, 2 contradicts cake and drifts.",
+    "1 continues command list plausibly; 2 gives confusing contradictory advice, broken comments.",
+    "2 adds new names and drifts to Aquaman and pools.",
+    "Stays on inner-vision theme; other has repeated word and contradictory dead-friend story.",
+    "1 continues concert review naturally; 2 choppy, contradictory evening.",
+    "WMD point fits argument; other invents absurd 'Waste Recycler' section.",
+    "Both spammy; 2 copies a sentence verbatim and has broken fragments.",
+    "1 has absurd fasting windows and loops; 2 drifts but reads naturally."
+   ]
+  }
+ }
+}

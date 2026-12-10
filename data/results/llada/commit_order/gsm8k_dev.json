@@ -1,0 +1,1259 @@
+{
+ "conf2": {
+  "neighbours": {
+   "early": {
+    "after": 0.427,
+    "before": 0.076,
+    "gap": 0.242,
+    "island": 0.255
+   },
+   "middle": {
+    "after": 0.397,
+    "before": 0.09,
+    "gap": 0.257,
+    "island": 0.256
+   },
+   "late": {
+    "after": 0.371,
+    "before": 0.134,
+    "gap": 0.259,
+    "island": 0.237
+   },
+   "all": {
+    "after": 0.399,
+    "before": 0.1,
+    "gap": 0.252,
+    "island": 0.249
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.091,
+    "func": 0.228,
+    "punct": 0.167,
+    "space": 0.128,
+    "word": 0.386
+   },
+   "middle": {
+    "digit": 0.168,
+    "eos": 0.003,
+    "func": 0.128,
+    "punct": 0.243,
+    "space": 0.177,
+    "word": 0.281
+   },
+   "late": {
+    "digit": 0.166,
+    "eos": 0.111,
+    "func": 0.115,
+    "punct": 0.234,
+    "space": 0.132,
+    "word": 0.243
+   },
+   "all": {
+    "digit": 0.141,
+    "eos": 0.038,
+    "func": 0.157,
+    "punct": 0.214,
+    "space": 0.146,
+    "word": 0.304
+   }
+  },
+  "left_to_right_rho": 0.997,
+  "within_32_rho": 0.818,
+  "mean_run_len": 1.24,
+  "first_pass_top_tokens": [
+   [
+    "determine",
+    313
+   ],
+   [
+    "To",
+    293
+   ],
+   [
+    "how",
+    60
+   ],
+   [
+    "the",
+    52
+   ],
+   [
+    "many",
+    22
+   ],
+   [
+    "1",
+    14
+   ],
+   [
+    "number",
+    12
+   ],
+   [
+    "of",
+    11
+   ],
+   [
+    "'s",
+    10
+   ],
+   [
+    "cost",
+    7
+   ],
+   [
+    "much",
+    6
+   ],
+   [
+    ".",
+    5
+   ]
+  ]
+ },
+ "conf4": {
+  "neighbours": {
+   "early": {
+    "after": 0.463,
+    "before": 0.052,
+    "gap": 0.234,
+    "island": 0.25
+   },
+   "middle": {
+    "after": 0.434,
+    "before": 0.059,
+    "gap": 0.255,
+    "island": 0.252
+   },
+   "late": {
+    "after": 0.374,
+    "before": 0.104,
+    "gap": 0.279,
+    "island": 0.244
+   },
+   "all": {
+    "after": 0.424,
+    "before": 0.071,
+    "gap": 0.256,
+    "island": 0.249
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.1,
+    "func": 0.217,
+    "punct": 0.174,
+    "space": 0.134,
+    "word": 0.375
+   },
+   "middle": {
+    "digit": 0.169,
+    "eos": 0.003,
+    "func": 0.122,
+    "punct": 0.243,
+    "space": 0.179,
+    "word": 0.284
+   },
+   "late": {
+    "digit": 0.163,
+    "eos": 0.109,
+    "func": 0.111,
+    "punct": 0.233,
+    "space": 0.135,
+    "word": 0.249
+   },
+   "all": {
+    "digit": 0.144,
+    "eos": 0.037,
+    "func": 0.151,
+    "punct": 0.216,
+    "space": 0.149,
+    "word": 0.304
+   }
+  },
+  "left_to_right_rho": 0.997,
+  "within_32_rho": 0.827,
+  "mean_run_len": 1.66,
+  "first_pass_top_tokens": [
+   [
+    "determine",
+    405
+   ],
+   [
+    "To",
+    395
+   ],
+   [
+    "how",
+    163
+   ],
+   [
+    "the",
+    125
+   ],
+   [
+    "of",
+    70
+   ],
+   [
+    "many",
+    68
+   ],
+   [
+    "much",
+    44
+   ],
+   [
+    "number",
+    39
+   ],
+   [
+    "total",
+    30
+   ],
+   [
+    "1",
+    16
+   ],
+   [
+    "cost",
+    15
+   ],
+   [
+    "'s",
+    15
+   ]
+  ]
+ },
+ "thr0.7": {
+  "neighbours": {
+   "early": {
+    "after": 0.603,
+    "before": 0.015,
+    "gap": 0.189,
+    "island": 0.192
+   },
+   "middle": {
+    "after": 0.632,
+    "before": 0.015,
+    "gap": 0.181,
+    "island": 0.171
+   },
+   "late": {
+    "after": 0.616,
+    "before": 0.022,
+    "gap": 0.172,
+    "island": 0.191
+   },
+   "all": {
+    "after": 0.618,
+    "before": 0.018,
+    "gap": 0.179,
+    "island": 0.185
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.077,
+    "func": 0.25,
+    "punct": 0.154,
+    "space": 0.117,
+    "word": 0.402
+   },
+   "middle": {
+    "digit": 0.158,
+    "func": 0.138,
+    "punct": 0.234,
+    "space": 0.173,
+    "word": 0.298
+   },
+   "late": {
+    "digit": 0.165,
+    "eos": 0.089,
+    "func": 0.117,
+    "punct": 0.236,
+    "space": 0.144,
+    "word": 0.25
+   },
+   "all": {
+    "digit": 0.141,
+    "eos": 0.039,
+    "func": 0.157,
+    "punct": 0.215,
+    "space": 0.146,
+    "word": 0.303
+   }
+  },
+  "left_to_right_rho": 0.999,
+  "within_32_rho": 0.929,
+  "mean_run_len": 3.26,
+  "first_pass_top_tokens": [
+   [
+    "determine",
+    455
+   ],
+   [
+    "To",
+    440
+   ],
+   [
+    "the",
+    270
+   ],
+   [
+    "how",
+    234
+   ],
+   [
+    ",",
+    183
+   ],
+   [
+    "we",
+    182
+   ],
+   [
+    "of",
+    176
+   ],
+   [
+    "to",
+    157
+   ],
+   [
+    "many",
+    141
+   ],
+   [
+    "need",
+    138
+   ],
+   [
+    "'\\n'",
+    103
+   ],
+   [
+    "total",
+    93
+   ]
+  ]
+ },
+ "eb2": {
+  "neighbours": {
+   "early": {
+    "after": 0.677,
+    "before": 0.01,
+    "gap": 0.166,
+    "island": 0.147
+   },
+   "middle": {
+    "after": 0.663,
+    "before": 0.01,
+    "gap": 0.178,
+    "island": 0.149
+   },
+   "late": {
+    "after": 0.591,
+    "before": 0.036,
+    "gap": 0.207,
+    "island": 0.165
+   },
+   "all": {
+    "after": 0.636,
+    "before": 0.021,
+    "gap": 0.188,
+    "island": 0.156
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.079,
+    "func": 0.246,
+    "punct": 0.156,
+    "space": 0.118,
+    "word": 0.4
+   },
+   "middle": {
+    "digit": 0.159,
+    "func": 0.133,
+    "punct": 0.239,
+    "space": 0.176,
+    "word": 0.294
+   },
+   "late": {
+    "digit": 0.168,
+    "eos": 0.088,
+    "func": 0.113,
+    "punct": 0.239,
+    "space": 0.146,
+    "word": 0.246
+   },
+   "all": {
+    "digit": 0.142,
+    "eos": 0.038,
+    "func": 0.153,
+    "punct": 0.218,
+    "space": 0.149,
+    "word": 0.301
+   }
+  },
+  "left_to_right_rho": 0.999,
+  "within_32_rho": 0.923,
+  "mean_run_len": 2.76,
+  "first_pass_top_tokens": [
+   [
+    "To",
+    451
+   ],
+   [
+    "determine",
+    437
+   ],
+   [
+    "how",
+    199
+   ],
+   [
+    "the",
+    182
+   ],
+   [
+    "of",
+    95
+   ],
+   [
+    "many",
+    91
+   ],
+   [
+    "total",
+    68
+   ],
+   [
+    "number",
+    49
+   ],
+   [
+    "much",
+    49
+   ],
+   [
+    ",",
+    38
+   ],
+   [
+    "we",
+    37
+   ],
+   [
+    "in",
+    23
+   ]
+  ]
+ },
+ "rcB0": {
+  "neighbours": {
+   "early": {
+    "after": 0.225,
+    "before": 0.212,
+    "gap": 0.131,
+    "island": 0.432
+   },
+   "middle": {
+    "after": 0.239,
+    "before": 0.226,
+    "gap": 0.217,
+    "island": 0.318
+   },
+   "late": {
+    "after": 0.178,
+    "before": 0.17,
+    "gap": 0.476,
+    "island": 0.176
+   },
+   "all": {
+    "after": 0.209,
+    "before": 0.198,
+    "gap": 0.318,
+    "island": 0.276
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.103,
+    "eos": 0.099,
+    "func": 0.169,
+    "punct": 0.185,
+    "space": 0.165,
+    "word": 0.278
+   },
+   "middle": {
+    "digit": 0.176,
+    "eos": 0.025,
+    "func": 0.112,
+    "punct": 0.258,
+    "space": 0.198,
+    "word": 0.231
+   },
+   "late": {
+    "digit": 0.137,
+    "eos": 0.018,
+    "func": 0.156,
+    "punct": 0.212,
+    "space": 0.14,
+    "word": 0.337
+   },
+   "all": {
+    "digit": 0.144,
+    "eos": 0.036,
+    "func": 0.143,
+    "punct": 0.223,
+    "space": 0.165,
+    "word": 0.288
+   }
+  },
+  "left_to_right_rho": 0.056,
+  "within_32_rho": 0.065,
+  "mean_run_len": 1.08,
+  "first_pass_top_tokens": [
+   [
+    "<|endoftext|>",
+    510
+   ],
+   [
+    "'\\n'",
+    222
+   ],
+   [
+    "determine",
+    183
+   ],
+   [
+    "To",
+    166
+   ],
+   [
+    "0",
+    78
+   ],
+   [
+    "' '",
+    51
+   ],
+   [
+    "the",
+    29
+   ],
+   [
+    "1",
+    15
+   ],
+   [
+    ".",
+    9
+   ],
+   [
+    "how",
+    9
+   ],
+   [
+    "2",
+    7
+   ],
+   [
+    "of",
+    6
+   ]
+  ]
+ },
+ "rcA0": {
+  "neighbours": {
+   "early": {
+    "after": 0.204,
+    "before": 0.19,
+    "gap": 0.106,
+    "island": 0.5
+   },
+   "middle": {
+    "after": 0.239,
+    "before": 0.231,
+    "gap": 0.195,
+    "island": 0.335
+   },
+   "late": {
+    "after": 0.185,
+    "before": 0.177,
+    "gap": 0.47,
+    "island": 0.168
+   },
+   "all": {
+    "after": 0.208,
+    "before": 0.198,
+    "gap": 0.302,
+    "island": 0.292
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.104,
+    "eos": 0.116,
+    "func": 0.159,
+    "punct": 0.177,
+    "space": 0.193,
+    "word": 0.251
+   },
+   "middle": {
+    "digit": 0.166,
+    "eos": 0.031,
+    "func": 0.113,
+    "punct": 0.26,
+    "space": 0.204,
+    "word": 0.227
+   },
+   "late": {
+    "digit": 0.146,
+    "eos": 0.026,
+    "func": 0.151,
+    "punct": 0.212,
+    "space": 0.129,
+    "word": 0.336
+   },
+   "all": {
+    "digit": 0.145,
+    "eos": 0.045,
+    "func": 0.139,
+    "punct": 0.222,
+    "space": 0.168,
+    "word": 0.281
+   }
+  },
+  "left_to_right_rho": 0.031,
+  "within_32_rho": 0.034,
+  "mean_run_len": 1.02,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    212
+   ],
+   [
+    "0",
+    66
+   ],
+   [
+    "' '",
+    37
+   ],
+   [
+    "<|endoftext|>",
+    20
+   ],
+   [
+    "the",
+    11
+   ],
+   [
+    "of",
+    10
+   ],
+   [
+    "\\",
+    9
+   ],
+   [
+    ",",
+    5
+   ],
+   [
+    "2",
+    5
+   ],
+   [
+    "boxed",
+    3
+   ],
+   [
+    "to",
+    3
+   ],
+   [
+    "need",
+    3
+   ]
+  ]
+ },
+ "acmin8": {
+  "neighbours": {
+   "early": {
+    "after": 0.199,
+    "before": 0.14,
+    "gap": 0.349,
+    "island": 0.313
+   },
+   "middle": {
+    "after": 0.184,
+    "before": 0.119,
+    "gap": 0.389,
+    "island": 0.308
+   },
+   "late": {
+    "after": 0.163,
+    "before": 0.131,
+    "gap": 0.454,
+    "island": 0.251
+   },
+   "all": {
+    "after": 0.183,
+    "before": 0.13,
+    "gap": 0.396,
+    "island": 0.292
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.116,
+    "eos": 0.001,
+    "func": 0.191,
+    "punct": 0.181,
+    "space": 0.164,
+    "word": 0.346
+   },
+   "middle": {
+    "digit": 0.186,
+    "eos": 0.017,
+    "func": 0.093,
+    "punct": 0.234,
+    "space": 0.226,
+    "word": 0.244
+   },
+   "late": {
+    "digit": 0.176,
+    "eos": 0.141,
+    "func": 0.085,
+    "punct": 0.217,
+    "space": 0.167,
+    "word": 0.214
+   },
+   "all": {
+    "digit": 0.159,
+    "eos": 0.05,
+    "func": 0.124,
+    "punct": 0.21,
+    "space": 0.186,
+    "word": 0.27
+   }
+  },
+  "left_to_right_rho": 0.991,
+  "within_32_rho": 0.427,
+  "mean_run_len": 1.16,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    464
+   ],
+   [
+    "To",
+    391
+   ],
+   [
+    "the",
+    272
+   ],
+   [
+    "determine",
+    245
+   ],
+   [
+    "of",
+    143
+   ],
+   [
+    "to",
+    123
+   ],
+   [
+    "we",
+    121
+   ],
+   [
+    ",",
+    117
+   ],
+   [
+    ".",
+    97
+   ],
+   [
+    "need",
+    77
+   ],
+   [
+    "follow",
+    76
+   ],
+   [
+    "many",
+    71
+   ]
+  ]
+ },
+ "acrand8": {
+  "neighbours": {
+   "early": {
+    "after": 0.158,
+    "before": 0.117,
+    "gap": 0.319,
+    "island": 0.406
+   },
+   "middle": {
+    "after": 0.139,
+    "before": 0.098,
+    "gap": 0.366,
+    "island": 0.398
+   },
+   "late": {
+    "after": 0.152,
+    "before": 0.103,
+    "gap": 0.436,
+    "island": 0.31
+   },
+   "all": {
+    "after": 0.149,
+    "before": 0.106,
+    "gap": 0.372,
+    "island": 0.373
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.12,
+    "eos": 0.007,
+    "func": 0.181,
+    "punct": 0.164,
+    "space": 0.192,
+    "word": 0.336
+   },
+   "middle": {
+    "digit": 0.195,
+    "eos": 0.057,
+    "func": 0.067,
+    "punct": 0.162,
+    "space": 0.291,
+    "word": 0.228
+   },
+   "late": {
+    "digit": 0.189,
+    "eos": 0.193,
+    "func": 0.051,
+    "punct": 0.133,
+    "space": 0.23,
+    "word": 0.204
+   },
+   "all": {
+    "digit": 0.167,
+    "eos": 0.082,
+    "func": 0.101,
+    "punct": 0.154,
+    "space": 0.238,
+    "word": 0.257
+   }
+  },
+  "left_to_right_rho": 0.988,
+  "within_32_rho": 0.225,
+  "mean_run_len": 1.28,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    507
+   ],
+   [
+    "the",
+    334
+   ],
+   [
+    "of",
+    153
+   ],
+   [
+    ".",
+    152
+   ],
+   [
+    ",",
+    148
+   ],
+   [
+    "To",
+    130
+   ],
+   [
+    "we",
+    126
+   ],
+   [
+    "determine",
+    124
+   ],
+   [
+    "to",
+    122
+   ],
+   [
+    "need",
+    90
+   ],
+   [
+    "steps",
+    83
+   ],
+   [
+    "follow",
+    82
+   ]
+  ]
+ },
+ "acmax8": {
+  "neighbours": {
+   "early": {
+    "after": 0.127,
+    "before": 0.055,
+    "gap": 0.216,
+    "island": 0.601
+   },
+   "middle": {
+    "after": 0.124,
+    "before": 0.043,
+    "gap": 0.282,
+    "island": 0.552
+   },
+   "late": {
+    "after": 0.151,
+    "before": 0.051,
+    "gap": 0.317,
+    "island": 0.48
+   },
+   "all": {
+    "after": 0.133,
+    "before": 0.05,
+    "gap": 0.27,
+    "island": 0.547
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.109,
+    "eos": 0.04,
+    "func": 0.192,
+    "punct": 0.106,
+    "space": 0.227,
+    "word": 0.326
+   },
+   "middle": {
+    "digit": 0.181,
+    "eos": 0.147,
+    "func": 0.072,
+    "punct": 0.057,
+    "space": 0.293,
+    "word": 0.25
+   },
+   "late": {
+    "digit": 0.186,
+    "eos": 0.272,
+    "func": 0.049,
+    "punct": 0.044,
+    "space": 0.207,
+    "word": 0.241
+   },
+   "all": {
+    "digit": 0.158,
+    "eos": 0.149,
+    "func": 0.106,
+    "punct": 0.07,
+    "space": 0.243,
+    "word": 0.273
+   }
+  },
+  "left_to_right_rho": 0.984,
+  "within_32_rho": -0.016,
+  "mean_run_len": 5.41,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    533
+   ],
+   [
+    "the",
+    353
+   ],
+   [
+    ".",
+    195
+   ],
+   [
+    "of",
+    148
+   ],
+   [
+    ",",
+    142
+   ],
+   [
+    "to",
+    141
+   ],
+   [
+    "we",
+    121
+   ],
+   [
+    "follow",
+    88
+   ],
+   [
+    "steps",
+    86
+   ],
+   [
+    "need",
+    85
+   ],
+   [
+    "1",
+    78
+   ],
+   [
+    "these",
+    76
+   ]
+  ]
+ },
+ "anc4r": {
+  "neighbours": {
+   "early": {
+    "after": 0.83,
+    "before": 0.0,
+    "gap": 0.068,
+    "island": 0.102
+   },
+   "middle": {
+    "after": 0.786,
+    "before": 0.0,
+    "gap": 0.107,
+    "island": 0.107
+   },
+   "late": {
+    "after": 0.821,
+    "before": 0.0,
+    "gap": 0.107,
+    "island": 0.071
+   },
+   "all": {
+    "after": 0.812,
+    "before": 0.0,
+    "gap": 0.094,
+    "island": 0.094
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.105,
+    "func": 0.208,
+    "punct": 0.18,
+    "space": 0.139,
+    "word": 0.368
+   },
+   "middle": {
+    "digit": 0.169,
+    "eos": 0.004,
+    "func": 0.122,
+    "punct": 0.247,
+    "space": 0.181,
+    "word": 0.277
+   },
+   "late": {
+    "digit": 0.162,
+    "eos": 0.121,
+    "func": 0.106,
+    "punct": 0.235,
+    "space": 0.139,
+    "word": 0.236
+   },
+   "all": {
+    "digit": 0.145,
+    "eos": 0.041,
+    "func": 0.146,
+    "punct": 0.22,
+    "space": 0.153,
+    "word": 0.295
+   }
+  },
+  "left_to_right_rho": 0.99,
+  "within_32_rho": 0.364,
+  "mean_run_len": 1.0,
+  "first_pass_top_tokens": [
+   [
+    "To",
+    476
+   ],
+   [
+    "'\\n'",
+    172
+   ],
+   [
+    "the",
+    117
+   ],
+   [
+    ",",
+    76
+   ],
+   [
+    "we",
+    63
+   ],
+   [
+    "to",
+    59
+   ],
+   [
+    ".",
+    54
+   ],
+   [
+    "1",
+    51
+   ],
+   [
+    "these",
+    48
+   ],
+   [
+    ":",
+    44
+   ],
+   [
+    "of",
+    43
+   ],
+   [
+    "need",
+    40
+   ]
+  ]
+ },
+ "anc4l": {
+  "neighbours": {
+   "early": {
+    "after": 0.0,
+    "before": 0.773,
+    "gap": 0.091,
+    "island": 0.136
+   },
+   "middle": {
+    "after": 0.0,
+    "before": 0.714,
+    "gap": 0.143,
+    "island": 0.143
+   },
+   "late": {
+    "after": 0.0,
+    "before": 0.762,
+    "gap": 0.143,
+    "island": 0.095
+   },
+   "all": {
+    "after": 0.0,
+    "before": 0.75,
+    "gap": 0.125,
+    "island": 0.125
+   }
+  },
+  "token_kind": {
+   "early": {
+    "digit": 0.106,
+    "func": 0.205,
+    "punct": 0.18,
+    "space": 0.144,
+    "word": 0.364
+   },
+   "middle": {
+    "digit": 0.177,
+    "eos": 0.011,
+    "func": 0.111,
+    "punct": 0.244,
+    "space": 0.188,
+    "word": 0.269
+   },
+   "late": {
+    "digit": 0.162,
+    "eos": 0.125,
+    "func": 0.105,
+    "punct": 0.232,
+    "space": 0.14,
+    "word": 0.236
+   },
+   "all": {
+    "digit": 0.148,
+    "eos": 0.044,
+    "func": 0.141,
+    "punct": 0.218,
+    "space": 0.157,
+    "word": 0.291
+   }
+  },
+  "left_to_right_rho": 0.982,
+  "within_32_rho": -0.129,
+  "mean_run_len": 1.0,
+  "first_pass_top_tokens": [
+   [
+    "'\\n'",
+    334
+   ],
+   [
+    "the",
+    143
+   ],
+   [
+    "to",
+    81
+   ],
+   [
+    ".",
+    76
+   ],
+   [
+    ",",
+    72
+   ],
+   [
+    "of",
+    59
+   ],
+   [
+    "follow",
+    57
+   ],
+   [
+    "we",
+    50
+   ],
+   [
+    "these",
+    45
+   ],
+   [
+    ":",
+    43
+   ],
+   [
+    "**",
+    40
+   ],
+   [
+    "steps",
+    40
+   ]
+  ]
+ }
+}

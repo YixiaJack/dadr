@@ -1,0 +1,61 @@
+{
+ "n_items": 80,
+ "n_judged": 80,
+ "missing": [],
+ "position1_rate": 0.45,
+ "pairs": {
+  "rcAe-T0.9-s2:remdmL-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.975,
+   "ci95": [
+    0.925,
+    1.0
+   ],
+   "sign_p": 7.457856554538012e-11,
+   "conf_weighted_margin": 0.971830985915493,
+   "high_conf_share": 0.175,
+   "reasons_when_a_lost": [
+    "2 stays on TV web standards; 1 invents a contradictory patent story."
+   ],
+   "reasons_when_a_won": [
+    "1 is fragmented and drifts off-topic; 2 is a coherent interview exchange.",
+    "Coherent reservoir dialogue; the other drifts to health care, odd phrasing.",
+    "Stays on IRB topic; option 2 veers into garbled fertility text.",
+    "Coherent argument; option 1 is ungrammatical and garbled.",
+    "Coherent continuation of the essay; option 1 drifts into comments.",
+    "Natural forum voice and closure; option 2 is garbled.",
+    "1 is incoherent with garbled words and URLs; 2 reads like a forum post.",
+    "Coherently describes the options and debate; the other is confused jargon."
+   ]
+  },
+  "rcAe-T0.9-s2:dusf8-s2": {
+   "n": 40,
+   "a_win_rate": 0.85,
+   "ci95": [
+    0.725,
+    0.95
+   ],
+   "sign_p": 8.364584573428147e-06,
+   "conf_weighted_margin": 0.7631578947368421,
+   "high_conf_share": 0.2,
+   "reasons_when_a_lost": [
+    "Stays on the Geier IRB issue; the other confuses people and institutions.",
+    "Both are identical single periods; a pure tie.",
+    "Stays on personal gun views; the other invents absurd mass-casualty events.",
+    "Stays on interactive TV; option 1 invents patent case and references.",
+    "More on bull running; option 2 drifts with absurd claims.",
+    "Both garbled; 1 has more complete sentences and stays on synchronous motors."
+   ],
+   "reasons_when_a_won": [
+    "Plausible interview about reissues; the other has garbled tokens and confusion.",
+    "Stays on reservoirs coherently; the other jumps topics with garbled speakers.",
+    "Coherent opinion piece; the other contains absurd invented details.",
+    "Natural reflective blog voice; the other is jargon-heavy and self-contradictory.",
+    "Clear, plausible analysis; the other has garbled sentences and odd references.",
+    "2 completes the Hawking analogy naturally; 1 has odd claims and garbled dialogue.",
+    "Emotionally consistent ghost scene; the other adds incoherent blades and guns.",
+    "1 completes the sentence sensibly and reads clearer; 2 is muddled fragments."
+   ]
+  }
+ }
+}

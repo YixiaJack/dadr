@@ -1,0 +1,22 @@
+[
+ {"id": "33202", "better": 2, "confidence": 2, "reason": "More fluent blog voice; continuation 1 has nonsensical captions and garbled narrative."},
+ {"id": "32015", "better": 2, "confidence": 1, "reason": "Both absurd; 1 has Jurassic Egypt civilisation and Welch contradicting himself."},
+ {"id": "94727", "better": 2, "confidence": 1, "reason": "Both flawed; 1 has incoherent bus passage and repetitive village age."},
+ {"id": "40709", "better": 1, "confidence": 2, "reason": "More fluent explanation; 2 has garbled sentences and broken math markup."},
+ {"id": "25489", "better": 2, "confidence": 2, "reason": "Reads like a natural gaming blog; 1 is contradictory and incoherent."},
+ {"id": "05663", "better": 1, "confidence": 2, "reason": "Completes the commenter's argument coherently; 2 says Plato wrote Aristotle's book."},
+ {"id": "56084", "better": 2, "confidence": 3, "reason": "Stays on Spark Streaming; 1 jumps to unrelated posts and garbage code."},
+ {"id": "93914", "better": 1, "confidence": 1, "reason": "Both messy; 1 keeps a vaguely consistent comment thread."},
+ {"id": "17183", "better": 2, "confidence": 2, "reason": "Coherent quoted dialogue; 1 degenerates into rambling nonsense."},
+ {"id": "99609", "better": 2, "confidence": 2, "reason": "Stays on anagathics; 1 drifts to an unrelated missing-girl case."},
+ {"id": "20939", "better": 2, "confidence": 2, "reason": "Fluent continuation of coin example; 1 has nonsensical math gibberish."},
+ {"id": "30860", "better": 1, "confidence": 2, "reason": "More fluent sports prose; 2 is wildly garbled with absurd claims."},
+ {"id": "45982", "better": 2, "confidence": 1, "reason": "\"Over-protecting\" fits and argument stays on topic, despite some garbling."},
+ {"id": "51076", "better": 1, "confidence": 2, "reason": "Stays on roach problem; 2 drifts into unrelated personal crisis."},
+ {"id": "89657", "better": 1, "confidence": 2, "reason": "Plausible news prose; 2 lists absurd links to Qatar, Putin, newspapers."},
+ {"id": "17675", "better": 1, "confidence": 2, "reason": "Matches rant style; 2 repeats 'sneaking' and becomes absurd."},
+ {"id": "82640", "better": 2, "confidence": 3, "reason": "Continues the Sandy list coherently; 1 jumps to unrelated file post."},
+ {"id": "58342", "better": 2, "confidence": 1, "reason": "More fluent forum replies; 1 has several garbled sentences."},
+ {"id": "39518", "better": 1, "confidence": 2, "reason": "Fluent diagnostic prose; 2 garbled and jumps to kidney chapter."},
+ {"id": "38708", "better": 1, "confidence": 2, "reason": "Comments mostly on topic; 2 is an incoherent unrelated travel story."}
+]

@@ -1,0 +1,180 @@
+{
+ "n_items": 240,
+ "n_judged": 240,
+ "missing": [],
+ "position1_rate": 0.5,
+ "pairs": {
+  "rcAe-T0.9:klass8-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.775,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.7894736842105263,
+   "high_conf_share": 0.15,
+   "reasons_when_a_lost": [
+    "Both poor; 1 is heavily repetitive with empty whisper lines.",
+    "Continuation 1 has odd separator and chatbot-like rating line.",
+    "Natural closing; the other repeats a gallery entry with a changed age.",
+    "The other has absurd contradictions about a wife and holding babies.",
+    "Completes the sentence more naturally; 'may know a job for you' is awkward."
+   ],
+   "reasons_when_a_won": [
+    "More fluent legal prose; other list has garbled items and junk.",
+    "Fits the list's voice and ties back; other rambles incoherently.",
+    "Coherent technical discussion; other repeats the beginning verbatim and garbles terms.",
+    "More fluent prose despite errors; other is ungrammatical and more garbled.",
+    "Follows the day's narrative; other is incoherent with absurd details.",
+    "Stays on the dream and walk home; other rambles incoherently.",
+    "Continuation 1 is nonsensical (tennis, White House car); 2 coherent on guns.",
+    "Both invent facts, but 1 has garbled tokens like 'we0'."
+   ]
+  },
+  "rcAe-T0.9-s1:klass8-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.8,
+   "ci95": [
+    0.675,
+    0.9
+   ],
+   "sign_p": 0.0001821658297558315,
+   "conf_weighted_margin": 0.6410256410256411,
+   "high_conf_share": 0.175,
+   "reasons_when_a_lost": [
+    "Keeps outraged tone; other has absurd judge-arrested and GDP claims.",
+    "Readable blog voice; other has heavy 'I and I' repetition.",
+    "Consistent with charming tourist town; other calls it a ghost town.",
+    "Fits the Jewish mother stereotype list; the other is off-point.",
+    "Story continues despite errors; other collapses into XML junk.",
+    "Continuation 2 veers into unrelated license text.",
+    "Stays on game balance; continuation 2 drifts into incoherent unrelated games.",
+    "Stays on the illustration series; other drifts to unrelated anecdotes."
+   ],
+   "reasons_when_a_won": [
+    "Plausible legal defences; other has absurd damages and garbled text.",
+    "Continuation 1 is more fluent dialogue; 2 is repetitive and ungrammatical.",
+    "Coherent reflective list; the other drifts into garbled alien talk.",
+    "Continuation 1 develops the idea coherently; 2 is garbled and trails off.",
+    "More coherent argument; other piles up absurd chart and band facts.",
+    "Coherent hospital narrative; the other is largely incoherent.",
+    "Tells a followable dream story; other is nonsensical.",
+    "Continuation 2 returns to clear gun views; 1 is mostly vague nonsense."
+   ]
+  },
+  "rcAe-T0.9-s2:klass8-T0.9-s2": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.775,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.8313253012048193,
+   "high_conf_share": 0.3,
+   "reasons_when_a_lost": [
+    "Continuation 1 lists absurd defences then drifts to auditing; 2 stays on defamation.",
+    "Stays on Ronna and Beverly; continuation 2 switches to unrelated characters.",
+    "Both incoherent; this keeps the gold/Seram thread without laughter repetition.",
+    "Stays on islanders' culture; other jumps abruptly to Bahamas travel.",
+    "Reads as a coherent reply letter; other is choppy with invented titles."
+   ],
+   "reasons_when_a_won": [
+    "Coherent dialogue continuing Ryan's grief; other has many empty speaker lines.",
+    "Continues the list coherently; the other is grammatically garbled.",
+    "Coherent, on-topic education discussion; continuation 2 rambles incoherently.",
+    "Fluent argument; the other has contradictory chart numbers and invented songs.",
+    "Coherent endoscopy narrative; continuation 1 is garbled and confusing.",
+    "More fluent dream narration; the other repeats filler and odd details.",
+    "Keeps casual voice and topic better, though it has absurd numbers.",
+    "Continuation 2 has garbled numbers and drifts to Rockefeller."
+   ]
+  },
+  "rcAe-T0.9:bisect8-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.925,
+   "ci95": [
+    0.825,
+    1.0
+   ],
+   "sign_p": 1.946500560734421e-08,
+   "conf_weighted_margin": 0.8378378378378378,
+   "high_conf_share": 0.15,
+   "reasons_when_a_lost": [
+    "Natural continuation; the other ends in a rating-template artifact.",
+    "Other repeats gallery lines and the same sentence verbatim.",
+    "Stays on the set-top box; continuation 1 invents standards awkwardly."
+   ],
+   "reasons_when_a_won": [
+    "More fluent legal prose; the other has garbled bullet points.",
+    "Repetitive but consistent; other is absurd and garbled.",
+    "Continuation 1 keeps the list voice; 2 invents games and contradicts itself.",
+    "Clear, structured prose about workflows; other is muddled and fragmentary.",
+    "Both have factual errors; 2 is more fluent, 1 more rambling word salad.",
+    "Fluent, fits the party setup; other opens with garbled sentences.",
+    "More coherent call with host closing; other loops on 'Jimmy' nonsensically.",
+    "Starts coherently; the other becomes garbled threatening fragments."
+   ]
+  },
+  "rcAe-T0.9-s1:bisect8-T0.9-s1": {
+   "n": 40,
+   "a_win_rate": 0.875,
+   "ci95": [
+    0.775,
+    0.975
+   ],
+   "sign_p": 1.382612026645802e-06,
+   "conf_weighted_margin": 0.8260869565217391,
+   "high_conf_share": 0.125,
+   "reasons_when_a_lost": [
+    "Continuation 1 keeps the characters and style; 2 shifts narrator abruptly.",
+    "Stays at the museum; other drifts to absurd market claims.",
+    "Stays on Pitt and motion; continuation 2 jumps to unrelated forum posts.",
+    "Stays on 2002 vote; other invents absurd families and facts.",
+    "Both poor; 1 completes the contrast properly before drifting."
+   ],
+   "reasons_when_a_won": [
+    "More coherent on liability despite encoding junk; other is garbled.",
+    "Plausible soap scene shift; other is repetitive 'What?' exchanges and absurdities.",
+    "Continues the list naturally; other has absurd claims like dying in kindergarten.",
+    "Fits the technical-side setup with a coherent example.",
+    "Fluent narrative; continuation 2 has anachronisms, typos and odd phrases.",
+    "Readable hospital narrative; other is garbled with nonsensical events and words.",
+    "Continues caller's story, though repetitive; other abruptly ends call into nonsense.",
+    "Keeps rambling forum voice on guns; other has more garbled sentences."
+   ]
+  },
+  "rcAe-T0.9:C96e-T0.9": {
+   "n": 40,
+   "a_win_rate": 0.65,
+   "ci95": [
+    0.5,
+    0.8
+   ],
+   "sign_p": 0.0806904677519924,
+   "conf_weighted_margin": 0.3548387096774194,
+   "high_conf_share": 0.025,
+   "reasons_when_a_lost": [
+    "Follows technical point naturally; other confuses workflows and MathJax animation.",
+    "Plausible radio-show flow; the other rambles with repetition and creepy non sequiturs.",
+    "Continuation 1 derails into unrelated song nonsense; 2 stays on guns.",
+    "More fluent; other has self-contradictory numbers and absurd legal facts.",
+    "Continues the timeline and defense; other flips stance, self-contradicts.",
+    "Continues the list naturally; continuation 2 has template-like artifact and rating.",
+    "Opening line fits the confrontation; other is more incoherent.",
+    "Coherent pregnancy narrative; continuation 1 contradicts itself about wife and baby."
+   ],
+   "reasons_when_a_won": [
+    "Coherent defence list with example; other has a self-contradictory liability clause.",
+    "Continuation 1 keeps Ryan/Opal thread; 2 is odd innuendo and singing.",
+    "Stays on the list theme longer; the other veers into odd tangents.",
+    "Both factually absurd; this one reads slightly more fluently.",
+    "More natural blog voice, though timeline is muddled.",
+    "Follows plot and characters; continuation 2 is repetitive, incoherent swearing.",
+    "Reads as plausible industry essay; other has absurd chart claims.",
+    "Coherent research framing; the other's sequencing methods are numerically garbled."
+   ]
+  }
+ }
+}

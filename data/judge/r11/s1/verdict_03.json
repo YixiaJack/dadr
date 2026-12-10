@@ -1,0 +1,22 @@
+[
+ {"id": "44799", "better": 2, "confidence": 2, "reason": "Continuation 2's dialogue is more coherent; 1 has huge blank runs and non sequiturs."},
+ {"id": "14749", "better": 1, "confidence": 2, "reason": "A period ends the sentence naturally; a stray 'i' does not."},
+ {"id": "43939", "better": 2, "confidence": 2, "reason": "Continuation 2 completes the architecture sentence; 1 drifts to unrelated ruins talk."},
+ {"id": "90283", "better": 1, "confidence": 1, "reason": "Both incoherent; 1 is more fluent, 2 has garbled fragments and names."},
+ {"id": "64192", "better": 2, "confidence": 2, "reason": "Continuation 2 retells the Christian story coherently; 1 has absurd theology."},
+ {"id": "72764", "better": 1, "confidence": 1, "reason": "Continuation 1 defends Jennings consistently; 2 brings in an unexplained Regan."},
+ {"id": "56817", "better": 1, "confidence": 1, "reason": "Continuation 1 stays on airplanes; 2 drifts into absurd family-size numbers."},
+ {"id": "83808", "better": 2, "confidence": 2, "reason": "Continuation 2 argues coherently; 1's replies to quotes are nonsensical."},
+ {"id": "94214", "better": 1, "confidence": 1, "reason": "Continuation 1 keeps the interview structure; 2 has garbled text and repetition."},
+ {"id": "26791", "better": 1, "confidence": 2, "reason": "Continuation 1 is more fluent; 2 has broken grammar and confusing characters."},
+ {"id": "25148", "better": 2, "confidence": 2, "reason": "Continuation 2 continues the argument; 1 is garbled lists with invented words."},
+ {"id": "89560", "better": 1, "confidence": 3, "reason": "Continuation 1 argues fluently; 2 lists nonsensical, impossible statistics."},
+ {"id": "33805", "better": 1, "confidence": 1, "reason": "Continuation 1 finishes the thought; 2 drifts to remembering email passwords."},
+ {"id": "60196", "better": 2, "confidence": 2, "reason": "Continuation 2 fits the period scene; 1 has potatoes and Daffy Duck."},
+ {"id": "71939", "better": 1, "confidence": 1, "reason": "Continuation 1 completes the bullet correctly; 2 starts ungrammatically and contradicts itself."},
+ {"id": "56381", "better": 1, "confidence": 2, "reason": "Continuation 1 fits the dinosaur ride complaint; 2 is a hostile, nonsensical thread."},
+ {"id": "32447", "better": 1, "confidence": 1, "reason": "Both continuations are an identical period; effectively a tie."},
+ {"id": "61550", "better": 1, "confidence": 1, "reason": "Continuation 1 stays on topic; 2 degenerates into random number spam."},
+ {"id": "42265", "better": 1, "confidence": 2, "reason": "Continuation 1 reads like a plausible blog; 2's facts are confused."},
+ {"id": "03373", "better": 1, "confidence": 3, "reason": "Continuation 1 stays on artillery roles; 2 drifts into garbled pension figures."}
+]

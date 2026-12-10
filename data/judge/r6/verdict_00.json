@@ -1,0 +1,22 @@
+[
+ {"id": "63793", "better": 2, "confidence": 3, "reason": "Continuation 1 is shattered, garbled fragments; 2 is a coherent scene."},
+ {"id": "87846", "better": 2, "confidence": 1, "reason": "Both flawed; 1's summary has garbled bullets, 2 reads as article prose."},
+ {"id": "24583", "better": 2, "confidence": 2, "reason": "2 completes the Hawking analogy naturally; 1 has odd claims and garbled dialogue."},
+ {"id": "55666", "better": 2, "confidence": 3, "reason": "1 is fragmented and drifts off-topic; 2 is a coherent interview exchange."},
+ {"id": "80403", "better": 2, "confidence": 2, "reason": "1 opens with garbage symbols and invented terms; 2 is fluent despite bad math."},
+ {"id": "27510", "better": 1, "confidence": 3, "reason": "2 has absurd claims and nonsensical measurements; 1 gives sensible chicken tips."},
+ {"id": "20235", "better": 2, "confidence": 1, "reason": "2's reply follows naturally; 1's second post is incoherent and hostile."},
+ {"id": "61459", "better": 1, "confidence": 1, "reason": "1 is more fluent despite timeline errors; 2 rambles with muddled logic."},
+ {"id": "65096", "better": 2, "confidence": 3, "reason": "1 jumps to unrelated water tanks and koi; 2 stays on salamander eyes."},
+ {"id": "08162", "better": 1, "confidence": 1, "reason": "Both garbled; 1 has more complete sentences and stays on synchronous motors."},
+ {"id": "07054", "better": 2, "confidence": 1, "reason": "1 is riddled with empty equation stubs and nonsense; 2 slightly clearer."},
+ {"id": "35119", "better": 2, "confidence": 2, "reason": "1 is incoherent random comments; 2 keeps a plausible blog structure."},
+ {"id": "79948", "better": 1, "confidence": 2, "reason": "2 is frequently ungrammatical; 1 is fluent though it drifts to UK politics."},
+ {"id": "67747", "better": 1, "confidence": 2, "reason": "1 completes the sentence sensibly and reads clearer; 2 is muddled fragments."},
+ {"id": "32098", "better": 2, "confidence": 1, "reason": "Both invented Latin; 1 is more garbled with English intrusions and junk footnotes."},
+ {"id": "29194", "better": 2, "confidence": 1, "reason": "2 stays on TV web standards; 1 invents a contradictory patent story."},
+ {"id": "19000", "better": 1, "confidence": 2, "reason": "1 completes the thought naturally; 2 is awkward with grammar errors."},
+ {"id": "12786", "better": 2, "confidence": 2, "reason": "1 is incoherent with garbled words and URLs; 2 reads like a forum post."},
+ {"id": "51008", "better": 1, "confidence": 2, "reason": "1 develops a coherent essay; 2 has confusing numbers and contradictions."},
+ {"id": "24739", "better": 2, "confidence": 2, "reason": "2 is fluent and on topic; 1 has many garbled, nonsensical sentences."}
+]

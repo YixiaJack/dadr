@@ -1,0 +1,22 @@
+[
+ {"id": "44833", "better": 1, "confidence": 2, "reason": "Stays on the student; continuation 2 confuses who the teacher is."},
+ {"id": "85847", "better": 1, "confidence": 3, "reason": "Accurate, coherent nozzle-from-group steps; other invents unrelated selection procedure."},
+ {"id": "17455", "better": 1, "confidence": 2, "reason": "Completes list and closes post; other drifts into regex and WordPress."},
+ {"id": "41123", "better": 1, "confidence": 2, "reason": "Coherent essay flow; other garbles Star Trek facts and rambles."},
+ {"id": "54804", "better": 2, "confidence": 1, "reason": "More consistent forum replies; continuation 1 contradicts its quitting history."},
+ {"id": "87051", "better": 2, "confidence": 3, "reason": "Clean comment policy; continuation 1 is garbled, repetitive date lists."},
+ {"id": "80074", "better": 2, "confidence": 2, "reason": "Battle resolves coherently; continuation 1 jumps illogically and contradicts itself."},
+ {"id": "41175", "better": 2, "confidence": 3, "reason": "Continues the removal commands on topic; other drifts into garbled unrelated posts."},
+ {"id": "80443", "better": 1, "confidence": 2, "reason": "Natural argument with personal example; other has odd, muddled policy claims."},
+ {"id": "79929", "better": 1, "confidence": 3, "reason": "Plausible interview flow; other has muddled IBM history and errors."},
+ {"id": "73972", "better": 1, "confidence": 2, "reason": "Closer to history; other invents a prime minister and Kurdish deportation."},
+ {"id": "71793", "better": 2, "confidence": 2, "reason": "Coherent fan-culture argument; continuation 1 has nonsensical sentences."},
+ {"id": "30583", "better": 2, "confidence": 3, "reason": "Plausible quotes and numbers; other contradicts figures and repeats itself."},
+ {"id": "24624", "better": 2, "confidence": 3, "reason": "Continuation 1 degenerates into endless repetition of 'really'."},
+ {"id": "73148", "better": 2, "confidence": 2, "reason": "Coherent opinion piece; continuation 1 has confused, absurd claims."},
+ {"id": "07727", "better": 1, "confidence": 2, "reason": "Rambling but plausible comment; other has absurd maggot and survival details."},
+ {"id": "06891", "better": 2, "confidence": 2, "reason": "Insightful, consistent; continuation 1 misstates Troy plot."},
+ {"id": "40875", "better": 2, "confidence": 1, "reason": "Fits article structure cleanly; continuation 1's comments are somewhat muddled."},
+ {"id": "62147", "better": 1, "confidence": 3, "reason": "Accurate, fluent history; other has wrong ministers and dates."},
+ {"id": "07076", "better": 1, "confidence": 2, "reason": "Sharper, on-topic critique matching blog voice; other is generic."}
+]

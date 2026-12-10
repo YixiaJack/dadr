@@ -1,0 +1,22 @@
+[
+ {"id": "23963", "better": 1, "confidence": 1, "reason": "Natural podcast sign-off; other ends with odd meta narration line."},
+ {"id": "51678", "better": 1, "confidence": 2, "reason": "Mostly coherent argument; other is garbled with a fabricated citation."},
+ {"id": "14146", "better": 2, "confidence": 3, "reason": "Coherent essay; other has nonsensical numbers and repeated garbled tables."},
+ {"id": "06858", "better": 1, "confidence": 1, "reason": "Both incoherent; first has smoother prose, second more garbled phrases."},
+ {"id": "63402", "better": 2, "confidence": 3, "reason": "On-topic analysis; other invents absurd Reagan and Chief Justice facts."},
+ {"id": "02032", "better": 1, "confidence": 2, "reason": "Plausible talk summary; other invents bands and contradicts the beginning."},
+ {"id": "67224", "better": 2, "confidence": 3, "reason": "Accurate, fluent nutrition text; other has absurd claims and meta summary."},
+ {"id": "10905", "better": 2, "confidence": 2, "reason": "Readable narrative; other has confused point of view throughout."},
+ {"id": "79106", "better": 2, "confidence": 2, "reason": "Stays in the McLean scene with fiddles; other drifts incoherently."},
+ {"id": "09204", "better": 1, "confidence": 2, "reason": "Mostly readable hunting talk; other is confusing and garbled."},
+ {"id": "58419", "better": 1, "confidence": 2, "reason": "Fluent dialogue; other repeats 'It was empty' and becomes incoherent."},
+ {"id": "02213", "better": 1, "confidence": 2, "reason": "Fluent if jumpy; other has '16 am' and absurd friend-death remark."},
+ {"id": "86828", "better": 1, "confidence": 1, "reason": "Stays interview-like; other degenerates into Mars video shoot nonsense."},
+ {"id": "06213", "better": 2, "confidence": 1, "reason": "Both have errors; second reads more like a natural tip list."},
+ {"id": "16675", "better": 2, "confidence": 1, "reason": "Better fit to Raina Rose post; first review contradicts itself."},
+ {"id": "80012", "better": 2, "confidence": 1, "reason": "Both poor; second more fluent though contains absurd details."},
+ {"id": "78180", "better": 1, "confidence": 2, "reason": "Plausible blog post; other has garbled arithmetic and absurd claims."},
+ {"id": "78907", "better": 2, "confidence": 2, "reason": "Natural list and blog flow; other is vaguer and preachy."},
+ {"id": "53746", "better": 2, "confidence": 2, "reason": "Plausible headline and post; other has contradictory, absurd statistics."},
+ {"id": "68167", "better": 2, "confidence": 1, "reason": "Closer to legend style; other has gibberish verse lines."}
+]

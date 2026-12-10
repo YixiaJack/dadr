@@ -1,0 +1,44 @@
+{
+  "model": {
+    "variant": "diffumamba_h",
+    "vocab_size": 128,
+    "mask_token_id": 127,
+    "pad_token_id": 0,
+    "max_length": 64,
+    "n_layers": 2,
+    "d_model": 32,
+    "n_heads": 4,
+    "time_embed_dim": 32,
+    "mamba_impl": "reference",
+    "d_state": 8,
+    "d_conv": 3,
+    "expand": 2,
+    "headdim": 8,
+    "attention_every": 2
+  },
+  "data": {
+    "synthetic": true,
+    "synthetic_examples": 128,
+    "sequence_length": 32,
+    "num_workers": 0
+  },
+  "train": {
+    "output_dir": "runs/diffumamba-tiny",
+    "max_steps": 4,
+    "micro_batch_size": 2,
+    "global_batch_size": 4,
+    "warmup_steps": 1,
+    "log_every": 1,
+    "eval_every": 2,
+    "save_every": 2,
+    "validation_batches": 2,
+    "precision": "fp32",
+    "require_cuda": false
+  },
+  "eval": {
+    "batch_size": 2,
+    "mc_samples": 2,
+    "p": 4,
+    "block_length": 8
+  }
+}

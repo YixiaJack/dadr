@@ -1,0 +1,22 @@
+[
+ {"id": "55784", "better": 1, "confidence": 1, "reason": "Both spammy; 2 has more nonsense (pregnancy after conception, clots in lungs)."},
+ {"id": "58287", "better": 1, "confidence": 1, "reason": "'Room for science' fits; 2 says IRB lacking, contradicting the beginning."},
+ {"id": "49807", "better": 1, "confidence": 2, "reason": "1 coherent management advice; 2 recommends 'misdirection', garbled phrasing."},
+ {"id": "85578", "better": 1, "confidence": 1, "reason": "Both drift to X-Files; 2 has token glitches like 'Mulder/ing)'."},
+ {"id": "99061", "better": 2, "confidence": 1, "reason": "2 stays closer to market-rally analysis; 1 is inflation word salad."},
+ {"id": "16116", "better": 1, "confidence": 1, "reason": "1 continues command list plausibly; 2 gives confusing contradictory advice, broken comments."},
+ {"id": "92851", "better": 2, "confidence": 1, "reason": "1 has glitches ('theat', repeated '(meat)'); 2 smoother though events odd."},
+ {"id": "40084", "better": 2, "confidence": 1, "reason": "1 repeats verse verbatim and loops 'walking shadow'; both drift."},
+ {"id": "77555", "better": 2, "confidence": 1, "reason": "Near-identical; 2 slightly more fluent, fewer garbled phrases."},
+ {"id": "20593", "better": 2, "confidence": 2, "reason": "Both collapse into code; 2's story portion is grammatical and coherent."},
+ {"id": "84945", "better": 2, "confidence": 2, "reason": "1 breaks into a meta summary; 2 stays in the scene."},
+ {"id": "95606", "better": 1, "confidence": 1, "reason": "2 has 'nu-Viennam' glitch and voice clash; 1 ending fits better."},
+ {"id": "54626", "better": 1, "confidence": 2, "reason": "2 invents Rakoff figures and claims Latin America is part of Europe."},
+ {"id": "22752", "better": 2, "confidence": 1, "reason": "Both incoherent; 2 keeps hunger/food thread from the beginning."},
+ {"id": "27239", "better": 2, "confidence": 2, "reason": "2 more coherent news prose; 1 contradicts itself, more garbled names."},
+ {"id": "89825", "better": 2, "confidence": 1, "reason": "2 continues the numbered lessons list naturally; 1 misattributes list to Facebook."},
+ {"id": "13914", "better": 1, "confidence": 2, "reason": "2 contradicts deer claim and ends in broken text."},
+ {"id": "60425", "better": 2, "confidence": 1, "reason": "Parallel texts; 2 slightly more sensible details, fewer garbled sentences."},
+ {"id": "59904", "better": 2, "confidence": 1, "reason": "1 repetitive and ends in broken sentence; 2 fluent reflective turn."},
+ {"id": "03172", "better": 1, "confidence": 1, "reason": "Near-identical; 2 has more garbled lines ('I can't', 'Mingle the emotions')."}
+]

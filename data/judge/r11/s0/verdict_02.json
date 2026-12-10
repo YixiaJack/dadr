@@ -1,0 +1,22 @@
+[
+ {"id": "08279", "better": 2, "confidence": 2, "reason": "Coherent news style with quotes; the other has garbled names and fragments."},
+ {"id": "02573", "better": 2, "confidence": 1, "reason": "Stays on Pieper and grace at first; the other drifts to encyclopedia notes."},
+ {"id": "95930", "better": 1, "confidence": 3, "reason": "Continues 'over-simplifying' as a fluent reply; the other starts 'kitchen' and breaks formatting."},
+ {"id": "24930", "better": 1, "confidence": 3, "reason": "Plausible comment thread; the other has broken quoting and incoherent fragments."},
+ {"id": "92670", "better": 1, "confidence": 2, "reason": "Coherent, relevant parenting advice; the other is disjointed and jumps around."},
+ {"id": "16567", "better": 1, "confidence": 1, "reason": "Both poor; the other loops on girlfriend/breaking and has a typo name."},
+ {"id": "66698", "better": 1, "confidence": 2, "reason": "Keeps dog-related queries; the other degenerates into repetitive 'cat cat' entries."},
+ {"id": "68042", "better": 2, "confidence": 2, "reason": "More varied, realistic queries; the other repeats and has garbled 'uccat' entries."},
+ {"id": "38839", "better": 1, "confidence": 1, "reason": "Follows the coordination topic fluently; the other has broken sentences."},
+ {"id": "35360", "better": 2, "confidence": 3, "reason": "Coherent fantasy history; the other has inconsistent names and muddled description."},
+ {"id": "26016", "better": 1, "confidence": 1, "reason": "Ties back to the design dispute; the other has odd contradictory romance lines."},
+ {"id": "17791", "better": 1, "confidence": 1, "reason": "Stays on learning, despite muddled perspective; the other rambles repetitively and absurdly."},
+ {"id": "90599", "better": 2, "confidence": 3, "reason": "Continues zodiac format with Gemini, Cancer, Leo; the other is garbled."},
+ {"id": "09064", "better": 2, "confidence": 1, "reason": "Clearer advice on veteran players; the other has confusing sentences."},
+ {"id": "82441", "better": 1, "confidence": 2, "reason": "Completes the sentence naturally; the other has absurd dates and tense contradictions."},
+ {"id": "50883", "better": 1, "confidence": 1, "reason": "Both flawed; the other has repeated blatant arithmetic errors."},
+ {"id": "80723", "better": 2, "confidence": 2, "reason": "Fluent argument for dialogue; the other is repetitive and self-contradictory."},
+ {"id": "48719", "better": 2, "confidence": 2, "reason": "Consistent interview Q&A; the other goes off topic with absurd claims."},
+ {"id": "40790", "better": 1, "confidence": 2, "reason": "Completes the genre list naturally; the other breaks the sentence and speaker format."},
+ {"id": "27900", "better": 1, "confidence": 3, "reason": "Coherent devotional conclusion; the other is unrelated forum boilerplate."}
+]

@@ -1,0 +1,22 @@
+[
+ {"id": "63962", "better": 1, "confidence": 3, "reason": "Coherent numbered tips; the other has garbled phrases like place-to-lay-bread."},
+ {"id": "77847", "better": 1, "confidence": 2, "reason": "Fluent forum replies on topic; the other repeats the question and is broken."},
+ {"id": "48616", "better": 1, "confidence": 3, "reason": "Stays an essay; the other collapses into exam questions and contradicts."},
+ {"id": "38114", "better": 2, "confidence": 3, "reason": "Readable argument about testing; the other is rambling and incoherent."},
+ {"id": "70509", "better": 2, "confidence": 2, "reason": "Stays on personal gun views; the other invents absurd mass-casualty events."},
+ {"id": "77255", "better": 1, "confidence": 3, "reason": "Clear, plausible analysis; the other has garbled sentences and odd references."},
+ {"id": "91517", "better": 2, "confidence": 1, "reason": "More natural dialogue despite drift; the other is badly ungrammatical."},
+ {"id": "15312", "better": 2, "confidence": 2, "reason": "Fluent description of the film; the other rambles incoherently."},
+ {"id": "18910", "better": 2, "confidence": 3, "reason": "Continues with new questions; the other copies the beginning verbatim."},
+ {"id": "58472", "better": 2, "confidence": 2, "reason": "Fluent, fits the sentence; the other is awkward and abrupt."},
+ {"id": "22561", "better": 1, "confidence": 1, "reason": "Both are identical single periods; a pure tie."},
+ {"id": "07484", "better": 1, "confidence": 1, "reason": "First sentence fits well; the other drifts into vague musing."},
+ {"id": "81760", "better": 2, "confidence": 2, "reason": "More real Italian and on topic; the other is heavily invented words."},
+ {"id": "11672", "better": 1, "confidence": 1, "reason": "More concrete blog prose, though some factual slips; other is vague, repetitive."},
+ {"id": "18636", "better": 1, "confidence": 2, "reason": "Fluent and on topic; the other is largely incoherent."},
+ {"id": "68794", "better": 1, "confidence": 2, "reason": "Coherent advice continuing the structure; the other wanders off topic."},
+ {"id": "59183", "better": 1, "confidence": 2, "reason": "Emotionally consistent ghost scene; the other adds incoherent blades and guns."},
+ {"id": "88962", "better": 1, "confidence": 1, "reason": "Both absurd, but this reads more fluently; other has broken formatting."},
+ {"id": "49103", "better": 2, "confidence": 1, "reason": "Directly explains the name; both ramble but the other is more incoherent."},
+ {"id": "86408", "better": 1, "confidence": 2, "reason": "Fits the sentence smoothly; the other starts ungrammatically and repeats words."}
+]

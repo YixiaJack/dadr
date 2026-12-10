@@ -1,0 +1,22 @@
+[
+ {"id": "98380", "better": 2, "confidence": 1, "reason": "Both collapse into code junk; 2's narrative part flows better first."},
+ {"id": "74914", "better": 2, "confidence": 2, "reason": "1 drifts to university and France with glitches; 2 stays on bloggers."},
+ {"id": "68053", "better": 2, "confidence": 1, "reason": "Both drift to Hong Kong; 2's first paragraph tracks the argument better."},
+ {"id": "61968", "better": 1, "confidence": 2, "reason": "2 has 'somesomesomesomething' glitch and garbled phrases; 1 reads naturally."},
+ {"id": "30729", "better": 1, "confidence": 3, "reason": "1 keeps the DVD review format; 2 drifts to SG1, Barney, games."},
+ {"id": "42986", "better": 2, "confidence": 1, "reason": "Similar travelogues; 2 slightly cleaner grammar and fewer odd claims."},
+ {"id": "15955", "better": 2, "confidence": 1, "reason": "2 addresses the technical side as promised; 1 repeats and muddles."},
+ {"id": "58427", "better": 2, "confidence": 2, "reason": "1 jumps to bowel problems and has broken sentences; 2 coherent."},
+ {"id": "38109", "better": 1, "confidence": 2, "reason": "2 is chaotic (silverware, TREEDOM, nukes); 1 mostly keeps the voice."},
+ {"id": "76162", "better": 2, "confidence": 1, "reason": "1 has glaring '14:1 carb-to-fat' error; 2 fluent and on topic."},
+ {"id": "07444", "better": 1, "confidence": 1, "reason": "2 has a logic reversal and garbled lines; both repeat earlier text."},
+ {"id": "95542", "better": 1, "confidence": 3, "reason": "2 contradicts the article's anti-war argument; 1 stays consistent."},
+ {"id": "22613", "better": 1, "confidence": 2, "reason": "2's round-by-round is nonsensical (bell on head, pocket watch)."},
+ {"id": "67336", "better": 2, "confidence": 1, "reason": "Nearly identical; 2 slightly more fluent, 1 has redundancy and spacing glitch."},
+ {"id": "59168", "better": 2, "confidence": 1, "reason": "1's round timings contradict themselves; 2 keeps Hazlitt's voice."},
+ {"id": "64283", "better": 2, "confidence": 3, "reason": "1 ends in dataset template junk; 2 is a clean sign-off."},
+ {"id": "25087", "better": 2, "confidence": 1, "reason": "Near tie; 1 has 'God abroad my Master' glitch."},
+ {"id": "11291", "better": 2, "confidence": 2, "reason": "2 explains the 'super' name and keeps the humorous tone."},
+ {"id": "13077", "better": 2, "confidence": 1, "reason": "Both odd; 2 slightly more fluent, 1 ends repeating itself."},
+ {"id": "12292", "better": 2, "confidence": 2, "reason": "2 stays on CCS economics; 1 digresses to oil and muddled reasoning."}
+]

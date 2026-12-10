@@ -1,0 +1,22 @@
+[
+ {"id": "65646", "better": 1, "confidence": 1, "reason": "Heading matches content; other has mismatched heading and odd non-sequiturs."},
+ {"id": "68983", "better": 1, "confidence": 2, "reason": "Stays on inner-vision theme; other has repeated word and contradictory dead-friend story."},
+ {"id": "50430", "better": 2, "confidence": 1, "reason": "Smoother recap consistent with DLE-as-mole; other's ending is confused."},
+ {"id": "93764", "better": 2, "confidence": 1, "reason": "Keeps humorous tip-list voice; other drifts into unrelated flat anecdotes."},
+ {"id": "11510", "better": 1, "confidence": 1, "reason": "More grammatical; other has nonsense lines and garbled ending."},
+ {"id": "54914", "better": 1, "confidence": 1, "reason": "Repetitive but coherent; other has doubled word and nonsensical weather rambling."},
+ {"id": "81473", "better": 1, "confidence": 1, "reason": "Argument more consistent; other has tautology and odd 'better democratic'."},
+ {"id": "78191", "better": 1, "confidence": 1, "reason": "WMD point fits argument; other invents absurd 'Waste Recycler' section."},
+ {"id": "66876", "better": 2, "confidence": 2, "reason": "Logical tent advice; other contradicts itself and has incoherent passage."},
+ {"id": "38847", "better": 2, "confidence": 1, "reason": "More readable lists; other has chaotic run-on items and nonsense."},
+ {"id": "87751", "better": 1, "confidence": 1, "reason": "Fits 'redeeming quality' title direction; both somewhat garbled later."},
+ {"id": "43841", "better": 2, "confidence": 3, "reason": "Coherent scene and dialogue; other is heavily garbled with broken words."},
+ {"id": "60416", "better": 1, "confidence": 2, "reason": "Coherent travel review; other has absurd cabin size and contradictions."},
+ {"id": "00632", "better": 2, "confidence": 1, "reason": "Keeps Bloom reference consistent; both have contradictory phrasing."},
+ {"id": "96259", "better": 1, "confidence": 1, "reason": "Fewer nonsense phrases; other has 'men in drag' and ungrammatical lines."},
+ {"id": "23256", "better": 2, "confidence": 2, "reason": "More fluent, introduces lab concept smoothly; other has glitches."},
+ {"id": "92811", "better": 2, "confidence": 1, "reason": "Natural review ending despite wrong show; other leaks dataset template text."},
+ {"id": "46669", "better": 2, "confidence": 1, "reason": "Opening on CCS costs coherent and matches voice; other rambles oddly."},
+ {"id": "48050", "better": 2, "confidence": 2, "reason": "Bonds/falling rates logic coherent and fits rally and $60 oil."},
+ {"id": "97999", "better": 1, "confidence": 1, "reason": "Other's '35 countries' coalition logic is nonsensical."}
+]
