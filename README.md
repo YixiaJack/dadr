@@ -79,6 +79,7 @@ on the two sealed prompt sets.
 |---|---|
 | Table 1, Fig. 3a | `run_llada.py --set cont_dev` for each decoder and seeds 0, 1, 2; then `scripts/llada/compare_seeds.py`. Our score files: `data/results/llada/cont_dev/` |
 | Blind judge (Table 1, Fig. 3b, App. A) | `scripts/llada/make_judge_packets.py` builds blinded packets and an answer key. Each packet was judged by a fresh Claude Opus 5.5 agent with the instructions in App. A. `scripts/llada/score_judge_packets.py` unblinds the verdicts. All packets, keys, verdicts and summaries: `data/judge/` |
+| Decision rules and their timing (Sec. 5) | `preregistration/`: each rule as committed before decoding, commit and GitHub push times, queue snapshots, and the outcome of every rule |
 | Dependence probe, cost model (Sec. 3, Fig. 2) | `scripts/bench/order_probe.py` on round-0 decoding traces of DiffuMamba recorded by `python -m mamba2pd.collect` (member `x8`, random order, 8 per pass). The fit: `data/cost_model/order_probe.json` (`pair_model["distance+entropies"]` = Eq. 2: intercept, 8 distance weights, a, b) |
 | Spaced vs random masking (Sec. 6.4, Fig. 5), LLaDA indirect fit (App. D) | `scripts/bench/gibbs_block_probe.py`; outputs in `data/results/llada/block_probe/` |
 | Joint vs pairwise effects (App. C) | `scripts/bench/interference_validate.py`; outputs in `data/results/diffumamba/higher_order/` |
@@ -115,6 +116,19 @@ on the two sealed prompt sets.
 Cluster paths inside the result files were shortened to `eval/...` and `dclm/...`. Decoded samples (about 6 MB per run)
 and the DiffuMamba-290M checkpoint are not in this repository yet.
 
+## Pre-registration
+
+Every comparison was written down, with its decision rule, before the samples it depends on were decoded.
+`preregistration/README.md` lists, for each comparison in Table 1:
+
+- the rule, verbatim as committed;
+- its commit time and the time GitHub received it;
+- when the samples were queued and decoded;
+- the outcome.
+
+It also lists the deviations: reused Random 8 / DUS samples, the Qwen reference judged against a later variant of DADR,
+and the human reference added during judging.
+
 ## Notes
 
 - `src/diffumamba/` is Qingyue Zhu's from-paper implementation of DiffuMamba; see `src/diffumamba/PROVENANCE.md`.
@@ -122,6 +136,11 @@ and the DiffuMamba-290M checkpoint are not in this repository yet.
   and `rcB` for DADR); the notes are not part of this release.
 - The `--mdlm` path in `mamba2pd.common` and the controller code imported by `mamba2pd.eval` come from earlier
   experiments and are not used in the paper.
+
+## License
+
+Code: MIT (see `LICENSE`). The prompts are derived from DCLM-baseline (CC BY 4.0) and GSM8K (MIT); the original
+licenses apply to that text.
 
 ## Citation
 

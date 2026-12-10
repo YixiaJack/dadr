@@ -1,0 +1,98 @@
+[
+ {
+  "n": "01",
+  "commit": "2505e6eb147534f14b6954c3a17a6fba85d60ca3",
+  "commit_time_utc": "2026-11-27T09:45:44Z",
+  "on_github_by_utc": "2026-11-27T12:09:51Z",
+  "summary": "Plan and MAUVE rules for the first LLaDA continuation comparisons; Random 8 and DUS post-filter samples (reused in Table 1) were decoded under this plan.",
+  "file": "01_2505e6e.md"
+ },
+ {
+  "n": "02",
+  "commit": "cef356f2fe54827563abb839fbccaba0a0b04f0e",
+  "commit_time_utc": "2026-12-02T07:32:11Z",
+  "on_github_by_utc": "2026-12-02T07:32:15Z",
+  "summary": "Human-likeness round (truncation and revision variants); its samples were used in pilot round r1.",
+  "file": "02_cef356f.md"
+ },
+ {
+  "n": "03",
+  "commit": "a4dd31a5aaced4106b04c26bdd64ff5d750bcf1c",
+  "commit_time_utc": "2026-12-02T08:38:31Z",
+  "on_github_by_utc": "2026-12-02T08:38:34Z",
+  "summary": "Main-comparison baselines (random order, DUS, DAD, ReMDM-loop, ReMDM-cap) and rule R1 with its automatic-metric clauses (MAUVE > seed spread on >= 2/3 seeds, rep-4 <= +0.01, Self-BLEU-4 <= +0.005).",
+  "file": "03_a4dd31a.md"
+ },
+ {
+  "n": "04",
+  "commit": "03962d4abcff773685904a25866199622d217017",
+  "commit_time_utc": "2026-12-02T09:07:59Z",
+  "on_github_by_utc": "2026-12-02T09:08:02Z",
+  "summary": "After pilot r1: the Claude judge becomes the primary measure (a \"better\" claim needs the 95% interval of the win rate above 0.5); every arm also at T 0.9.",
+  "file": "04_03962d4.md"
+ },
+ {
+  "n": "05",
+  "commit": "05af994cf0ce5112061c9b2f443a289ceac70fd7",
+  "commit_time_utc": "2026-12-02T09:10:53Z",
+  "on_github_by_utc": "2026-12-02T09:10:57Z",
+  "summary": "After pilot r2: arm rcAe (= DADR-96) added to the main comparison; R1 also tested for it.",
+  "file": "05_05af994.md"
+ },
+ {
+  "n": "06",
+  "commit": "32148852b6a48542e011d05f8b4817ef2ef45d15",
+  "commit_time_utc": "2026-12-02T09:49:51Z",
+  "on_github_by_utc": "2026-12-02T09:49:54Z",
+  "summary": "Coherence round (development round r3) and the Qwen2.5-7B autoregressive reference, registered as report-only (qwen7b vs rcA, qwen7b vs human).",
+  "file": "06_3214885.md"
+ },
+ {
+  "n": "07",
+  "commit": "0fcf44217abb7d45731f72671e2f9e991d7b6883",
+  "commit_time_utc": "2026-12-03T06:49:32Z",
+  "on_github_by_utc": "2026-12-03T06:49:35Z",
+  "summary": "Main comparison (3 seeds) moved to a common temperature of 0.9, rules unchanged. Written before the main queue was released.",
+  "file": "07_0fcf442.md"
+ },
+ {
+  "n": "08",
+  "commit": "00e35b92950df69e4c73aac3dc52d2618a0a357e",
+  "commit_time_utc": "2026-12-03T07:24:54Z",
+  "on_github_by_utc": "2026-12-03T07:24:57Z",
+  "summary": "Four baselines added before decoding (ReMDM-confidence, CaRE-entropy, KLASS, bisection); R1 extended to the strongest of them.",
+  "file": "08_00e35b9.md"
+ },
+ {
+  "n": "09",
+  "commit": "a5176c868b2c018640ba17cbb1936134d158d4d8",
+  "commit_time_utc": "2026-12-03T09:51:49Z",
+  "on_github_by_utc": "2026-12-03T10:01:23Z",
+  "summary": "R2-R4 (revision variants) and the entropy-matched arms withdrawn before judging; main queue trimmed (owner decision).",
+  "file": "09_a5176c8.md"
+ },
+ {
+  "n": "10",
+  "commit": "b2c2dfceaf1876024c5181ffcb9f5ffa029006ed",
+  "commit_time_utc": "2026-12-03T10:46:19Z",
+  "on_github_by_utc": "2026-12-03T10:47:33Z",
+  "summary": "T 0.95 comparisons dropped from the report; DAD-96 at T 0.9 re-queued for the DADR vs DAD-96 judge comparison.",
+  "file": "10_b2c2dfc.md"
+ },
+ {
+  "n": "11",
+  "commit": "a7879567f0a0ed3b31fe4ff7b5fa7e8ae07bcb39",
+  "commit_time_utc": "2026-12-05T08:33:32Z",
+  "on_github_by_utc": "2026-12-05T09:23:15Z",
+  "summary": "Dependence budget arm, calibration procedure and judge rules (DADR vs budget, DAD-96 vs budget).",
+  "file": "11_a787956.md"
+ },
+ {
+  "n": "12",
+  "commit": "f4bc1650ab90bda3253a5207a4b2f4e5977a354e",
+  "commit_time_utc": "2026-12-05T09:24:23Z",
+  "on_github_by_utc": "2026-12-05T09:24:26Z",
+  "summary": "Calibration result (eps 0.062; grid changed from the registered one) and main-phase release.",
+  "file": "12_f4bc165.md"
+ }
+]
