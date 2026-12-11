@@ -1,4 +1,4 @@
-# Draft Far Apart, Then Revise: Dependence-Aware Decoding for Sampling Text from Masked Diffusion Language Models
+# DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models
 
 Yixia Yu\*, Qingyue Zhu\*, Shengjie Wang (NYU Shanghai). \* Equal contribution.
 
@@ -146,7 +146,7 @@ licenses apply to that text.
 
 ```bibtex
 @article{yu2026dadr,
-  title  = {Draft Far Apart, Then Revise: Dependence-Aware Decoding for Sampling Text from Masked Diffusion Language Models},
+  title  = {DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models},
   author = {Yu, Yixia and Zhu, Qingyue and Wang, Shengjie},
   year   = {2026},
   note   = {arXiv preprint, to appear}
